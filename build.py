@@ -88,13 +88,13 @@ nav {{ font-size: .9em; color: var(--muted); }}
 """
 
 
-NAV = '<a href="../">Supervivo</a>'
 
 
 def build(doc, folder, title, lang="ko"):
     path = ROOT / folder / "index.html"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(PAGE.format(lang=lang, title=title, nav=NAV, body=markdown((ROOT / "src" / doc).read_text().strip())))
+    nav = '<a href="' + "../" * len(pathlib.PurePath(folder).parts) + '">Supervivo</a>'
+    path.write_text(PAGE.format(lang=lang, title=title, nav=nav, body=markdown((ROOT / "src" / doc).read_text().strip())))
     print("wrote", path.relative_to(ROOT))
 
 
@@ -110,6 +110,14 @@ TRANSLATIONS = [("ja", "Supervivo プライバシーポリシー"), ("zh-Hant", 
                 ("pt-BR", "Política de Privacidade do Supervivo")]
 for code, title in TRANSLATIONS:
     build(f"{code}/privacy.md", f"{code}/privacy", title, code)
+# 2.0.0 처리방침 예고(시행 2027-01-31). 시행일에 src/next/의 파일을 src/로 옮기고 이 줄들을 지운다
+EFFECTIVE = "2027-01-31"
+build("next/privacy.md", f"privacy/{EFFECTIVE}", "Supervivo 개인정보 처리방침")
+for code, title in [("en", "Supervivo Privacy Policy")] + TRANSLATIONS:
+    build(f"next/{code}/privacy.md", f"{code}/privacy/{EFFECTIVE}", title, code)
+# 이전 처리방침 보관
+build("archive/privacy-2026-10-30.md", "privacy/2026-10-30", "Supervivo 개인정보 처리방침(2026년 10월 30일 시행)")
+build("archive/en/privacy-2026-11-21.md", "en/privacy/2026-11-21", "Supervivo Privacy Policy (21 November 2026)", "en")
 (ROOT / "index.html").write_text(PAGE.format(lang="ko", title="Supervivo", nav="",
     body='<h1>Supervivo</h1><ul><li><a href="privacy/">개인정보 처리방침</a></li><li><a href="terms/">이용 안내</a></li>'
          '<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관(Apple 표준 사용권 계약)</a></li>'

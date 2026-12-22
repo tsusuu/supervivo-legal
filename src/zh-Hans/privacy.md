@@ -2,6 +2,8 @@
 
 生效日期：2026 年 11 月 21 日
 
+**变更预告：** 新的隐私政策自 2027 年 1 月 31 日起适用，新增以 Apple 私密云计算（Private Cloud Compute）识别收据、iCloud 同步和 Supervivo+ 购买的说明。[阅读新政策](https://tsusuu.github.io/supervivo-legal/zh-Hans/privacy/2027-01-31/)
+
 Supervivo 是由 Devsworker（以下称“我们”）开发的 iOS App。这份政策说明你使用 App 或联系我们时，会涉及哪些个人数据、用途为何，以及你有哪些权利。无论你在哪里使用 App，包括欧洲经济区（EEA）、英国和瑞士，都适用这份政策。
 
 ## 1. 重点整理

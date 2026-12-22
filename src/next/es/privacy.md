@@ -1,0 +1,132 @@
+# Política de privacidad de Supervivo
+
+Fecha de entrada en vigor: 31 de enero de 2027
+
+Supervivo es una app para iOS creada por Devsworker («nosotros»). Esta política explica qué datos personales entran en juego cuando usas la app o nos escribes, para qué se usan y qué derechos tienes. Se aplica en cualquier lugar donde uses la app, incluidos el Espacio Económico Europeo (EEE), el Reino Unido y Suiza.
+
+## 1. En pocas palabras
+
+- Lo que introduces en la app (gastos, ingresos, tarjetas, préstamos, objetivos, ajustes) se guarda **en tu iPhone**. Nunca nos llega y no podemos verlo.
+- Cuando haces o eliges la foto de un recibo, la foto y el texto leído se envían a Private Cloud Compute de Apple en los iPhone con iOS 27 o posterior compatibles con Apple Intelligence. Puedes desactivarlo en los ajustes de la app (apartado 6).
+- Si activas la sincronización con iCloud, tus registros se guardan también en tu propio iCloud. Está desactivada hasta que tú la actives (apartado 8).
+- La lectura de fotos y capturas, la sincronización con iCloud y Supervivo+ solo se ofrecen por ahora con la App Store de Corea del Sur.
+- No hace falta crear una cuenta, y la app no tiene anuncios, analítica ni seguimiento.
+- Solo recibimos datos personales tuyos si nos escribes, por correo («Enviar comentarios» en la app) o con el formulario de contacto de nuestra web.
+
+## 2. Responsable
+
+Devsworker (titular: Choi Yeongseo)
+Moran 1-gil 86, 101-201, Wonju-si, Gangwon 26406, Republic of Korea
+Correo: help@devsworker.com
+
+## 3. Qué datos tratamos, para qué y con qué base legal
+
+| Datos | Para qué | Dónde se guardan | Base legal (RGPD) |
+|---|---|---|---|
+| Tus registros en la app: importes y fechas de gastos e ingresos, notas, categorías, nombres de tarjetas, los cuatro últimos dígitos de una tarjeta (opcional), días de pago, saldo de la cuenta (opcional), préstamos, objetivos, gastos fijos, ajustes | Calcular tu presupuesto diario y mostrarlo en la app y los widgets | En tu dispositivo; también en tu propio iCloud si activas la sincronización (apartado 8) | No aplica: nunca recibimos estos datos |
+| Lectura de recibos (opcional): la foto que haces o eliges, el texto leído y los nombres de tus categorías | Rellenar el importe, la fecha, el comercio y la categoría | No se guarda. Se procesa en tu dispositivo o en Private Cloud Compute de Apple (apartado 6) | Art. 6.1.b), para ofrecerte la función que usas |
+| Compras de Supervivo+: el producto, el periodo y si hubo reembolso, según lo que Apple facilita a tu dispositivo | Activar las funciones de pago y avisarte antes de que acabe la prueba gratuita | Solo en tu dispositivo | No aplica: nunca recibimos estos datos |
+| Correos de comentarios (opcional): tu dirección de correo, tu mensaje, la versión de la app y de iOS que la app añade al correo y, si decides incluirlos, los informes de error | Responderte y corregir errores | Nuestro buzón (apartado 6) | Art. 6.1.b), para atender tu solicitud; art. 6.1.f), nuestro interés legítimo en corregir errores |
+| Formulario de contacto (opcional): tu dirección de correo, tu nombre si lo indicas, tu mensaje y el idioma de la página | Responderte | Nuestro buzón (apartado 6) | Art. 6.1.b), para atender tu solicitud |
+
+No pedimos ni guardamos por separado números de tarjeta completos, números de cuenta bancaria, números de documentos de identidad, categorías especiales de datos (art. 9 RGPD), tu ubicación ni tus contactos. Si un recibo o un aviso de pago muestra alguno de estos datos, la app solo conserva lo que necesita el registro, como el importe, la fecha y el comercio. No elaboramos perfiles ni tomamos decisiones automatizadas sobre ti.
+
+Los informes de error son información técnica que iOS crea cuando la app se bloquea, se cierra o consume demasiados recursos: modelo de iPhone, versión de iOS y de la app, formato de región y el punto del código donde se detuvo. No contienen tus gastos ni tus ingresos. Solo se conservan los cinco últimos, en tu dispositivo, y nunca se envían automáticamente. Tú decides si los incluyes al escribir un correo de comentarios.
+
+Puedes usar todas las funciones de la app sin escribirnos nunca.
+
+## 4. Permisos del dispositivo
+
+Todos los permisos son opcionales. Si dices que no, solo deja de funcionar la función que lo necesita.
+
+| Permiso | Para qué sirve | Cómo funciona |
+|---|---|---|
+| Notificaciones | Avisos del día de cobro, del final del día y de los objetivos de tarjeta | Se programan en tu iPhone; no interviene ningún servidor |
+| Cámara y Fotos | Leer un recibo o un ingreso para que no tengas que escribirlo | La foto solo se usa para leer los datos y no se guarda. Las fotos de recibos pueden enviarse a Private Cloud Compute de Apple (apartado 6) |
+
+Cuando eliges una imagen de tu fototeca, la app solo recibe esa imagen. Las fotos de ingresos y las capturas de pagos que compartes con la app se leen únicamente en tu iPhone. La app solo guarda los datos que tú revisas y confirmas. Los modelos de IA de Apple pueden leer mal algún dato, así que puedes corregirlo antes de guardar.
+
+Si usas Atajos para registrar automáticamente avisos de tarjetas o bancos (Supervivo+), el texto del aviso se lee solo en tu iPhone y no se guarda.
+
+El bloqueo con Face ID usa el ajuste «Requerir Face ID» de iOS. La app nunca ve los datos de tu cara. Los widgets se crean con los registros de tu iPhone y no envían nada a ningún sitio. Puedes ocultar los importes en la pantalla de bloqueo desde los ajustes de la app.
+
+## 5. Conexiones a internet
+
+La app descarga algunos archivos públicos, como tipos de cambio y listas de festivos, desde GitHub (GitHub, Inc., EE. UU.). Estas solicitudes no llevan ninguno de tus registros ni ningún identificador. Como cualquier web, GitHub puede ver datos técnicos como tu dirección IP. Nosotros no los recibimos. Cómo los trata GitHub se explica en su Declaración de privacidad.
+
+La lista de tarjetas viene de un servidor que gestionamos en Cloudflare (Cloudflare, Inc., EE. UU.). La app comprueba más o menos una vez al día si hay una lista nueva. Para demostrar que es la app auténtica, envía una clave y una firma creadas por App Attest de Apple. La clave se renueva aproximadamente cada mes. No se envía tu nombre, ni tus gastos, ni las tarjetas que hayas añadido. El servidor usa estos valores solo para la comprobación, no los guarda y no conserva registros de acceso. Cloudflare puede tratar datos técnicos como tu dirección IP.
+
+Las compras de Supervivo+ las gestiona Apple a través de la App Store. No recibimos tu nombre, tu cuenta de Apple ni tus datos de pago, y la app no nos envía la información de tus compras. Podemos ver estadísticas de descargas y ventas de Apple, que no nos dicen quién eres.
+
+## 6. Quién más interviene y transferencias fuera del EEE/Reino Unido
+
+No vendemos ni compartimos tus datos personales.
+
+- **Formulario de contacto:** tu mensaje pasa por Cloudflare (Cloudflare, Inc., EE. UU.), que hace funcionar el formulario, y por Resend (Resend, Inc., EE. UU.), que lo entrega en nuestro buzón como correo. Ninguno de los dos guarda el mensaje por nosotros. Tu dirección IP se comprueba un momento para frenar el spam y no se guarda.
+- **Nuestro buzón:** los correos se reciben y guardan en iCloud Mail de Apple (Apple Inc., EE. UU.; para usuarios del EEE, Apple Distribution International Ltd., Irlanda). Pueden guardarse en EE. UU. o en otros países donde Apple tenga centros de datos.
+- **Lectura de recibos (Private Cloud Compute de Apple):** cuando lees un recibo, la foto, el texto leído y los nombres de tus categorías se envían cifrados a Apple Inc. (EE. UU.). Pueden tratarse en EE. UU. o en otros países donde Apple tenga estos servidores. Apple indica que no conserva el contenido después de devolver el resultado y que puede recopilar información limitada que no revela el contenido, como el tamaño aproximado de la solicitud, la función usada y el tiempo de proceso. Más información en [Apple Intelligence y la privacidad](https://www.apple.com/legal/privacy/data/es/intelligence-engine/). Para evitarlo, desactiva «Usar Apple PCC para recibos» en Ajustes > Comodidad de la app. Los recibos se leerán entonces solo en tu iPhone, quizá con menos precisión.
+- **Sincronización con iCloud (opcional, Supervivo+):** los registros del apartado 8 se envían cifrados a iCloud de Apple cuando cambian y se quedan allí hasta que los borres. Pueden guardarse en EE. UU. o en otros países donde Apple tenga centros de datos. Si no activas la sincronización, no se envía nada.
+
+Para las transferencias a EE. UU. nos basamos en el Marco de Privacidad de Datos UE-EE. UU. (incluidas sus extensiones para el Reino Unido y Suiza) cuando el proveedor está certificado, y en las cláusulas contractuales tipo de la Comisión Europea en los demás casos.
+
+Estamos en la República de Corea. La Comisión Europea ha decidido que Corea ofrece un nivel de protección de datos adecuado (decisión de adecuación de 17 de diciembre de 2021).
+
+## 7. Cuánto tiempo los guardamos
+
+- **Tus registros en la app:** se guardan en tu dispositivo hasta que los borras en la app o eliminas la app. Los gastos e ingresos borrados siguen en el historial de registros para que puedas recuperarlos, hasta que los quites de allí o restablezcas los registros. No tenemos ninguna copia.
+- **Copias automáticas en tu dispositivo:** pueden contener registros que hayas borrado. Se conservan las cinco últimas copias diarias. Las que se hacen antes de un cambio importante, como una actualización o una restauración, se borran a los 30 días, salvo la más reciente. Al eliminar la app desaparecen todas.
+- **Registros sincronizados con iCloud:** se conservan hasta que los borres. Eliminar la app, desactivar la sincronización o terminar la suscripción no los borra (apartado 8).
+- **Informes de error:** se conservan los cinco últimos en tu dispositivo. «Restablecer app» no los borra; eliminar la app, sí.
+- **Correos y mensajes del formulario:** los guardamos un año después de responder a tu pregunta o corregir el problema, y luego los borramos, también de la papelera. Solo los guardamos más tiempo si la ley lo exige.
+
+## 8. Sincronización con iCloud y copias de seguridad
+
+La sincronización con iCloud es una función de Supervivo+. Está desactivada hasta que la actives en los ajustes de la app.
+
+- Sincroniza tus gastos e ingresos (con notas), gastos fijos, compras a plazos, tarjetas (con los cuatro últimos dígitos) y sus recibos, préstamos, objetivos, carteras y gastos frecuentes, además de tus ingresos mensuales, objetivo de ahorro, presupuesto, categorías y saldo de la cuenta. Si cambias la moneda de la app, también se sincroniza el tipo de cambio usado en la conversión. Las horas de los avisos y los ajustes de pantalla se quedan en cada dispositivo.
+- Los registros se guardan en tu espacio privado de iCloud, que nosotros no podemos ver. Apple los cifra durante el envío y en sus servidores. No tienen cifrado de extremo a extremo, así que Apple gestiona las claves.
+- Con la sincronización activada, borrar un registro lo borra también de iCloud y de tus otros dispositivos sincronizados. Si eliges «Solo en este dispositivo» en «Restablecer registros», o usas «Restablecer app», solo se borran los registros de ese dispositivo y la sincronización se desactiva.
+- Si desactivas la sincronización o termina tu suscripción, deja de sincronizarse y los registros de tu dispositivo y de iCloud se quedan como están.
+- Para borrar todo de iCloud, primero desactiva la sincronización en todos tus dispositivos. Después borra los datos de Supervivo en tu iPhone, en Ajustes > tu nombre > iCloud > Almacenamiento. Si algún dispositivo sigue sincronizando, volverá a subir sus registros.
+
+Los archivos de copia de seguridad (.supervivo) y las exportaciones en CSV contienen tus registros y no están cifrados. Tú decides dónde guardarlos y con quién compartirlos.
+
+Si tienes activada la copia de seguridad de iCloud en tu iPhone, tus registros pueden estar incluidos en ella. Esa copia pertenece a tu cuenta de Apple y se rige por la política de privacidad de Apple. Nosotros no podemos acceder a ella.
+
+## 9. Tus derechos
+
+Sobre lo que nos hayas enviado por correo o con el formulario, puedes pedirnos que:
+
+- te mostremos lo que tenemos y te demos una copia (art. 15), también en un formato portátil (art. 20);
+- lo corrijamos (art. 16) o lo borremos (art. 17);
+- limitemos su uso (art. 18);
+- dejemos de usarlo cuando nos basemos en un interés legítimo (art. 21).
+
+Escríbenos a help@devsworker.com. Te responderemos en el plazo de un mes. Tus registros en la app puedes editarlos o borrarlos tú mismo cuando quieras.
+
+También puedes presentar una reclamación ante una autoridad de protección de datos, en particular la del país de la UE donde vivas o trabajes. En España es la Agencia Española de Protección de Datos (aepd.es).
+
+## 10. Cookies y seguimiento
+
+La app no usa cookies, ni el identificador de publicidad (IDFA), ni herramientas de analítica o seguimiento. No te sigue a través de otras apps o webs.
+
+## 11. Menores
+
+La app no tiene cuentas ni pregunta tu edad. Si tienes menos de 16 años (o la edad inferior que se aplique en tu país), pide permiso a tu madre, padre o tutor antes de escribirnos. Si descubrimos que un menor nos ha escrito sin ese permiso, borraremos el mensaje.
+
+## 12. Seguridad
+
+Tus registros están en el almacenamiento privado de la app, protegidos por tu código y por la Protección de datos de iOS. No tenemos ningún servidor que guarde datos personales. El servidor de la lista de tarjetas (apartado 5) comprueba que la app es auténtica y no conserva lo que recibe. Solo nosotros podemos acceder a nuestro buzón, que está protegido con verificación en dos pasos.
+
+## 13. Cambios en esta política
+
+Si cambiamos esta política, publicaremos la nueva versión aquí y lo mencionaremos en las notas de actualización de la app al menos 7 días antes de que se aplique, o 30 días antes si el cambio afecta de forma importante a tus derechos.
+
+Versión anterior: [21 de noviembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+
+## 14. Contacto
+
+help@devsworker.com
+
+
+Esta página es una traducción del original en inglés. Si hay alguna diferencia, prevalece el [original en inglés](https://tsusuu.github.io/supervivo-legal/en/privacy/2027-01-31/).

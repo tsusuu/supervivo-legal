@@ -2,6 +2,8 @@
 
 시행일: 2026년 10월 30일
 
+**변경 예고:** 2027년 1월 31일부터 새 처리방침을 시행합니다. Apple Private Cloud Compute를 이용한 영수증 인식, iCloud 동기화, Supervivo+ 결제에 관한 내용을 더했습니다. [새 처리방침 보기](https://tsusuu.github.io/supervivo-legal/privacy/2027-01-31/)
+
 Devsworker(대표 최영서, 이하 "개발자")는 iOS 앱 Supervivo(이하 "앱")를 만들고 운영합니다. 개발자는 「개인정보 보호법」 제30조에 따라 이용자의 개인정보를 어떻게 처리하는지 알리고, 관련 고충을 빠르게 처리하기 위해 이 처리방침을 둡니다.
 
 ## 1. 요약

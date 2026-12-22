@@ -1,0 +1,132 @@
+# Datenschutzerklärung von Supervivo
+
+Gültig ab: 31. Januar 2027
+
+Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche personenbezogenen Daten anfallen, wenn du die App nutzt oder uns schreibst, wofür wir sie verwenden und welche Rechte du hast. Das gilt überall, wo du die App nutzt, auch im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Schweiz.
+
+## 1. Kurz gesagt
+
+- Was du in der App einträgst (Ausgaben, Einnahmen, Karten, Kredite, Ziele, Einstellungen), liegt **auf deinem iPhone**. Es kommt nie bei uns an, und wir können es nicht sehen.
+- Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, werden das Foto und der gelesene Text auf iPhones mit iOS 27 oder neuer, die Apple Intelligence unterstützen, an Apples Private Cloud Compute gesendet. Du kannst das in den Einstellungen der App ausschalten (Abschnitt 6).
+- Wenn du iCloud-Sync einschaltest, liegen deine Einträge auch in deiner eigenen iCloud. Der Sync ist aus, bis du ihn einschaltest (Abschnitt 8).
+- Das Lesen von Fotos und Screenshots, iCloud-Sync und Supervivo+ gibt es derzeit nur mit dem südkoreanischen App Store.
+- Du brauchst kein Konto, und die App hat keine Werbung, keine Analyse und kein Tracking.
+- Personenbezogene Daten bekommen wir nur, wenn du uns schreibst: per E-Mail („Feedback senden“ in der App) oder über das Kontaktformular auf unserer Website.
+
+## 2. Verantwortlicher
+
+Devsworker (Inhaber: Choi Yeongseo)
+Moran 1-gil 86, 101-201, Wonju-si, Gangwon 26406, Republic of Korea
+E-Mail: help@devsworker.com
+
+## 3. Welche Daten, wofür und auf welcher Rechtsgrundlage
+
+| Daten | Wofür | Wo sie liegen | Rechtsgrundlage (DSGVO) |
+|---|---|---|---|
+| Deine Einträge in der App: Beträge und Daten von Ausgaben und Einnahmen, Notizen, Kategorien, Kartennamen, die letzten vier Ziffern einer Karte (freiwillig), Abbuchungstage, Kontostand (freiwillig), Kredite, Ziele, Fixkosten, Einstellungen | Dein Tagesbudget berechnen und in der App und in Widgets anzeigen | Auf deinem Gerät; mit eingeschaltetem Sync auch in deiner eigenen iCloud (Abschnitt 8) | Entfällt: Wir erhalten diese Daten nie |
+| Belege lesen (freiwillig): das Foto, das du aufnimmst oder auswählst, der gelesene Text und die Namen deiner Kategorien | Betrag, Datum, Geschäft und Kategorie ausfüllen | Wird nicht gespeichert. Verarbeitung auf deinem Gerät oder durch Apples Private Cloud Compute (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um die von dir genutzte Funktion bereitzustellen |
+| Käufe von Supervivo+: Produkt, Zeitraum und eine mögliche Erstattung, so wie Apple sie deinem Gerät mitteilt | Bezahlte Funktionen freischalten und dich vor dem Ende einer kostenlosen Testphase erinnern | Nur auf deinem Gerät | Entfällt: Wir erhalten diese Daten nie |
+| Feedback-E-Mails (freiwillig): deine E-Mail-Adresse, deine Nachricht, die App- und iOS-Version, die die App an die E-Mail anhängt, und Fehlerberichte, wenn du sie mitschicken willst | Dir antworten und Fehler beheben | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten; Art. 6 Abs. 1 lit. f, unser berechtigtes Interesse an der Fehlerbehebung |
+| Kontaktformular (freiwillig): deine E-Mail-Adresse, dein Name, falls du ihn angibst, deine Nachricht und die Sprache der Seite | Dir antworten | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten |
+
+Wir fragen nicht nach vollständigen Kartennummern, Kontonummern, Ausweisnummern, besonderen Kategorien von Daten (Art. 9 DSGVO), deinem Standort oder deinen Kontakten und speichern sie auch nicht gesondert. Steht so etwas auf einem Beleg oder in einer Zahlungsmitteilung, behält die App nur, was ein Eintrag braucht, etwa Betrag, Datum und Geschäft. Wir erstellen keine Profile und treffen keine automatisierten Entscheidungen über dich.
+
+Fehlerberichte sind technische Informationen, die iOS anlegt, wenn die App hängt, abstürzt oder zu viele Ressourcen verbraucht: iPhone-Modell, iOS- und App-Version, Regionsformat und die Stelle im Code, an der sie stehen geblieben ist. Deine Ausgaben und Einnahmen stehen nicht darin. Nur die letzten fünf bleiben auf deinem Gerät, und sie werden nie automatisch gesendet. Beim Schreiben einer Feedback-E-Mail entscheidest du, ob du sie mitschickst.
+
+Du kannst alle Funktionen der App nutzen, ohne uns jemals zu schreiben.
+
+## 4. Berechtigungen auf dem Gerät
+
+Alle Berechtigungen sind freiwillig. Wenn du ablehnst, funktioniert nur die Funktion nicht, die sie braucht.
+
+| Berechtigung | Wofür | So funktioniert es |
+|---|---|---|
+| Mitteilungen | Erinnerungen an den Zahltag, das Tagesende und Kartenziele | Werden auf deinem iPhone geplant, ohne Server |
+| Kamera und Fotos | Einen Beleg oder Geldeingang lesen, damit du ihn nicht abtippen musst | Das Foto dient nur zum Lesen der Werte und wird nicht gespeichert. Fotos von Belegen können an Apples Private Cloud Compute gesendet werden (Abschnitt 6) |
+
+Wenn du ein Bild aus deiner Mediathek auswählst, bekommt die App nur dieses Bild. Fotos von Einnahmen und Screenshots von Zahlungen, die du mit der App teilst, werden nur auf deinem iPhone gelesen. Die App speichert nur die Werte, die du prüfst und bestätigst. Apples KI-Modelle können sich verlesen, deshalb kannst du Werte vor dem Speichern korrigieren.
+
+Wenn du mit Kurzbefehlen Mitteilungen von Karten oder Banken automatisch eintragen lässt (Supervivo+), wird der Text nur auf deinem iPhone gelesen und nicht gespeichert.
+
+Die Sperre mit Face ID nutzt die iOS-Einstellung „Face ID erforderlich“. Die App sieht deine Gesichtsdaten nie. Widgets entstehen aus den Einträgen auf deinem iPhone und senden nichts weiter. Beträge auf dem Sperrbildschirm kannst du in den Einstellungen der App ausblenden.
+
+## 5. Internetverbindungen
+
+Die App lädt ein paar öffentliche Dateien, etwa Wechselkurse und Feiertagslisten, von GitHub (GitHub, Inc., USA). Diese Anfragen enthalten keine deiner Einträge und keine Kennung. Wie jede Website kann GitHub technische Daten wie deine IP-Adresse sehen. Wir erhalten sie nicht. Wie GitHub damit umgeht, steht in der GitHub-Datenschutzerklärung.
+
+Die Liste der Kartenprodukte kommt von einem Server, den wir bei Cloudflare (Cloudflare, Inc., USA) betreiben. Die App prüft etwa einmal am Tag, ob es eine neue Liste gibt. Damit klar ist, dass es die echte App ist, sendet sie einen Schlüssel und eine Signatur, die Apples App Attest erzeugt. Der Schlüssel wird etwa einmal im Monat erneuert. Dein Name, deine Ausgaben und deine eingetragenen Karten werden nicht gesendet. Der Server nutzt diese Werte nur für die Prüfung, speichert sie nicht und führt keine Zugriffsprotokolle. Cloudflare kann technische Daten wie deine IP-Adresse verarbeiten.
+
+Käufe von Supervivo+ wickelt Apple über den App Store ab. Wir erhalten weder deinen Namen noch deinen Apple Account oder deine Zahlungsdaten, und die App sendet uns keine Kaufdaten. Wir sehen Download- und Verkaufsstatistiken von Apple, aus denen nicht hervorgeht, wer du bist.
+
+## 6. Wer noch beteiligt ist und Übermittlungen außerhalb des EWR/UK
+
+Wir verkaufen deine personenbezogenen Daten nicht und geben sie nicht weiter.
+
+- **Kontaktformular:** Deine Nachricht läuft über Cloudflare (Cloudflare, Inc., USA), das das Formular betreibt, und über Resend (Resend, Inc., USA), das sie als E-Mail in unser Postfach zustellt. Keiner von beiden speichert die Nachricht für uns. Deine IP-Adresse wird kurz geprüft, um Spam abzuwehren, und nicht gespeichert.
+- **Unser Postfach:** E-Mails empfangen und speichern wir mit iCloud Mail von Apple (Apple Inc., USA; für Nutzer im EWR Apple Distribution International Ltd., Irland). Sie können in den USA oder in anderen Ländern gespeichert werden, in denen Apple Rechenzentren betreibt.
+- **Belege lesen (Apples Private Cloud Compute):** Wenn du einen Beleg liest, werden das Foto, der gelesene Text und die Namen deiner Kategorien verschlüsselt an Apple Inc. (USA) gesendet. Sie können in den USA oder in anderen Ländern verarbeitet werden, in denen Apple diese Server betreibt. Apple gibt an, die Inhalte nach der Antwort nicht aufzubewahren und begrenzte Informationen erheben zu können, die den Inhalt nicht verraten, etwa die ungefähre Größe der Anfrage, die genutzte Funktion und die Verarbeitungszeit. Mehr dazu unter [Apple Intelligence & Datenschutz](https://www.apple.com/legal/privacy/data/de/intelligence-engine/). Wenn du das nicht möchtest, schalte in der App unter Einstellungen > Komfort „Apple PCC für Belege verwenden“ aus. Belege werden dann nur auf deinem iPhone gelesen, eventuell weniger genau.
+- **iCloud-Sync (freiwillig, Supervivo+):** Die in Abschnitt 8 genannten Einträge werden bei Änderungen verschlüsselt an Apples iCloud gesendet und bleiben dort, bis du sie löschst. Sie können in den USA oder in anderen Ländern gespeichert werden, in denen Apple Rechenzentren betreibt. Ohne Sync wird nichts gesendet.
+
+Für Übermittlungen in die USA stützen wir uns auf das EU-US Data Privacy Framework (einschließlich der Erweiterungen für das Vereinigte Königreich und die Schweiz), wenn der Anbieter zertifiziert ist, und sonst auf die Standardvertragsklauseln der Europäischen Kommission.
+
+Wir sitzen in der Republik Korea. Die Europäische Kommission hat festgestellt, dass Korea ein angemessenes Datenschutzniveau bietet (Angemessenheitsbeschluss vom 17. Dezember 2021).
+
+## 7. Wie lange wir Daten aufbewahren
+
+- **Deine Einträge in der App:** Sie bleiben auf deinem Gerät, bis du sie in der App löschst oder die App löschst. Gelöschte Ausgaben und Einnahmen bleiben zum Wiederherstellen im Eintragsprotokoll, bis du sie dort entfernst oder deine Einträge zurücksetzt. Wir haben keine Kopie.
+- **Automatische Backups auf deinem Gerät:** Sie können Einträge enthalten, die du gelöscht hast. Die letzten fünf täglichen Backups bleiben erhalten. Backups vor einer größeren Änderung, etwa einem Update oder einer Wiederherstellung, werden nach 30 Tagen gelöscht, bis auf das neueste. Wenn du die App löschst, sind alle weg.
+- **Mit iCloud synchronisierte Einträge:** Sie bleiben, bis du sie löschst. Die App zu löschen, den Sync auszuschalten oder das Abo zu beenden entfernt sie nicht (Abschnitt 8).
+- **Fehlerberichte:** Die letzten fünf bleiben auf deinem Gerät. „App zurücksetzen“ entfernt sie nicht, das Löschen der App schon.
+- **E-Mails und Nachrichten über das Formular:** Wir bewahren sie ein Jahr auf, nachdem deine Frage beantwortet oder das Problem behoben ist, und löschen sie dann, auch aus dem Papierkorb. Länger nur, wenn das Gesetz es verlangt.
+
+## 8. iCloud-Sync und Backups
+
+iCloud-Sync gehört zu Supervivo+. Er ist aus, bis du ihn in den Einstellungen der App einschaltest.
+
+- Synchronisiert werden Ausgaben und Einnahmen (mit Notizen), Fixkosten, Ratenkäufe, Karten (mit den letzten vier Ziffern) und Kartenabrechnungen, Kredite, Ziele, Geldbörsen und häufige Ausgaben sowie dein Monatseinkommen, Sparziel, Budget, deine Kategorien und dein Kontostand. Wenn du die Währung der App änderst, wird auch der Wechselkurs der Umrechnung synchronisiert. Uhrzeiten für Mitteilungen und Anzeigeeinstellungen bleiben auf dem jeweiligen Gerät.
+- Die Einträge liegen in deinem privaten iCloud-Speicher, den wir nicht einsehen können. Apple verschlüsselt sie bei der Übertragung und auf seinen Servern. Sie sind nicht Ende-zu-Ende-verschlüsselt, die Schlüssel verwaltet also Apple.
+- Wenn du bei eingeschaltetem Sync einen Eintrag löschst, wird er auch in iCloud und auf deinen anderen synchronisierten Geräten gelöscht. Wenn du bei „Einträge zurücksetzen“ die Option „Nur auf diesem Gerät“ wählst oder „App zurücksetzen“ nutzt, werden nur die Einträge auf diesem Gerät gelöscht, und der Sync wird ausgeschaltet.
+- Wenn du den Sync ausschaltest oder dein Abo endet, wird nicht mehr synchronisiert. Die Einträge auf deinem Gerät und in iCloud bleiben, wie sie sind.
+- Um alles aus iCloud zu löschen, schalte zuerst den Sync auf allen Geräten aus. Lösche dann auf deinem iPhone unter Einstellungen > dein Name > iCloud > Speicher die Daten von Supervivo. Ist der Sync noch auf einem Gerät an, lädt es seine Einträge wieder hoch.
+
+Backup-Dateien (.supervivo) und CSV-Exporte enthalten deine Einträge und sind nicht verschlüsselt. Wo du sie aufbewahrst und mit wem du sie teilst, entscheidest du.
+
+Wenn iCloud-Backup auf deinem iPhone aktiviert ist, können deine Einträge darin enthalten sein. Dieses Backup gehört zu deinem Apple Account und unterliegt der Datenschutzrichtlinie von Apple. Wir haben keinen Zugriff darauf.
+
+## 9. Deine Rechte
+
+Für alles, was du uns per E-Mail oder über das Formular geschickt hast, kannst du von uns verlangen,
+
+- dir zu zeigen, was wir haben, und dir eine Kopie zu geben (Art. 15), auch in einem übertragbaren Format (Art. 20);
+- es zu berichtigen (Art. 16) oder zu löschen (Art. 17);
+- die Nutzung einzuschränken (Art. 18);
+- die Nutzung zu beenden, soweit wir uns auf berechtigte Interessen stützen (Art. 21).
+
+Schreib einfach an help@devsworker.com. Wir antworten innerhalb eines Monats. Deine Einträge in der App kannst du jederzeit selbst ändern oder löschen.
+
+Du kannst dich außerdem bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere in dem EU-Land, in dem du wohnst oder arbeitest. In Deutschland ist das die Aufsichtsbehörde deines Bundeslandes, in Österreich die Datenschutzbehörde (dsb.gv.at).
+
+## 10. Cookies und Tracking
+
+Die App nutzt keine Cookies, keine Werbe-ID (IDFA) und keine Analyse- oder Tracking-Tools. Sie verfolgt dich nicht über andere Apps oder Websites hinweg.
+
+## 11. Kinder
+
+Die App hat keine Benutzerkonten und fragt nicht nach deinem Alter. Wenn du unter 16 bist (oder unter einem niedrigeren Alter, das in deinem Land gilt), frag bitte deine Eltern oder einen Erziehungsberechtigten, bevor du uns schreibst. Wenn wir merken, dass uns ein Kind ohne diese Zustimmung geschrieben hat, löschen wir die Nachricht.
+
+## 12. Sicherheit
+
+Deine Einträge liegen im privaten Speicher der App, geschützt durch deinen Code und den iOS-Datenschutz. Wir betreiben keinen Server, der personenbezogene Daten speichert. Der Server für die Kartenliste (Abschnitt 5) prüft nur, ob es die echte App ist, und behält nicht, was er empfängt. Auf unser Postfach haben nur wir Zugriff, und es ist mit Zwei-Faktor-Authentifizierung geschützt.
+
+## 13. Änderungen
+
+Wenn wir diese Datenschutzerklärung ändern, veröffentlichen wir die neue Fassung hier und weisen in den Update-Hinweisen der App mindestens 7 Tage vorher darauf hin, bei wichtigen Änderungen deiner Rechte 30 Tage vorher.
+
+Frühere Fassung: [21. November 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+
+## 14. Kontakt
+
+help@devsworker.com
+
+
+Diese Seite ist eine Übersetzung des englischen Originals. Bei Abweichungen gilt das [englische Original](https://tsusuu.github.io/supervivo-legal/en/privacy/2027-01-31/).

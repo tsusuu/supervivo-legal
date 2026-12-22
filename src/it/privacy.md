@@ -2,6 +2,8 @@
 
 Data di entrata in vigore: 21 novembre 2026
 
+**Prossima modifica:** dal 31 gennaio 2027 si applica una nuova informativa sulla privacy. Aggiunge la lettura degli scontrini con Private Cloud Compute di Apple, la sincronizzazione iCloud e gli acquisti Supervivo+. [Leggi la nuova informativa](https://tsusuu.github.io/supervivo-legal/it/privacy/2027-01-31/)
+
 Supervivo è un'app per iOS realizzata da Devsworker («noi»). Questa informativa spiega quali dati personali entrano in gioco quando usi l'app o ci scrivi, a cosa servono e quali diritti hai. Vale ovunque tu usi l'app, compresi lo Spazio economico europeo (SEE), il Regno Unito e la Svizzera.
 
 ## 1. In breve

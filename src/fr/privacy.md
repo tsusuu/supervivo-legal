@@ -2,6 +2,8 @@
 
 Date d'entrée en vigueur : 21 novembre 2026
 
+**Changement à venir :** une nouvelle politique de confidentialité s'applique à partir du 31 janvier 2027. Elle ajoute la lecture des reçus avec Private Cloud Compute d'Apple, la synchronisation iCloud et les achats Supervivo+. [Lire la nouvelle politique](https://tsusuu.github.io/supervivo-legal/fr/privacy/2027-01-31/)
+
 Supervivo est une app iOS conçue par Devsworker (« nous »). Cette politique explique quelles données personnelles sont concernées quand vous utilisez l'app ou que vous nous écrivez, à quoi elles servent et quels sont vos droits. Elle s'applique partout où vous utilisez l'app, y compris dans l'Espace économique européen (EEE), au Royaume-Uni et en Suisse.
 
 ## 1. L'essentiel
