@@ -7,7 +7,7 @@ Supervivo è un'app per iOS realizzata da Devsworker («noi»). Questa informati
 ## 1. In breve
 
 - Quello che inserisci nell'app (spese, entrate, carte, prestiti, obiettivi, impostazioni) è conservato **sul tuo iPhone**. Non arriva mai a noi e non possiamo vederlo.
-- Quando scatti o scegli la foto di uno scontrino, sugli iPhone con iOS 27 o successivo compatibili con Apple Intelligence la foto e il testo letto vengono inviati a Private Cloud Compute di Apple. Puoi disattivarlo nelle impostazioni dell'app (sezione 6).
+- Quando scatti o scegli la foto di uno scontrino, l'app legge importo, data e negozio. La foto e il testo letto vengono inviati a Private Cloud Compute di Apple solo se dai il consenso. Altrimenti gli scontrini vengono letti solo sul tuo iPhone (sezione 6).
 - Se attivi la sincronizzazione iCloud, i tuoi dati sono conservati anche nel tuo iCloud. È disattivata finché non la attivi tu (sezione 8).
 - La lettura di foto e screenshot, la sincronizzazione iCloud e Supervivo+ sono per ora disponibili solo con l'App Store della Corea del Sud.
 - Non serve creare un account e l'app non ha pubblicità, statistiche né tracciamento.
@@ -24,7 +24,7 @@ Email: help@devsworker.com
 | Dati | Perché | Dove sono conservati | Base giuridica (GDPR) |
 |---|---|---|---|
 | I tuoi dati nell'app: importi e date di spese ed entrate, note, categorie, nomi delle carte, ultime quattro cifre di una carta (facoltative), giorni di addebito, saldo del conto (facoltativo), prestiti, obiettivi, spese fisse, impostazioni | Calcolare il tuo budget giornaliero e mostrarlo nell'app e nei widget | Sul tuo dispositivo; anche nel tuo iCloud se attivi la sincronizzazione (sezione 8) | Non serve: non riceviamo mai questi dati |
-| Lettura degli scontrini (facoltativa): la foto che scatti o scegli, il testo letto e i nomi delle tue categorie | Compilare importo, data, negozio e categoria | Non conservati. Elaborati sul tuo dispositivo o da Private Cloud Compute di Apple (sezione 6) | Art. 6, par. 1, lett. b), per fornirti la funzione che usi |
+| Lettura degli scontrini (facoltativa): la foto che scatti o scegli, il testo letto e i nomi delle tue categorie | Compilare importo, data, negozio e categoria | Non conservati. Elaborati sul tuo dispositivo e, se dai il consenso, anche da Private Cloud Compute di Apple (sezione 6) | Art. 6, par. 1, lett. b), per fornirti la funzione che usi; art. 6, par. 1, lett. a), il tuo consenso, per l'invio ad Apple |
 | Acquisti Supervivo+: prodotto, periodo ed eventuale rimborso, come comunicati da Apple al tuo dispositivo | Sbloccare le funzioni a pagamento e avvisarti prima che finisca la prova gratuita | Solo sul tuo dispositivo | Non serve: non riceviamo mai questi dati |
 | Email di feedback (facoltative): il tuo indirizzo email, il messaggio, la versione dell'app e di iOS che l'app aggiunge all'email e, se scegli di includerle, le segnalazioni di errore | Risponderti e correggere errori | La nostra casella di posta (sezione 6) | Art. 6, par. 1, lett. b), per gestire la tua richiesta; art. 6, par. 1, lett. f), il nostro legittimo interesse a correggere errori |
 | Modulo di contatto (facoltativo): il tuo indirizzo email, il nome se lo indichi, il messaggio e la lingua della pagina | Risponderti | La nostra casella di posta (sezione 6) | Art. 6, par. 1, lett. b), per gestire la tua richiesta |
@@ -42,7 +42,7 @@ Tutti i permessi sono facoltativi. Se rifiuti, smette di funzionare solo la funz
 | Permesso | A cosa serve | Come funziona |
 |---|---|---|
 | Notifiche | Promemoria per il giorno di paga, la fine della giornata e gli obiettivi delle carte | Programmate sul tuo iPhone, senza nessun server |
-| Fotocamera e Foto | Leggere uno scontrino o un accredito così non devi digitarlo | La foto serve solo a leggere i valori e non viene conservata. Le foto degli scontrini possono essere inviate a Private Cloud Compute di Apple (sezione 6) |
+| Fotocamera e Foto | Leggere uno scontrino o un accredito così non devi digitarlo | La foto serve solo a leggere i valori e non viene conservata. Le foto degli scontrini vengono inviate a Private Cloud Compute di Apple solo se dai il consenso (sezione 6) |
 
 Quando scegli un'immagine dalla libreria, l'app riceve solo quella. Le foto delle entrate e gli screenshot di pagamenti che condividi con l'app vengono letti solo sul tuo iPhone. L'app salva solo i valori che controlli e confermi. I modelli di IA di Apple possono leggere male un valore, quindi puoi correggerlo prima di salvare.
 
@@ -64,7 +64,7 @@ Non vendiamo né condividiamo i tuoi dati personali.
 
 - **Modulo di contatto:** il tuo messaggio passa da Cloudflare (Cloudflare, Inc., USA), che gestisce il modulo, e da Resend (Resend, Inc., USA), che lo recapita come email nella nostra casella. Nessuno dei due conserva il messaggio per noi. Il tuo indirizzo IP viene controllato per un attimo per bloccare lo spam e non viene conservato.
 - **La nostra casella di posta:** le email sono ricevute e conservate con iCloud Mail di Apple (Apple Inc., USA; per gli utenti del SEE, Apple Distribution International Ltd., Irlanda). Possono essere conservate negli USA o in altri Paesi dove Apple ha data center.
-- **Lettura degli scontrini (Private Cloud Compute di Apple):** quando leggi uno scontrino, la foto, il testo letto e i nomi delle tue categorie vengono inviati cifrati ad Apple Inc. (USA). Possono essere trattati negli USA o in altri Paesi dove Apple gestisce questi server. Apple dichiara di non conservare il contenuto dopo aver restituito il risultato e di poter raccogliere informazioni limitate che non rivelano il contenuto, come la dimensione approssimativa della richiesta, la funzione usata e il tempo di elaborazione. Vedi [Apple Intelligence e privacy](https://www.apple.com/legal/privacy/data/it/intelligence-engine/). Per evitarlo, disattiva «Usa Apple PCC per gli scontrini» in Impostazioni > Comodità nell'app. Gli scontrini verranno letti solo sul tuo iPhone, forse con meno precisione.
+- **Lettura degli scontrini (Private Cloud Compute di Apple):** senza il tuo consenso non viene inviato nulla. L'app te lo chiede prima di inviare il primo scontrino. Se accetti, quando leggi uno scontrino, la foto, il testo letto e i nomi delle tue categorie vengono inviati cifrati ad Apple Inc. (USA). Possono essere trattati negli USA o in altri Paesi dove Apple gestisce questi server. Apple dichiara di non conservare il contenuto dopo aver restituito il risultato e di poter raccogliere informazioni limitate che non rivelano il contenuto, come la dimensione approssimativa della richiesta, la funzione usata e il tempo di elaborazione. Vedi [Apple Intelligence e privacy](https://www.apple.com/legal/privacy/data/it/intelligence-engine/). Se non accetti, non viene inviato nulla. Puoi revocare il consenso in qualsiasi momento: disattiva «Usa Apple PCC per gli scontrini» in Impostazioni > Comodità nell'app. Gli scontrini verranno letti solo sul tuo iPhone, forse con meno precisione.
 - **Sincronizzazione iCloud (facoltativa, Supervivo+):** i dati elencati nella sezione 8 vengono inviati cifrati a iCloud di Apple quando cambiano e vi restano finché non li elimini. Possono essere conservati negli USA o in altri Paesi dove Apple ha data center. Se non attivi la sincronizzazione, non viene inviato nulla.
 
 Per i trasferimenti verso gli USA ci basiamo sul Data Privacy Framework UE-USA (comprese le estensioni per Regno Unito e Svizzera) quando il fornitore è certificato, e altrimenti sulle clausole contrattuali tipo della Commissione europea.
@@ -112,7 +112,7 @@ L'app non usa cookie, l'identificativo pubblicitario (IDFA) né strumenti di sta
 
 ## 11. Minori
 
-L'app non prevede account e non chiede la tua età. Se hai meno di 14 anni (o meno dell'età prevista nel tuo Paese), chiedi a un genitore o a un tutore prima di scriverci. Se scopriamo che un minore ci ha scritto senza questo permesso, eliminiamo il messaggio.
+L'app non prevede account e non chiede la tua età. Se hai meno di 14 anni (o meno dell'età prevista nel tuo Paese), chiedi a un genitore o a un tutore prima di scriverci. Se scopriamo che un minore ci ha scritto senza questo permesso, eliminiamo il messaggio. Se hai meno di 14 anni, un genitore o un tutore deve dare il consenso prima che i tuoi scontrini vengano inviati ad Apple. Senza consenso puoi comunque leggerli sul tuo iPhone.
 
 ## 12. Sicurezza
 
@@ -120,9 +120,9 @@ I tuoi dati si trovano nello spazio privato dell'app, protetti dal codice del di
 
 ## 13. Modifiche a questa informativa
 
-Se modifichiamo questa informativa, pubblicheremo qui la nuova versione e lo segnaleremo nelle note di aggiornamento dell'app almeno 7 giorni prima che si applichi, o 30 giorni prima per modifiche importanti ai tuoi diritti.
+Se questa informativa cambia, lo comunichiamo subito su questa pagina e nelle note di aggiornamento dell'app, e la modifica si applica da quel momento. Qui puoi vedere anche che cosa è cambiato e la versione precedente. Le modifiche che richiedono il tuo consenso si applicano solo se lo dai.
 
-Versione precedente: [21 novembre 2026 (in inglese)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+Versioni precedenti: [24 dicembre 2026 (in inglese)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 novembre 2026 (in inglese)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Contatti
 

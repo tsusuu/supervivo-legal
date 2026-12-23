@@ -1,14 +1,16 @@
 # Politique de confidentialité de Supervivo
 
-Date d'entrée en vigueur : 21 novembre 2026
+Date d'entrée en vigueur : 24 décembre 2026
 
-**Changement à venir :** une nouvelle politique de confidentialité s'applique à partir du 31 janvier 2027. Elle ajoute la lecture des reçus avec Private Cloud Compute d'Apple, la synchronisation iCloud et les achats Supervivo+. [Lire la nouvelle politique](https://tsusuu.github.io/supervivo-legal/fr/privacy/2027-01-31/)
+**Changement à venir :** à partir du 31 janvier 2027, une nouvelle politique de confidentialité couvre aussi la synchronisation iCloud et les achats Supervivo+. [Lire la nouvelle politique](https://tsusuu.github.io/supervivo-legal/fr/privacy/2027-01-31/)
 
 Supervivo est une app iOS conçue par Devsworker (« nous »). Cette politique explique quelles données personnelles sont concernées quand vous utilisez l'app ou que vous nous écrivez, à quoi elles servent et quels sont vos droits. Elle s'applique partout où vous utilisez l'app, y compris dans l'Espace économique européen (EEE), au Royaume-Uni et en Suisse.
 
 ## 1. L'essentiel
 
-- Ce que vous saisissez dans l'app (dépenses, revenus, cartes, prêts, objectifs, réglages) reste **sur votre iPhone**. Cela ne nous parvient jamais et nous ne pouvons pas le voir.
+- Ce que vous saisissez dans l'app (dépenses, revenus, cartes, prêts, objectifs, réglages) est stocké **sur votre iPhone**. Cela ne nous parvient jamais et nous ne pouvons pas le voir.
+- Quand vous prenez ou choisissez la photo d'un reçu, l'app lit le montant, la date et le commerce. La photo et le texte lu ne sont envoyés à Private Cloud Compute d'Apple que si vous donnez votre accord. Sinon, les reçus sont lus uniquement sur votre iPhone (section 6).
+- La lecture des reçus est disponible à partir de la version 1.2.5 et uniquement avec l'App Store sud-coréen.
 - Pas de compte à créer, et l'app ne contient ni publicité, ni statistiques, ni pistage.
 - Nous ne recevons de données personnelles que si vous nous écrivez, par e-mail (« Envoyer un avis » dans l'app) ou via le formulaire de contact de notre site.
 
@@ -23,10 +25,11 @@ E-mail : help@devsworker.com
 | Données | Pourquoi | Où elles sont stockées | Base légale (RGPD) |
 |---|---|---|---|
 | Vos données dans l'app : montants et dates des dépenses et revenus, notes, catégories, noms des cartes et jours de prélèvement, prêts, objectifs, dépenses fixes, réglages | Calculer votre budget quotidien et l'afficher dans l'app et les widgets | Uniquement sur votre appareil | Sans objet : nous ne recevons jamais ces données |
+| Lecture des reçus (facultatif) : la photo que vous prenez ou choisissez, le texte lu et les noms de vos catégories | Remplir le montant, la date, le commerce et la catégorie | Non conservées. Traitées sur votre appareil et, si vous donnez votre accord, par Private Cloud Compute d'Apple (section 6) | Art. 6, par. 1, b), pour fournir la fonction que vous utilisez ; art. 6, par. 1, a), votre consentement, pour l'envoi à Apple |
 | E-mails d'avis (facultatif) : votre adresse e-mail, votre message, et la version de l'app et d'iOS que l'app ajoute à l'e-mail | Vous répondre et corriger les bugs | Notre boîte mail (section 6) | Art. 6, par. 1, b), pour traiter votre demande ; art. 6, par. 1, f), notre intérêt légitime à corriger les bugs |
 | Formulaire de contact (facultatif) : votre adresse e-mail, votre nom si vous l'indiquez, votre message et la langue de la page | Vous répondre | Notre boîte mail (section 6) | Art. 6, par. 1, b), pour traiter votre demande |
 
-Nous ne traitons ni numéros de carte, ni numéros de compte bancaire, ni numéros de pièce d'identité, ni catégories particulières de données (art. 9 RGPD), ni votre position, ni vos contacts. Nous ne faisons pas de profilage et ne prenons aucune décision automatisée à votre sujet.
+Nous ne demandons pas et ne conservons pas séparément de numéros de carte complets, de numéros de compte bancaire, de numéros de pièce d'identité, de catégories particulières de données (art. 9 RGPD), votre position ni vos contacts. Si un reçu ou une alerte de paiement en contient, l'app ne garde que ce qui est utile à l'entrée, comme le montant, la date et le commerce. Nous ne faisons pas de profilage et ne prenons aucune décision automatisée à votre sujet.
 
 Vous pouvez utiliser toutes les fonctions de l'app sans jamais nous écrire.
 
@@ -37,7 +40,9 @@ Toutes les autorisations sont facultatives. Si vous refusez, seule la fonction c
 | Autorisation | À quoi elle sert | Comment ça marche |
 |---|---|---|
 | Notifications | Rappels pour le jour de paie, la fin de la journée et les objectifs de carte | Programmées sur votre iPhone, sans aucun serveur |
-| Appareil photo et Photos | Lire un ticket de caisse pour vous éviter de le saisir | La photo est lue sur votre iPhone avec la reconnaissance de texte intégrée d'Apple et n'est jamais envoyée. Si vous la gardez avec une entrée, elle reste sur votre iPhone |
+| Appareil photo et Photos | Lire un ticket de caisse pour vous éviter de le saisir | La photo sert uniquement à lire les valeurs et n'est pas conservée. Les photos de reçus ne sont envoyées à Private Cloud Compute d'Apple que si vous donnez votre accord (section 6) |
+
+Quand vous choisissez une image dans votre photothèque, l'app ne reçoit que cette image. L'app n'enregistre que les valeurs que vous vérifiez et confirmez. Les modèles d'IA d'Apple peuvent mal lire une valeur : vous pouvez la corriger avant d'enregistrer.
 
 Le verrouillage par Face ID utilise le réglage « Exiger Face ID » d'iOS. L'app ne voit jamais les données de votre visage. Les widgets sont créés à partir des données de votre iPhone et n'envoient rien. Vous pouvez masquer les montants sur l'écran verrouillé dans les réglages de l'app.
 
@@ -51,6 +56,7 @@ Nous ne vendons ni ne partageons vos données personnelles.
 
 - **Formulaire de contact :** votre message passe par Cloudflare (Cloudflare, Inc., États-Unis), qui fait tourner le formulaire, et par Resend (Resend, Inc., États-Unis), qui le livre dans notre boîte mail sous forme d'e-mail. Aucun des deux ne conserve le message pour nous. Votre adresse IP est vérifiée un court instant pour bloquer le spam et n'est pas conservée.
 - **Notre boîte mail :** les e-mails sont reçus et stockés avec iCloud Mail d'Apple (Apple Inc., États-Unis ; pour les utilisateurs de l'EEE, Apple Distribution International Ltd., Irlande). Ils peuvent être stockés aux États-Unis ou dans d'autres pays où Apple a des centres de données.
+- **Lecture des reçus (Private Cloud Compute d'Apple) :** rien n'est envoyé sans votre accord. L'app vous le demande avant d'envoyer le premier reçu. Si vous acceptez, quand vous lisez un reçu, la photo, le texte lu et les noms de vos catégories sont envoyés chiffrés à Apple Inc. (États-Unis). Ils peuvent être traités aux États-Unis ou dans d'autres pays où Apple exploite ces serveurs. Apple indique ne pas conserver le contenu après avoir renvoyé le résultat et pouvoir recueillir des informations limitées qui ne révèlent pas le contenu, comme la taille approximative de la requête, la fonction utilisée et le temps de traitement. Voir [Apple Intelligence et confidentialité](https://www.apple.com/legal/privacy/data/fr/intelligence-engine/). Si vous refusez, rien n'est envoyé. Vous pouvez retirer votre accord à tout moment : désactivez « Utiliser Apple PCC pour les reçus » dans Réglages > Confort de l'app. Les reçus sont alors lus uniquement sur votre iPhone, parfois avec moins de précision.
 
 Pour les transferts vers les États-Unis, nous nous appuyons sur le cadre de protection des données UE-États-Unis (y compris ses extensions au Royaume-Uni et à la Suisse) lorsque le prestataire est certifié, et sinon sur les clauses contractuelles types de la Commission européenne.
 
@@ -86,7 +92,7 @@ L'app n'utilise ni cookies, ni identifiant publicitaire (IDFA), ni outils de sta
 
 ## 11. Enfants
 
-L'app ne collecte pas de données personnelles et ne demande pas votre âge. Si vous avez moins de 15 ans (ou l'âge inférieur applicable dans votre pays), demandez à un parent ou à un tuteur avant de nous écrire. Si nous apprenons qu'un enfant nous a écrit sans cet accord, nous supprimons le message.
+L'app n'a pas de compte utilisateur et ne demande pas votre âge. Si vous avez moins de 15 ans (ou l'âge inférieur applicable dans votre pays), demandez à un parent ou à un tuteur avant de nous écrire. Si nous apprenons qu'un enfant nous a écrit sans cet accord, nous supprimons le message. Si vous avez moins de 14 ans, un parent ou un tuteur doit donner son accord avant l'envoi de vos reçus à Apple. Sans cet accord, vous pouvez toujours les lire sur votre iPhone.
 
 ## 12. Sécurité
 
@@ -94,7 +100,11 @@ Vos données se trouvent dans l'espace de stockage privé de l'app, protégées 
 
 ## 13. Modifications de cette politique
 
-Si nous modifions cette politique, nous publierons la nouvelle version ici et le signalerons dans les notes de mise à jour de l'app au moins 7 jours avant son application, ou 30 jours avant pour un changement important touchant vos droits.
+Si cette politique change, nous l'annonçons aussitôt sur cette page et dans les notes de mise à jour de l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
+
+Changements du 24 décembre 2026 : nous avons ajouté la lecture des reçus, qui sont envoyés à Apple si vous donnez votre accord (sections 1, 3, 4, 6 et 11). Les versions précédentes indiquaient que les photos de reçus n'étaient jamais envoyées. Par ailleurs, nous annoncions auparavant les changements 7 jours à l'avance, ou 30 jours pour les plus importants. Ils s'appliquent désormais dès leur annonce.
+
+Version précédente : [21 novembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Contact
 

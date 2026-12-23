@@ -9,7 +9,7 @@ Supervivo is an iOS app made by Devsworker ("we", "us"). This policy covers what
 ## 1. The short version
 
 - What you enter in the app (spending, income, cards, loans, goals, settings) is stored **on your iPhone**. We never receive it and can't see it.
-- When you take or choose a receipt photo, the photo and the text read from it are sent to Apple's Private Cloud Compute on iPhones with iOS 27 or later that support Apple Intelligence. You can turn this off in the app's settings (section 6).
+- When you take or choose a receipt photo, the app reads the amount, date and shop. The photo and the text read from it are sent to Apple's Private Cloud Compute only if you agree. If you don't, receipts are read only on your iPhone (section 6).
 - If you turn on iCloud sync, your records are also stored in your own iCloud. It's off until you turn it on (section 8).
 - Photo and screenshot reading, iCloud sync and Supervivo+ are currently offered only with the South Korean App Store.
 - There's no account to create, and the app has no ads, analytics or tracking.
@@ -26,7 +26,7 @@ Email: help@devsworker.com
 | Data | Why | Where it's kept | Legal basis (GDPR) |
 |---|---|---|---|
 | Your records in the app: amounts and dates of spending and income, notes, categories, card names, the last four digits of a card (optional), payment days, account balance (optional), loans, goals, fixed expenses, settings | To work out your daily budget and show it in the app and widgets | On your device; also in your own iCloud if you turn on sync (section 8) | None needed: we never receive this data |
-| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category | Not stored. Read on your device or by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use |
+| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category | Not stored. Read on your device and, if you agree, by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use; Art. 6(1)(a), your consent, for sending it to Apple |
 | Supervivo+ purchases: the product, period and refund status that Apple provides to your device | To unlock paid features and remind you before a free trial ends | On your device only | None needed: we never receive this data |
 | Feedback emails (optional): your email address, your message, the app and iOS version that the app adds to the email, and error reports if you choose to include them | To answer you and fix bugs | Our mailbox (section 6) | Art. 6(1)(b), to handle your request; Art. 6(1)(f), our legitimate interest in fixing bugs |
 | Contact form (optional): your email address, your name if you give it, your message and the page language | To answer you | Our mailbox (section 6) | Art. 6(1)(b), to handle your request |
@@ -44,7 +44,7 @@ Every permission is optional. If you say no, only the feature that needs it stop
 | Permission | What it's for | How it works |
 |---|---|---|
 | Notifications | Reminders for payday, the end of the day and card goals | Scheduled on your iPhone; no server is involved |
-| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in | The photo is used only to read the values and isn't stored. Receipt photos may be sent to Apple's Private Cloud Compute (section 6) |
+| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in | The photo is used only to read the values and isn't stored. Receipt photos are sent to Apple's Private Cloud Compute only if you agree (section 6) |
 
 When you choose a picture from your library, the app gets only that picture. Income photos and payment screenshots you share with the app are read only on your iPhone. The app saves only the values you check and confirm. Apple's AI models may misread a value, so you can correct it before saving.
 
@@ -66,7 +66,7 @@ We don't sell or share your personal data.
 
 - **Contact form:** your message goes through Cloudflare (Cloudflare, Inc., USA), which runs the form, and Resend (Resend, Inc., USA), which delivers it to our mailbox as an email. Neither keeps the message for us. Your IP address is checked briefly to stop spam and isn't stored.
 - **Our mailbox:** emails are received and stored with Apple's iCloud Mail (Apple Inc., USA; for EEA users, Apple Distribution International Ltd., Ireland). They may be stored in the USA or other countries where Apple runs data centers.
-- **Receipt reading (Apple Private Cloud Compute):** the receipt photo, the text read from it and your category names are sent encrypted to Apple Inc. (USA) when you read a receipt. They may be processed in the USA or other countries where Apple runs these servers. Apple says it doesn't keep the content after returning the result, and that it may collect limited information that doesn't reveal the content, such as the approximate size of a request, the feature used and the processing time. See [Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/). To stop this, turn off "Use Apple PCC for receipts" in Settings > Convenience. Receipts are then read only on your iPhone, which may be less accurate.
+- **Receipt reading (Apple Private Cloud Compute):** nothing is sent unless you agree. The app asks you before the first receipt is sent. If you agree, the receipt photo, the text read from it and your category names are sent encrypted to Apple Inc. (USA) when you read a receipt. They may be processed in the USA or other countries where Apple runs these servers. Apple says it doesn't keep the content after returning the result, and that it may collect limited information that doesn't reveal the content, such as the approximate size of a request, the feature used and the processing time. See [Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/). If you say no, nothing is sent. You can withdraw your consent at any time by turning off "Use Apple PCC for receipts" in Settings > Convenience. Receipts are then read only on your iPhone, which may be less accurate.
 - **iCloud sync (optional, Supervivo+):** the records listed in section 8 are sent encrypted to Apple's iCloud when they change, and stay there until you delete them. They may be stored in the USA or other countries where Apple runs data centers. If you don't turn on sync, nothing is sent.
 
 For transfers to the USA, we rely on the EU-U.S. Data Privacy Framework (including its UK and Swiss extensions) where the provider is certified, and on the European Commission's Standard Contractual Clauses otherwise.
@@ -114,7 +114,7 @@ The app uses no cookies, no advertising identifier (IDFA) and no analytics or tr
 
 ## 11. Children
 
-The app has no accounts and doesn't ask for your age. If you're under 16 (or a lower age that applies in your country), please ask a parent or guardian before writing to us. If we find out a child has written to us without that permission, we'll delete the message.
+The app has no accounts and doesn't ask for your age. If you're under 16 (or a lower age that applies in your country), please ask a parent or guardian before writing to us. If we find out a child has written to us without that permission, we'll delete the message. If you're under 14, a parent or guardian must agree before your receipts are sent to Apple. You can still have them read on your iPhone without agreeing.
 
 ## 12. Security
 
@@ -122,9 +122,9 @@ Your records sit in the app's private storage, protected by your passcode and iO
 
 ## 13. Changes to this policy
 
-If we change this policy, we'll post the new version here and mention it in the app's update notes at least 7 days before it applies, or 30 days before for important changes to your rights.
+If this policy changes, we'll announce it right away on this page and in the app's update notes, and it applies from then on. You can also see what changed and the previous version here. A change that needs your consent applies only if you give it.
 
-Previous version: [21 November 2026](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+Previous versions: [24 December 2026](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 November 2026](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Contact
 

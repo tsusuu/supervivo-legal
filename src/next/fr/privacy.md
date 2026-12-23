@@ -7,7 +7,7 @@ Supervivo est une app iOS conçue par Devsworker (« nous »). Cette politique e
 ## 1. L'essentiel
 
 - Ce que vous saisissez dans l'app (dépenses, revenus, cartes, prêts, objectifs, réglages) est stocké **sur votre iPhone**. Cela ne nous parvient jamais et nous ne pouvons pas le voir.
-- Quand vous prenez ou choisissez la photo d'un reçu, la photo et le texte lu sont envoyés à Private Cloud Compute d'Apple sur les iPhone sous iOS 27 ou version ultérieure compatibles avec Apple Intelligence. Vous pouvez désactiver cet envoi dans les réglages de l'app (section 6).
+- Quand vous prenez ou choisissez la photo d'un reçu, l'app lit le montant, la date et le commerce. La photo et le texte lu ne sont envoyés à Private Cloud Compute d'Apple que si vous donnez votre accord. Sinon, les reçus sont lus uniquement sur votre iPhone (section 6).
 - Si vous activez la synchronisation iCloud, vos données sont aussi stockées dans votre propre iCloud. Elle reste désactivée tant que vous ne l'activez pas (section 8).
 - La lecture des photos et captures d'écran, la synchronisation iCloud et Supervivo+ ne sont proposées pour l'instant qu'avec l'App Store sud-coréen.
 - Pas de compte à créer, et l'app ne contient ni publicité, ni statistiques, ni pistage.
@@ -24,7 +24,7 @@ E-mail : help@devsworker.com
 | Données | Pourquoi | Où elles sont stockées | Base légale (RGPD) |
 |---|---|---|---|
 | Vos données dans l'app : montants et dates des dépenses et revenus, notes, catégories, noms des cartes, quatre derniers chiffres d'une carte (facultatif), jours de prélèvement, solde du compte (facultatif), prêts, objectifs, dépenses fixes, réglages | Calculer votre budget quotidien et l'afficher dans l'app et les widgets | Sur votre appareil ; aussi dans votre propre iCloud si vous activez la synchronisation (section 8) | Sans objet : nous ne recevons jamais ces données |
-| Lecture des reçus (facultatif) : la photo que vous prenez ou choisissez, le texte lu et les noms de vos catégories | Remplir le montant, la date, le commerce et la catégorie | Non conservées. Traitées sur votre appareil ou par Private Cloud Compute d'Apple (section 6) | Art. 6, par. 1, b), pour fournir la fonction que vous utilisez |
+| Lecture des reçus (facultatif) : la photo que vous prenez ou choisissez, le texte lu et les noms de vos catégories | Remplir le montant, la date, le commerce et la catégorie | Non conservées. Traitées sur votre appareil et, si vous donnez votre accord, par Private Cloud Compute d'Apple (section 6) | Art. 6, par. 1, b), pour fournir la fonction que vous utilisez ; art. 6, par. 1, a), votre consentement, pour l'envoi à Apple |
 | Achats Supervivo+ : le produit, la période et un éventuel remboursement, tels qu'Apple les transmet à votre appareil | Activer les fonctions payantes et vous prévenir avant la fin d'un essai gratuit | Uniquement sur votre appareil | Sans objet : nous ne recevons jamais ces données |
 | E-mails d'avis (facultatif) : votre adresse e-mail, votre message, la version de l'app et d'iOS que l'app ajoute à l'e-mail et, si vous choisissez de les joindre, les rapports d'erreur | Vous répondre et corriger les bugs | Notre boîte mail (section 6) | Art. 6, par. 1, b), pour traiter votre demande ; art. 6, par. 1, f), notre intérêt légitime à corriger les bugs |
 | Formulaire de contact (facultatif) : votre adresse e-mail, votre nom si vous l'indiquez, votre message et la langue de la page | Vous répondre | Notre boîte mail (section 6) | Art. 6, par. 1, b), pour traiter votre demande |
@@ -42,7 +42,7 @@ Toutes les autorisations sont facultatives. Si vous refusez, seule la fonction c
 | Autorisation | À quoi elle sert | Comment ça marche |
 |---|---|---|
 | Notifications | Rappels pour le jour de paie, la fin de la journée et les objectifs de carte | Programmées sur votre iPhone, sans aucun serveur |
-| Appareil photo et Photos | Lire un reçu ou un versement pour vous éviter de le saisir | La photo sert uniquement à lire les valeurs et n'est pas conservée. Les photos de reçus peuvent être envoyées à Private Cloud Compute d'Apple (section 6) |
+| Appareil photo et Photos | Lire un reçu ou un versement pour vous éviter de le saisir | La photo sert uniquement à lire les valeurs et n'est pas conservée. Les photos de reçus ne sont envoyées à Private Cloud Compute d'Apple que si vous donnez votre accord (section 6) |
 
 Quand vous choisissez une image dans votre photothèque, l'app ne reçoit que cette image. Les photos de revenus et les captures d'écran de paiement que vous partagez avec l'app sont lues uniquement sur votre iPhone. L'app n'enregistre que les valeurs que vous vérifiez et confirmez. Les modèles d'IA d'Apple peuvent mal lire une valeur : vous pouvez la corriger avant d'enregistrer.
 
@@ -64,7 +64,7 @@ Nous ne vendons ni ne partageons vos données personnelles.
 
 - **Formulaire de contact :** votre message passe par Cloudflare (Cloudflare, Inc., États-Unis), qui fait tourner le formulaire, et par Resend (Resend, Inc., États-Unis), qui le livre dans notre boîte mail sous forme d'e-mail. Aucun des deux ne conserve le message pour nous. Votre adresse IP est vérifiée un court instant pour bloquer le spam et n'est pas conservée.
 - **Notre boîte mail :** les e-mails sont reçus et stockés avec iCloud Mail d'Apple (Apple Inc., États-Unis ; pour les utilisateurs de l'EEE, Apple Distribution International Ltd., Irlande). Ils peuvent être stockés aux États-Unis ou dans d'autres pays où Apple a des centres de données.
-- **Lecture des reçus (Private Cloud Compute d'Apple) :** quand vous lisez un reçu, la photo, le texte lu et les noms de vos catégories sont envoyés chiffrés à Apple Inc. (États-Unis). Ils peuvent être traités aux États-Unis ou dans d'autres pays où Apple exploite ces serveurs. Apple indique ne pas conserver le contenu après avoir renvoyé le résultat et pouvoir recueillir des informations limitées qui ne révèlent pas le contenu, comme la taille approximative de la requête, la fonction utilisée et le temps de traitement. Voir [Apple Intelligence et confidentialité](https://www.apple.com/legal/privacy/data/fr/intelligence-engine/). Pour l'éviter, désactivez « Utiliser Apple PCC pour les reçus » dans Réglages > Confort de l'app. Les reçus sont alors lus uniquement sur votre iPhone, parfois avec moins de précision.
+- **Lecture des reçus (Private Cloud Compute d'Apple) :** rien n'est envoyé sans votre accord. L'app vous le demande avant d'envoyer le premier reçu. Si vous acceptez, quand vous lisez un reçu, la photo, le texte lu et les noms de vos catégories sont envoyés chiffrés à Apple Inc. (États-Unis). Ils peuvent être traités aux États-Unis ou dans d'autres pays où Apple exploite ces serveurs. Apple indique ne pas conserver le contenu après avoir renvoyé le résultat et pouvoir recueillir des informations limitées qui ne révèlent pas le contenu, comme la taille approximative de la requête, la fonction utilisée et le temps de traitement. Voir [Apple Intelligence et confidentialité](https://www.apple.com/legal/privacy/data/fr/intelligence-engine/). Si vous refusez, rien n'est envoyé. Vous pouvez retirer votre accord à tout moment : désactivez « Utiliser Apple PCC pour les reçus » dans Réglages > Confort de l'app. Les reçus sont alors lus uniquement sur votre iPhone, parfois avec moins de précision.
 - **Synchronisation iCloud (facultatif, Supervivo+) :** les données listées à la section 8 sont envoyées chiffrées à iCloud d'Apple quand elles changent et y restent jusqu'à ce que vous les supprimiez. Elles peuvent être stockées aux États-Unis ou dans d'autres pays où Apple a des centres de données. Si vous n'activez pas la synchronisation, rien n'est envoyé.
 
 Pour les transferts vers les États-Unis, nous nous appuyons sur le cadre de protection des données UE-États-Unis (y compris ses extensions au Royaume-Uni et à la Suisse) lorsque le prestataire est certifié, et sinon sur les clauses contractuelles types de la Commission européenne.
@@ -112,7 +112,7 @@ L'app n'utilise ni cookies, ni identifiant publicitaire (IDFA), ni outils de sta
 
 ## 11. Enfants
 
-L'app n'a pas de compte utilisateur et ne demande pas votre âge. Si vous avez moins de 15 ans (ou l'âge inférieur applicable dans votre pays), demandez à un parent ou à un tuteur avant de nous écrire. Si nous apprenons qu'un enfant nous a écrit sans cet accord, nous supprimons le message.
+L'app n'a pas de compte utilisateur et ne demande pas votre âge. Si vous avez moins de 15 ans (ou l'âge inférieur applicable dans votre pays), demandez à un parent ou à un tuteur avant de nous écrire. Si nous apprenons qu'un enfant nous a écrit sans cet accord, nous supprimons le message. Si vous avez moins de 14 ans, un parent ou un tuteur doit donner son accord avant l'envoi de vos reçus à Apple. Sans cet accord, vous pouvez toujours les lire sur votre iPhone.
 
 ## 12. Sécurité
 
@@ -120,9 +120,9 @@ Vos données se trouvent dans l'espace de stockage privé de l'app, protégées 
 
 ## 13. Modifications de cette politique
 
-Si nous modifions cette politique, nous publierons la nouvelle version ici et le signalerons dans les notes de mise à jour de l'app au moins 7 jours avant son application, ou 30 jours avant pour un changement important touchant vos droits.
+Si cette politique change, nous l'annonçons aussitôt sur cette page et dans les notes de mise à jour de l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
 
-Version précédente : [21 novembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+Versions précédentes : [24 décembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 novembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Contact
 

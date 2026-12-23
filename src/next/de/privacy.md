@@ -7,7 +7,7 @@ Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche person
 ## 1. Kurz gesagt
 
 - Was du in der App einträgst (Ausgaben, Einnahmen, Karten, Kredite, Ziele, Einstellungen), liegt **auf deinem iPhone**. Es kommt nie bei uns an, und wir können es nicht sehen.
-- Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, werden das Foto und der gelesene Text auf iPhones mit iOS 27 oder neuer, die Apple Intelligence unterstützen, an Apples Private Cloud Compute gesendet. Du kannst das in den Einstellungen der App ausschalten (Abschnitt 6).
+- Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, liest die App Betrag, Datum und Geschäft. Das Foto und der gelesene Text werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst. Sonst werden Belege nur auf deinem iPhone gelesen (Abschnitt 6).
 - Wenn du iCloud-Sync einschaltest, liegen deine Einträge auch in deiner eigenen iCloud. Der Sync ist aus, bis du ihn einschaltest (Abschnitt 8).
 - Das Lesen von Fotos und Screenshots, iCloud-Sync und Supervivo+ gibt es derzeit nur mit dem südkoreanischen App Store.
 - Du brauchst kein Konto, und die App hat keine Werbung, keine Analyse und kein Tracking.
@@ -24,7 +24,7 @@ E-Mail: help@devsworker.com
 | Daten | Wofür | Wo sie liegen | Rechtsgrundlage (DSGVO) |
 |---|---|---|---|
 | Deine Einträge in der App: Beträge und Daten von Ausgaben und Einnahmen, Notizen, Kategorien, Kartennamen, die letzten vier Ziffern einer Karte (freiwillig), Abbuchungstage, Kontostand (freiwillig), Kredite, Ziele, Fixkosten, Einstellungen | Dein Tagesbudget berechnen und in der App und in Widgets anzeigen | Auf deinem Gerät; mit eingeschaltetem Sync auch in deiner eigenen iCloud (Abschnitt 8) | Entfällt: Wir erhalten diese Daten nie |
-| Belege lesen (freiwillig): das Foto, das du aufnimmst oder auswählst, der gelesene Text und die Namen deiner Kategorien | Betrag, Datum, Geschäft und Kategorie ausfüllen | Wird nicht gespeichert. Verarbeitung auf deinem Gerät oder durch Apples Private Cloud Compute (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um die von dir genutzte Funktion bereitzustellen |
+| Belege lesen (freiwillig): das Foto, das du aufnimmst oder auswählst, der gelesene Text und die Namen deiner Kategorien | Betrag, Datum, Geschäft und Kategorie ausfüllen | Wird nicht gespeichert. Verarbeitung auf deinem Gerät und, wenn du zustimmst, auch durch Apples Private Cloud Compute (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um die von dir genutzte Funktion bereitzustellen; Art. 6 Abs. 1 lit. a, deine Einwilligung, für das Senden an Apple |
 | Käufe von Supervivo+: Produkt, Zeitraum und eine mögliche Erstattung, so wie Apple sie deinem Gerät mitteilt | Bezahlte Funktionen freischalten und dich vor dem Ende einer kostenlosen Testphase erinnern | Nur auf deinem Gerät | Entfällt: Wir erhalten diese Daten nie |
 | Feedback-E-Mails (freiwillig): deine E-Mail-Adresse, deine Nachricht, die App- und iOS-Version, die die App an die E-Mail anhängt, und Fehlerberichte, wenn du sie mitschicken willst | Dir antworten und Fehler beheben | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten; Art. 6 Abs. 1 lit. f, unser berechtigtes Interesse an der Fehlerbehebung |
 | Kontaktformular (freiwillig): deine E-Mail-Adresse, dein Name, falls du ihn angibst, deine Nachricht und die Sprache der Seite | Dir antworten | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten |
@@ -42,7 +42,7 @@ Alle Berechtigungen sind freiwillig. Wenn du ablehnst, funktioniert nur die Funk
 | Berechtigung | Wofür | So funktioniert es |
 |---|---|---|
 | Mitteilungen | Erinnerungen an den Zahltag, das Tagesende und Kartenziele | Werden auf deinem iPhone geplant, ohne Server |
-| Kamera und Fotos | Einen Beleg oder Geldeingang lesen, damit du ihn nicht abtippen musst | Das Foto dient nur zum Lesen der Werte und wird nicht gespeichert. Fotos von Belegen können an Apples Private Cloud Compute gesendet werden (Abschnitt 6) |
+| Kamera und Fotos | Einen Beleg oder Geldeingang lesen, damit du ihn nicht abtippen musst | Das Foto dient nur zum Lesen der Werte und wird nicht gespeichert. Fotos von Belegen werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst (Abschnitt 6) |
 
 Wenn du ein Bild aus deiner Mediathek auswählst, bekommt die App nur dieses Bild. Fotos von Einnahmen und Screenshots von Zahlungen, die du mit der App teilst, werden nur auf deinem iPhone gelesen. Die App speichert nur die Werte, die du prüfst und bestätigst. Apples KI-Modelle können sich verlesen, deshalb kannst du Werte vor dem Speichern korrigieren.
 
@@ -64,7 +64,7 @@ Wir verkaufen deine personenbezogenen Daten nicht und geben sie nicht weiter.
 
 - **Kontaktformular:** Deine Nachricht läuft über Cloudflare (Cloudflare, Inc., USA), das das Formular betreibt, und über Resend (Resend, Inc., USA), das sie als E-Mail in unser Postfach zustellt. Keiner von beiden speichert die Nachricht für uns. Deine IP-Adresse wird kurz geprüft, um Spam abzuwehren, und nicht gespeichert.
 - **Unser Postfach:** E-Mails empfangen und speichern wir mit iCloud Mail von Apple (Apple Inc., USA; für Nutzer im EWR Apple Distribution International Ltd., Irland). Sie können in den USA oder in anderen Ländern gespeichert werden, in denen Apple Rechenzentren betreibt.
-- **Belege lesen (Apples Private Cloud Compute):** Wenn du einen Beleg liest, werden das Foto, der gelesene Text und die Namen deiner Kategorien verschlüsselt an Apple Inc. (USA) gesendet. Sie können in den USA oder in anderen Ländern verarbeitet werden, in denen Apple diese Server betreibt. Apple gibt an, die Inhalte nach der Antwort nicht aufzubewahren und begrenzte Informationen erheben zu können, die den Inhalt nicht verraten, etwa die ungefähre Größe der Anfrage, die genutzte Funktion und die Verarbeitungszeit. Mehr dazu unter [Apple Intelligence & Datenschutz](https://www.apple.com/legal/privacy/data/de/intelligence-engine/). Wenn du das nicht möchtest, schalte in der App unter Einstellungen > Komfort „Apple PCC für Belege verwenden“ aus. Belege werden dann nur auf deinem iPhone gelesen, eventuell weniger genau.
+- **Belege lesen (Apples Private Cloud Compute):** Ohne deine Zustimmung wird nichts gesendet. Die App fragt dich, bevor sie den ersten Beleg sendet. Wenn du zugestimmt hast, werden beim Lesen eines Belegs das Foto, der gelesene Text und die Namen deiner Kategorien verschlüsselt an Apple Inc. (USA) gesendet. Sie können in den USA oder in anderen Ländern verarbeitet werden, in denen Apple diese Server betreibt. Apple gibt an, die Inhalte nach der Antwort nicht aufzubewahren und begrenzte Informationen erheben zu können, die den Inhalt nicht verraten, etwa die ungefähre Größe der Anfrage, die genutzte Funktion und die Verarbeitungszeit. Mehr dazu unter [Apple Intelligence & Datenschutz](https://www.apple.com/legal/privacy/data/de/intelligence-engine/). Wenn du ablehnst, wird nichts gesendet. Du kannst deine Zustimmung jederzeit widerrufen: Schalte dazu in der App unter Einstellungen > Komfort „Apple PCC für Belege verwenden“ aus. Belege werden dann nur auf deinem iPhone gelesen, eventuell weniger genau.
 - **iCloud-Sync (freiwillig, Supervivo+):** Die in Abschnitt 8 genannten Einträge werden bei Änderungen verschlüsselt an Apples iCloud gesendet und bleiben dort, bis du sie löschst. Sie können in den USA oder in anderen Ländern gespeichert werden, in denen Apple Rechenzentren betreibt. Ohne Sync wird nichts gesendet.
 
 Für Übermittlungen in die USA stützen wir uns auf das EU-US Data Privacy Framework (einschließlich der Erweiterungen für das Vereinigte Königreich und die Schweiz), wenn der Anbieter zertifiziert ist, und sonst auf die Standardvertragsklauseln der Europäischen Kommission.
@@ -112,7 +112,7 @@ Die App nutzt keine Cookies, keine Werbe-ID (IDFA) und keine Analyse- oder Track
 
 ## 11. Kinder
 
-Die App hat keine Benutzerkonten und fragt nicht nach deinem Alter. Wenn du unter 16 bist (oder unter einem niedrigeren Alter, das in deinem Land gilt), frag bitte deine Eltern oder einen Erziehungsberechtigten, bevor du uns schreibst. Wenn wir merken, dass uns ein Kind ohne diese Zustimmung geschrieben hat, löschen wir die Nachricht.
+Die App hat keine Benutzerkonten und fragt nicht nach deinem Alter. Wenn du unter 16 bist (oder unter einem niedrigeren Alter, das in deinem Land gilt), frag bitte deine Eltern oder einen Erziehungsberechtigten, bevor du uns schreibst. Wenn wir merken, dass uns ein Kind ohne diese Zustimmung geschrieben hat, löschen wir die Nachricht. Wenn du unter 14 bist, muss ein Elternteil oder Erziehungsberechtigter zustimmen, bevor deine Belege an Apple gesendet werden. Auch ohne Zustimmung kannst du sie auf deinem iPhone lesen lassen.
 
 ## 12. Sicherheit
 
@@ -120,9 +120,9 @@ Deine Einträge liegen im privaten Speicher der App, geschützt durch deinen Cod
 
 ## 13. Änderungen
 
-Wenn wir diese Datenschutzerklärung ändern, veröffentlichen wir die neue Fassung hier und weisen in den Update-Hinweisen der App mindestens 7 Tage vorher darauf hin, bei wichtigen Änderungen deiner Rechte 30 Tage vorher.
+Wenn sich diese Datenschutzerklärung ändert, geben wir das sofort auf dieser Seite und in den Update-Hinweisen der App bekannt. Ab dann gilt die Änderung. Hier siehst du auch, was sich geändert hat, und die frühere Fassung. Änderungen, die deine Einwilligung brauchen, gelten nur, wenn du sie gibst.
 
-Frühere Fassung: [21. November 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+Frühere Fassungen: [24. Dezember 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21. November 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Kontakt
 
