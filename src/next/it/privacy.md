@@ -7,7 +7,7 @@ Supervivo è un'app per iOS realizzata da Devsworker («noi»). Questa informati
 ## 1. In breve
 
 - Quello che inserisci nell'app (spese, entrate, carte, prestiti, obiettivi, impostazioni) è conservato **sul tuo iPhone**. Non arriva mai a noi e non possiamo vederlo.
-- Quando scatti o scegli la foto di uno scontrino, l'app legge importo, data e negozio. La foto e il testo letto vengono inviati a Private Cloud Compute di Apple solo se dai il consenso. Altrimenti gli scontrini vengono letti solo sul tuo iPhone (sezione 6).
+- Quando scatti o scegli la foto di uno scontrino, l'app legge importo, data e negozio. La foto e il testo letto vengono inviati a Private Cloud Compute di Apple solo se dai il consenso. Altrimenti gli scontrini vengono letti solo sul tuo iPhone (sezione 6). Le foto degli scontrini che alleghi a una spesa vengono conservate sul tuo iPhone.
 - Se attivi la sincronizzazione iCloud, i tuoi dati sono conservati anche nel tuo iCloud. È disattivata finché non la attivi tu (sezione 8).
 - La lettura di foto e screenshot, la sincronizzazione iCloud e Supervivo+ sono per ora disponibili solo con l'App Store della Corea del Sud.
 - Non serve creare un account e l'app non ha pubblicità, statistiche né tracciamento.
@@ -24,12 +24,12 @@ Email: help@devsworker.com
 | Dati | Perché | Dove sono conservati | Base giuridica (GDPR) |
 |---|---|---|---|
 | I tuoi dati nell'app: importi e date di spese ed entrate, note, categorie, nomi delle carte, ultime quattro cifre di una carta (facoltative), giorni di addebito, saldo del conto (facoltativo), prestiti, obiettivi, spese fisse, impostazioni | Calcolare il tuo budget giornaliero e mostrarlo nell'app e nei widget | Sul tuo dispositivo; anche nel tuo iCloud se attivi la sincronizzazione (sezione 8) | Non serve: non riceviamo mai questi dati |
-| Lettura degli scontrini (facoltativa): la foto che scatti o scegli, il testo letto e i nomi delle tue categorie | Compilare importo, data, negozio e categoria | Non conservati. Elaborati sul tuo dispositivo e, se dai il consenso, anche da Private Cloud Compute di Apple (sezione 6) | Art. 6, par. 1, lett. b), per fornirti la funzione che usi; art. 6, par. 1, lett. a), il tuo consenso, per l'invio ad Apple |
+| Lettura degli scontrini (facoltativa): la foto che scatti o scegli, il testo letto e i nomi delle tue categorie | Compilare importo, data, negozio e categoria | Le foto che alleghi a una spesa vengono conservate sul tuo dispositivo; il testo letto non viene conservato. Elaborati sul tuo dispositivo e, se dai il consenso, anche da Private Cloud Compute di Apple (sezione 6) | Art. 6, par. 1, lett. b), per fornirti la funzione che usi; art. 6, par. 1, lett. a), il tuo consenso, per l'invio ad Apple |
 | Acquisti Supervivo+: prodotto, periodo ed eventuale rimborso, come comunicati da Apple al tuo dispositivo | Sbloccare le funzioni a pagamento e avvisarti prima che finisca la prova gratuita | Solo sul tuo dispositivo | Non serve: non riceviamo mai questi dati |
 | Email di feedback (facoltative): il tuo indirizzo email, il messaggio, la versione dell'app e di iOS che l'app aggiunge all'email e, se scegli di includerle, le segnalazioni di errore | Risponderti e correggere errori | La nostra casella di posta (sezione 6) | Art. 6, par. 1, lett. b), per gestire la tua richiesta; art. 6, par. 1, lett. f), il nostro legittimo interesse a correggere errori |
 | Modulo di contatto (facoltativo): il tuo indirizzo email, il nome se lo indichi, il messaggio e la lingua della pagina | Risponderti | La nostra casella di posta (sezione 6) | Art. 6, par. 1, lett. b), per gestire la tua richiesta |
 
-Non chiediamo e non conserviamo a parte numeri di carta completi, IBAN, numeri di documenti d'identità, categorie particolari di dati (art. 9 GDPR), la tua posizione né i tuoi contatti. Se uno scontrino o un avviso di pagamento contiene uno di questi dati, l'app conserva solo ciò che serve alla registrazione, come importo, data e negozio. Non facciamo profilazione né prendiamo decisioni automatizzate su di te.
+Non chiediamo e non conserviamo a parte numeri di carta completi, IBAN, numeri di documenti d'identità, categorie particolari di dati (art. 9 GDPR), la tua posizione né i tuoi contatti. Se un avviso di pagamento contiene uno di questi dati, l'app conserva solo ciò che serve alla voce, come importo, data e negozio. Le foto degli scontrini che alleghi restano sul tuo dispositivo così come le hai scattate: copri ciò che non vuoi conservare oppure elimina la foto. Non facciamo profilazione né prendiamo decisioni automatizzate su di te.
 
 Le segnalazioni di errore sono informazioni tecniche che iOS crea quando l'app si blocca, si chiude o usa troppe risorse: modello di iPhone, versione di iOS e dell'app, formato della regione e punto del codice in cui si è fermata. Non contengono le tue spese o entrate. Ne restano solo le ultime cinque, sul tuo dispositivo, e non vengono mai inviate automaticamente. Decidi tu se includerle quando scrivi un'email di feedback.
 
@@ -42,11 +42,11 @@ Tutti i permessi sono facoltativi. Se rifiuti, smette di funzionare solo la funz
 | Permesso | A cosa serve | Come funziona |
 |---|---|---|
 | Notifiche | Promemoria per il giorno di paga, la fine della giornata e gli obiettivi delle carte | Programmate sul tuo iPhone, senza nessun server |
-| Fotocamera e Foto | Leggere uno scontrino o un accredito così non devi digitarlo | La foto serve solo a leggere i valori e non viene conservata. Le foto degli scontrini vengono inviate a Private Cloud Compute di Apple solo se dai il consenso (sezione 6) |
+| Fotocamera e Foto | Leggere uno scontrino o un accredito così non devi digitarlo | La foto dello scontrino viene allegata alla spesa e conservata sul tuo dispositivo. Le foto degli accrediti servono solo a leggere i valori e non vengono conservate. Le foto degli scontrini vengono inviate a Private Cloud Compute di Apple solo se dai il consenso (sezione 6) |
 
-Quando scegli un'immagine dalla libreria, l'app riceve solo quella. Le foto delle entrate e gli screenshot di pagamenti che condividi con l'app vengono letti solo sul tuo iPhone. L'app salva solo i valori che controlli e confermi. I modelli di IA di Apple possono leggere male un valore, quindi puoi correggerlo prima di salvare.
+Quando scegli un'immagine dalla libreria, l'app riceve solo quella. Le foto delle entrate e gli screenshot di pagamenti che condividi con l'app vengono letti solo sul tuo iPhone. La foto di uno scontrino viene conservata con la spesa solo quando controlli i valori e tocchi Salva. Le foto delle entrate, gli screenshot e il testo letto non vengono conservati. I modelli di IA di Apple possono leggere male un valore, quindi puoi correggerlo prima di salvare.
 
-Se usi Comandi Rapidi per registrare automaticamente gli avvisi di carte o banche (Supervivo+), il testo dell'avviso viene letto solo sul tuo iPhone e non viene conservato.
+Se usi Comandi Rapidi per registrare automaticamente gli avvisi di carte o banche (Supervivo+), compresi gli SMS delle società delle carte e le notifiche di KakaoTalk, il testo viene letto solo sul tuo iPhone. L'app conserva solo ciò che serve alla voce, come importo, negozio e carta. Il testo che non è un avviso di pagamento viene scartato, e non vengono conservati né il testo originale né i dati del mittente. Per non registrare due volte lo stesso pagamento, importo, carta e ora restano per un giorno sul tuo dispositivo.
 
 Il blocco con Face ID usa l'impostazione «Richiedi Face ID» di iOS. L'app non vede mai i dati del tuo viso. I widget sono creati con i dati sul tuo iPhone e non inviano nulla. Puoi nascondere gli importi nella schermata di blocco dalle impostazioni dell'app.
 
@@ -75,6 +75,7 @@ Abbiamo sede nella Repubblica di Corea. La Commissione europea ha stabilito che 
 
 - **I tuoi dati nell'app:** restano sul tuo dispositivo finché non li elimini nell'app o elimini l'app. Le spese e le entrate eliminate rimangono nel registro delle modifiche per poterle ripristinare, finché non le togli da lì o azzeri le registrazioni. Non ne abbiamo copie.
 - **Backup automatici sul dispositivo:** possono contenere dati che hai eliminato. Restano gli ultimi cinque backup giornalieri. Quelli creati prima di una modifica importante, come un aggiornamento o un ripristino, vengono eliminati dopo 30 giorni, tranne il più recente. Eliminando l'app spariscono tutti.
+- **Foto degli scontrini:** restano sul tuo dispositivo finché non le elimini. Se elimini una spesa, la foto resta per poter ripristinare entrambe, finché non rimuovi la spesa dal registro delle modifiche. Azzerare i dati o l'app, oppure eliminare l'app, cancella tutte le foto da quel dispositivo. Se ripristinando un backup precedente una spesa scompare, la sua foto resta per 30 giorni per poter tornare indietro, poi viene eliminata quando apri l'app.
 - **Dati sincronizzati con iCloud:** restano finché non li elimini. Eliminare l'app, disattivare la sincronizzazione o terminare l'abbonamento non li cancella (sezione 8).
 - **Segnalazioni di errore:** restano le ultime cinque sul tuo dispositivo. «Azzera app» non le elimina, eliminare l'app sì.
 - **Email e messaggi del modulo:** li conserviamo per un anno dopo aver risposto alla tua domanda o risolto il problema, poi li eliminiamo, anche dal cestino. Li teniamo più a lungo solo se la legge lo richiede.
@@ -83,15 +84,15 @@ Abbiamo sede nella Repubblica di Corea. La Commissione europea ha stabilito che 
 
 La sincronizzazione iCloud è una funzione di Supervivo+. È disattivata finché non la attivi nelle impostazioni dell'app.
 
-- Sincronizza spese ed entrate (con le note), spese fisse, acquisti a rate, carte (con le ultime quattro cifre) e relativi addebiti, prestiti, obiettivi, portafogli e spese frequenti, oltre a entrate mensili, obiettivo di risparmio, budget, categorie e saldo del conto. Se cambi la valuta dell'app, viene sincronizzato anche il tasso di cambio usato per la conversione. Gli orari delle notifiche e le impostazioni di visualizzazione restano su ogni dispositivo. Per mantenere allineati i dispositivi, vengono salvati anche l'ora di ogni modifica e un numero casuale che l'app crea per ciascun dispositivo.
+- Sincronizza spese ed entrate (con le note), spese fisse, acquisti a rate, carte (con le ultime quattro cifre) e relativi addebiti, prestiti, obiettivi, portafogli e spese frequenti, oltre a entrate mensili, obiettivo di risparmio, budget, categorie e saldo del conto. Se cambi la valuta dell'app, viene sincronizzato anche il tasso di cambio usato per la conversione. Gli orari delle notifiche e le impostazioni di visualizzazione restano su ogni dispositivo. Per mantenere allineati i dispositivi, vengono salvati anche l'ora di ogni modifica e un numero casuale che l'app crea per ciascun dispositivo. Le foto degli scontrini non vengono sincronizzate.
 - I dati sono conservati nel tuo spazio iCloud privato, che noi non possiamo vedere. Apple li cifra durante l'invio e sui suoi server. Non c'è crittografia end-to-end, quindi le chiavi sono gestite da Apple.
 - Con la sincronizzazione attiva, eliminare una registrazione la elimina anche da iCloud e dagli altri dispositivi sincronizzati. Se scegli «Solo su questo dispositivo» in «Azzera registrazioni», o usi «Azzera app», vengono eliminati solo i dati di quel dispositivo e la sincronizzazione si disattiva.
 - Se disattivi la sincronizzazione o termina l'abbonamento, la sincronizzazione si ferma e i dati sul dispositivo e su iCloud restano come sono.
 - Per eliminare tutto da iCloud, disattiva prima la sincronizzazione su tutti i tuoi dispositivi. Poi elimina i dati di Supervivo sull'iPhone in Impostazioni > il tuo nome > iCloud > Spazio. Se un dispositivo sincronizza ancora, caricherà di nuovo i suoi dati.
 
-I file di backup (.supervivo) e le esportazioni CSV contengono i tuoi dati e non sono cifrati. Sei tu a decidere dove tenerli e con chi condividerli.
+I file di backup (.supervivo) e le esportazioni CSV contengono i tuoi dati e non sono cifrati. Sei tu a decidere dove tenerli e con chi condividerli. Le foto degli scontrini non sono incluse in questi file.
 
-Se sul tuo iPhone è attivo il backup di iCloud, i tuoi dati possono esservi inclusi. Quel backup appartiene al tuo Account Apple ed è regolato dall'informativa sulla privacy di Apple. Noi non possiamo accedervi.
+Se sul tuo iPhone è attivo il backup di iCloud, i tuoi dati possono esservi inclusi. Può includere anche le foto degli scontrini che hai allegato. Quel backup appartiene al tuo Account Apple ed è regolato dall'informativa sulla privacy di Apple. Noi non possiamo accedervi.
 
 ## 9. I tuoi diritti
 

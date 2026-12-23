@@ -7,7 +7,7 @@ Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche person
 ## 1. Kurz gesagt
 
 - Was du in der App einträgst (Ausgaben, Einnahmen, Karten, Kredite, Ziele, Einstellungen), liegt **auf deinem iPhone**. Es kommt nie bei uns an, und wir können es nicht sehen.
-- Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, liest die App Betrag, Datum und Geschäft. Das Foto und der gelesene Text werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst. Sonst werden Belege nur auf deinem iPhone gelesen (Abschnitt 6).
+- Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, liest die App Betrag, Datum und Geschäft. Das Foto und der gelesene Text werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst. Sonst werden Belege nur auf deinem iPhone gelesen (Abschnitt 6). Belegfotos, die du an eine Ausgabe anhängst, werden auf deinem iPhone gespeichert.
 - Wenn du iCloud-Sync einschaltest, liegen deine Einträge auch in deiner eigenen iCloud. Der Sync ist aus, bis du ihn einschaltest (Abschnitt 8).
 - Das Lesen von Fotos und Screenshots, iCloud-Sync und Supervivo+ gibt es derzeit nur mit dem südkoreanischen App Store.
 - Du brauchst kein Konto, und die App hat keine Werbung, keine Analyse und kein Tracking.
@@ -24,12 +24,12 @@ E-Mail: help@devsworker.com
 | Daten | Wofür | Wo sie liegen | Rechtsgrundlage (DSGVO) |
 |---|---|---|---|
 | Deine Einträge in der App: Beträge und Daten von Ausgaben und Einnahmen, Notizen, Kategorien, Kartennamen, die letzten vier Ziffern einer Karte (freiwillig), Abbuchungstage, Kontostand (freiwillig), Kredite, Ziele, Fixkosten, Einstellungen | Dein Tagesbudget berechnen und in der App und in Widgets anzeigen | Auf deinem Gerät; mit eingeschaltetem Sync auch in deiner eigenen iCloud (Abschnitt 8) | Entfällt: Wir erhalten diese Daten nie |
-| Belege lesen (freiwillig): das Foto, das du aufnimmst oder auswählst, der gelesene Text und die Namen deiner Kategorien | Betrag, Datum, Geschäft und Kategorie ausfüllen | Wird nicht gespeichert. Verarbeitung auf deinem Gerät und, wenn du zustimmst, auch durch Apples Private Cloud Compute (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um die von dir genutzte Funktion bereitzustellen; Art. 6 Abs. 1 lit. a, deine Einwilligung, für das Senden an Apple |
+| Belege lesen (freiwillig): das Foto, das du aufnimmst oder auswählst, der gelesene Text und die Namen deiner Kategorien | Betrag, Datum, Geschäft und Kategorie ausfüllen | Fotos, die du an eine Ausgabe anhängst, werden auf deinem Gerät gespeichert, der gelesene Text nicht. Verarbeitung auf deinem Gerät und, wenn du zustimmst, auch durch Apples Private Cloud Compute (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um die von dir genutzte Funktion bereitzustellen; Art. 6 Abs. 1 lit. a, deine Einwilligung, für das Senden an Apple |
 | Käufe von Supervivo+: Produkt, Zeitraum und eine mögliche Erstattung, so wie Apple sie deinem Gerät mitteilt | Bezahlte Funktionen freischalten und dich vor dem Ende einer kostenlosen Testphase erinnern | Nur auf deinem Gerät | Entfällt: Wir erhalten diese Daten nie |
 | Feedback-E-Mails (freiwillig): deine E-Mail-Adresse, deine Nachricht, die App- und iOS-Version, die die App an die E-Mail anhängt, und Fehlerberichte, wenn du sie mitschicken willst | Dir antworten und Fehler beheben | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten; Art. 6 Abs. 1 lit. f, unser berechtigtes Interesse an der Fehlerbehebung |
 | Kontaktformular (freiwillig): deine E-Mail-Adresse, dein Name, falls du ihn angibst, deine Nachricht und die Sprache der Seite | Dir antworten | Unser Postfach (Abschnitt 6) | Art. 6 Abs. 1 lit. b, um deine Anfrage zu bearbeiten |
 
-Wir fragen nicht nach vollständigen Kartennummern, Kontonummern, Ausweisnummern, besonderen Kategorien von Daten (Art. 9 DSGVO), deinem Standort oder deinen Kontakten und speichern sie auch nicht gesondert. Steht so etwas auf einem Beleg oder in einer Zahlungsmitteilung, behält die App nur, was ein Eintrag braucht, etwa Betrag, Datum und Geschäft. Wir erstellen keine Profile und treffen keine automatisierten Entscheidungen über dich.
+Wir fragen nicht nach vollständigen Kartennummern, Kontonummern, Ausweisnummern, besonderen Kategorien von Daten (Art. 9 DSGVO), deinem Standort oder deinen Kontakten und speichern sie auch nicht gesondert. Steht so etwas in einer Zahlungsmitteilung, behält die App nur, was ein Eintrag braucht, etwa Betrag, Datum und Geschäft. Angehängte Belegfotos bleiben so, wie du sie aufgenommen hast, auf deinem Gerät. Verdecke also, was du nicht behalten willst, oder lösche das Foto. Wir erstellen keine Profile und treffen keine automatisierten Entscheidungen über dich.
 
 Fehlerberichte sind technische Informationen, die iOS anlegt, wenn die App hängt, abstürzt oder zu viele Ressourcen verbraucht: iPhone-Modell, iOS- und App-Version, Regionsformat und die Stelle im Code, an der sie stehen geblieben ist. Deine Ausgaben und Einnahmen stehen nicht darin. Nur die letzten fünf bleiben auf deinem Gerät, und sie werden nie automatisch gesendet. Beim Schreiben einer Feedback-E-Mail entscheidest du, ob du sie mitschickst.
 
@@ -42,11 +42,11 @@ Alle Berechtigungen sind freiwillig. Wenn du ablehnst, funktioniert nur die Funk
 | Berechtigung | Wofür | So funktioniert es |
 |---|---|---|
 | Mitteilungen | Erinnerungen an den Zahltag, das Tagesende und Kartenziele | Werden auf deinem iPhone geplant, ohne Server |
-| Kamera und Fotos | Einen Beleg oder Geldeingang lesen, damit du ihn nicht abtippen musst | Das Foto dient nur zum Lesen der Werte und wird nicht gespeichert. Fotos von Belegen werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst (Abschnitt 6) |
+| Kamera und Fotos | Einen Beleg oder Geldeingang lesen, damit du ihn nicht abtippen musst | Das Belegfoto wird an die Ausgabe angehängt und auf deinem Gerät gespeichert. Fotos von Geldeingängen dienen nur zum Lesen der Werte und werden nicht gespeichert. Fotos von Belegen werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst (Abschnitt 6) |
 
-Wenn du ein Bild aus deiner Mediathek auswählst, bekommt die App nur dieses Bild. Fotos von Einnahmen und Screenshots von Zahlungen, die du mit der App teilst, werden nur auf deinem iPhone gelesen. Die App speichert nur die Werte, die du prüfst und bestätigst. Apples KI-Modelle können sich verlesen, deshalb kannst du Werte vor dem Speichern korrigieren.
+Wenn du ein Bild aus deiner Mediathek auswählst, bekommt die App nur dieses Bild. Fotos von Einnahmen und Screenshots von Zahlungen, die du mit der App teilst, werden nur auf deinem iPhone gelesen. Ein Belegfoto wird nur dann mit der Ausgabe gespeichert, wenn du die Werte prüfst und auf Sichern tippst. Fotos von Einnahmen, Screenshots und der gelesene Text werden nicht gespeichert. Apples KI-Modelle können sich verlesen, deshalb kannst du Werte vor dem Speichern korrigieren.
 
-Wenn du mit Kurzbefehlen Mitteilungen von Karten oder Banken automatisch eintragen lässt (Supervivo+), wird der Text nur auf deinem iPhone gelesen und nicht gespeichert.
+Wenn du mit Kurzbefehlen Mitteilungen von Karten oder Banken automatisch eintragen lässt (Supervivo+), auch SMS von Kartenanbietern und KakaoTalk-Mitteilungen, wird der Text nur auf deinem iPhone gelesen. Die App behält nur, was ein Eintrag braucht, etwa Betrag, Geschäft und Karte. Text, der keine Zahlungsmitteilung ist, wird verworfen. Weder der Originaltext noch Angaben zum Absender werden gespeichert. Damit dieselbe Zahlung nicht doppelt eingetragen wird, bleiben Betrag, Karte und Uhrzeit einen Tag lang auf deinem Gerät.
 
 Die Sperre mit Face ID nutzt die iOS-Einstellung „Face ID erforderlich“. Die App sieht deine Gesichtsdaten nie. Widgets entstehen aus den Einträgen auf deinem iPhone und senden nichts weiter. Beträge auf dem Sperrbildschirm kannst du in den Einstellungen der App ausblenden.
 
@@ -75,6 +75,7 @@ Wir sitzen in der Republik Korea. Die Europäische Kommission hat festgestellt, 
 
 - **Deine Einträge in der App:** Sie bleiben auf deinem Gerät, bis du sie in der App löschst oder die App löschst. Gelöschte Ausgaben und Einnahmen bleiben zum Wiederherstellen im Eintragsprotokoll, bis du sie dort entfernst oder deine Einträge zurücksetzt. Wir haben keine Kopie.
 - **Automatische Backups auf deinem Gerät:** Sie können Einträge enthalten, die du gelöscht hast. Die letzten fünf täglichen Backups bleiben erhalten. Backups vor einer größeren Änderung, etwa einem Update oder einer Wiederherstellung, werden nach 30 Tagen gelöscht, bis auf das neueste. Wenn du die App löschst, sind alle weg.
+- **Belegfotos:** Sie bleiben auf deinem Gerät, bis du sie löschst. Löschst du eine Ausgabe, bleibt das Foto erhalten, damit du beides wiederherstellen kannst, bis du die Ausgabe aus dem Protokoll entfernst. Wenn du die Einträge oder die App zurücksetzt oder die App löschst, werden alle Fotos auf diesem Gerät entfernt. Verschwindet eine Ausgabe, weil du ein älteres Backup wiederherstellst, bleibt ihr Foto 30 Tage erhalten, damit du zurückkehren kannst. Danach wird es beim Öffnen der App gelöscht.
 - **Mit iCloud synchronisierte Einträge:** Sie bleiben, bis du sie löschst. Die App zu löschen, den Sync auszuschalten oder das Abo zu beenden entfernt sie nicht (Abschnitt 8).
 - **Fehlerberichte:** Die letzten fünf bleiben auf deinem Gerät. „App zurücksetzen“ entfernt sie nicht, das Löschen der App schon.
 - **E-Mails und Nachrichten über das Formular:** Wir bewahren sie ein Jahr auf, nachdem deine Frage beantwortet oder das Problem behoben ist, und löschen sie dann, auch aus dem Papierkorb. Länger nur, wenn das Gesetz es verlangt.
@@ -83,15 +84,15 @@ Wir sitzen in der Republik Korea. Die Europäische Kommission hat festgestellt, 
 
 iCloud-Sync gehört zu Supervivo+. Er ist aus, bis du ihn in den Einstellungen der App einschaltest.
 
-- Synchronisiert werden Ausgaben und Einnahmen (mit Notizen), Fixkosten, Ratenkäufe, Karten (mit den letzten vier Ziffern) und Kartenabrechnungen, Kredite, Ziele, Geldbörsen und häufige Ausgaben sowie dein Monatseinkommen, Sparziel, Budget, deine Kategorien und dein Kontostand. Wenn du die Währung der App änderst, wird auch der Wechselkurs der Umrechnung synchronisiert. Uhrzeiten für Mitteilungen und Anzeigeeinstellungen bleiben auf dem jeweiligen Gerät. Damit deine Geräte übereinstimmen, werden auch der Zeitpunkt jeder Änderung und eine Zufallsnummer gespeichert, die die App für jedes Gerät erzeugt.
+- Synchronisiert werden Ausgaben und Einnahmen (mit Notizen), Fixkosten, Ratenkäufe, Karten (mit den letzten vier Ziffern) und Kartenabrechnungen, Kredite, Ziele, Geldbörsen und häufige Ausgaben sowie dein Monatseinkommen, Sparziel, Budget, deine Kategorien und dein Kontostand. Wenn du die Währung der App änderst, wird auch der Wechselkurs der Umrechnung synchronisiert. Uhrzeiten für Mitteilungen und Anzeigeeinstellungen bleiben auf dem jeweiligen Gerät. Damit deine Geräte übereinstimmen, werden auch der Zeitpunkt jeder Änderung und eine Zufallsnummer gespeichert, die die App für jedes Gerät erzeugt. Belegfotos werden nicht synchronisiert.
 - Die Einträge liegen in deinem privaten iCloud-Speicher, den wir nicht einsehen können. Apple verschlüsselt sie bei der Übertragung und auf seinen Servern. Sie sind nicht Ende-zu-Ende-verschlüsselt, die Schlüssel verwaltet also Apple.
 - Wenn du bei eingeschaltetem Sync einen Eintrag löschst, wird er auch in iCloud und auf deinen anderen synchronisierten Geräten gelöscht. Wenn du bei „Einträge zurücksetzen“ die Option „Nur auf diesem Gerät“ wählst oder „App zurücksetzen“ nutzt, werden nur die Einträge auf diesem Gerät gelöscht, und der Sync wird ausgeschaltet.
 - Wenn du den Sync ausschaltest oder dein Abo endet, wird nicht mehr synchronisiert. Die Einträge auf deinem Gerät und in iCloud bleiben, wie sie sind.
 - Um alles aus iCloud zu löschen, schalte zuerst den Sync auf allen Geräten aus. Lösche dann auf deinem iPhone unter Einstellungen > dein Name > iCloud > Speicher die Daten von Supervivo. Ist der Sync noch auf einem Gerät an, lädt es seine Einträge wieder hoch.
 
-Backup-Dateien (.supervivo) und CSV-Exporte enthalten deine Einträge und sind nicht verschlüsselt. Wo du sie aufbewahrst und mit wem du sie teilst, entscheidest du.
+Backup-Dateien (.supervivo) und CSV-Exporte enthalten deine Einträge und sind nicht verschlüsselt. Wo du sie aufbewahrst und mit wem du sie teilst, entscheidest du. Belegfotos sind in diesen Dateien nicht enthalten.
 
-Wenn iCloud-Backup auf deinem iPhone aktiviert ist, können deine Einträge darin enthalten sein. Dieses Backup gehört zu deinem Apple Account und unterliegt der Datenschutzrichtlinie von Apple. Wir haben keinen Zugriff darauf.
+Wenn iCloud-Backup auf deinem iPhone aktiviert ist, können deine Einträge darin enthalten sein. Auch angehängte Belegfotos können darin enthalten sein. Dieses Backup gehört zu deinem Apple Account und unterliegt der Datenschutzrichtlinie von Apple. Wir haben keinen Zugriff darauf.
 
 ## 9. Deine Rechte
 

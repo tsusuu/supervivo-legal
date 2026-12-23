@@ -9,7 +9,7 @@ Supervivo is an iOS app made by Devsworker ("we", "us"). This policy covers what
 ## 1. The short version
 
 - What you enter in the app (spending, income, cards, loans, goals, settings) is stored **on your iPhone**. We never receive it and can't see it.
-- When you take or choose a receipt photo, the app reads the amount, date and shop. The photo and the text read from it are sent to Apple's Private Cloud Compute only if you agree. If you don't, receipts are read only on your iPhone (section 6).
+- When you take or choose a receipt photo, the app reads the amount, date and shop. The photo and the text read from it are sent to Apple's Private Cloud Compute only if you agree. If you don't, receipts are read only on your iPhone (section 6). Receipt photos you attach to an expense are stored on your iPhone.
 - If you turn on iCloud sync, your records are also stored in your own iCloud. It's off until you turn it on (section 8).
 - Photo and screenshot reading, iCloud sync and Supervivo+ are currently offered only with the South Korean App Store.
 - There's no account to create, and the app has no ads, analytics or tracking.
@@ -26,12 +26,12 @@ Email: help@devsworker.com
 | Data | Why | Where it's kept | Legal basis (GDPR) |
 |---|---|---|---|
 | Your records in the app: amounts and dates of spending and income, notes, categories, card names, the last four digits of a card (optional), payment days, account balance (optional), loans, goals, fixed expenses, settings | To work out your daily budget and show it in the app and widgets | On your device; also in your own iCloud if you turn on sync (section 8) | None needed: we never receive this data |
-| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category | Not stored. Read on your device and, if you agree, by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use; Art. 6(1)(a), your consent, for sending it to Apple |
+| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category | Photos you attach to an expense are stored on your device; the text isn't stored. Read on your device and, if you agree, by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use; Art. 6(1)(a), your consent, for sending it to Apple |
 | Supervivo+ purchases: the product, period and refund status that Apple provides to your device | To unlock paid features and remind you before a free trial ends | On your device only | None needed: we never receive this data |
 | Feedback emails (optional): your email address, your message, the app and iOS version that the app adds to the email, and error reports if you choose to include them | To answer you and fix bugs | Our mailbox (section 6) | Art. 6(1)(b), to handle your request; Art. 6(1)(f), our legitimate interest in fixing bugs |
 | Contact form (optional): your email address, your name if you give it, your message and the page language | To answer you | Our mailbox (section 6) | Art. 6(1)(b), to handle your request |
 
-We don't ask for or separately store full card numbers, bank account numbers, ID numbers, special categories of data (Art. 9 GDPR), your location or your contacts. If a receipt or payment alert shows any of these, the app keeps only what a record needs, such as the amount, date and shop. We don't profile you or make automated decisions about you.
+We don't ask for or separately store full card numbers, bank account numbers, ID numbers, special categories of data (Art. 9 GDPR), your location or your contacts. If a payment alert shows any of these, the app keeps only what a record needs, such as the amount, date and shop. Receipt photos you attach are kept as taken, on your device, so cover anything you don't want to keep or delete the photo. We don't profile you or make automated decisions about you.
 
 Error reports are technical information that iOS creates when the app freezes, crashes or uses too many resources: your iPhone model, iOS and app version, region format and where in the code it stopped. They contain none of your spending or income. Only the latest five are kept, on your device, and they are never sent automatically. You choose whether to include them when you write a feedback email.
 
@@ -44,11 +44,11 @@ Every permission is optional. If you say no, only the feature that needs it stop
 | Permission | What it's for | How it works |
 |---|---|---|
 | Notifications | Reminders for payday, the end of the day and card goals | Scheduled on your iPhone; no server is involved |
-| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in | The photo is used only to read the values and isn't stored. Receipt photos are sent to Apple's Private Cloud Compute only if you agree (section 6) |
+| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in | A receipt photo is attached to the expense and stored on your device. Deposit photos are used only to read the values and aren't stored. Receipt photos are sent to Apple's Private Cloud Compute only if you agree (section 6) |
 
-When you choose a picture from your library, the app gets only that picture. Income photos and payment screenshots you share with the app are read only on your iPhone. The app saves only the values you check and confirm. Apple's AI models may misread a value, so you can correct it before saving.
+When you choose a picture from your library, the app gets only that picture. Income photos and payment screenshots you share with the app are read only on your iPhone. A receipt photo is stored with the expense only when you check the values and tap Save. Income photos, screenshots and the text read from any picture aren't stored. Apple's AI models may misread a value, so you can correct it before saving.
 
-If you use Shortcuts to record card or bank alerts automatically (Supervivo+), the alert text is read only on your iPhone and isn't stored.
+If you use Shortcuts to record card or bank alerts automatically (Supervivo+), including text messages from card companies and KakaoTalk notifications, the text is read only on your iPhone. The app keeps only what a record needs, such as the amount, shop and card. Text that isn't a payment alert is discarded, and neither the original text nor the sender's details are stored. To avoid recording the same payment twice, the amount, card and time are kept on your device for one day.
 
 Face ID lock uses the iOS "Require Face ID" setting. The app never sees your face data. Widgets are built from the records on your iPhone and send nothing anywhere. You can hide amounts on the Lock Screen in the app's settings.
 
@@ -77,6 +77,7 @@ We are based in the Republic of Korea. The European Commission has decided that 
 
 - **Your records in the app:** kept on your device until you delete them in the app or delete the app. Deleted spending and income stay in the record log so you can restore them, until you remove them there or reset your records. We have no copy.
 - **Automatic backups on your device:** these may contain records you've deleted. The latest five daily backups are kept. Backups made before a big change, such as an update or a restore, are deleted after 30 days, except the most recent one. Deleting the app removes them all.
+- **Receipt photos:** kept on your device until you delete them. If you delete an expense, its photo stays so you can restore both, until you remove the expense from the record log. Resetting your records or the app, or deleting the app, removes all photos from that device. If restoring an older backup removes an expense, its photo is kept for 30 days so you can go back, then deleted when you open the app.
 - **Records synced to iCloud:** kept until you delete them. Deleting the app, turning off sync or ending your subscription doesn't remove them (section 8).
 - **Error reports:** the latest five are kept on your device. "Reset app" doesn't remove them, but deleting the app does.
 - **Emails and contact form messages:** kept for one year after your question is answered or the issue is fixed, then deleted, including from the trash. We keep them longer only if the law requires it.
@@ -85,15 +86,15 @@ We are based in the Republic of Korea. The European Commission has decided that 
 
 iCloud sync is a Supervivo+ feature. It's off until you turn it on in the app's settings.
 
-- It syncs your spending and income (with notes), fixed expenses, installments, cards (with the last four digits) and card bills, loans, goals, wallets and saved entries, along with your monthly income, savings goal, budget, categories and account balance. If you change the app's currency, the exchange rate used for the conversion is synced too. Notification times and display settings stay on each device. To keep your devices in step, the time of each change and a random number the app creates for each device are stored too.
+- It syncs your spending and income (with notes), fixed expenses, installments, cards (with the last four digits) and card bills, loans, goals, wallets and saved entries, along with your monthly income, savings goal, budget, categories and account balance. If you change the app's currency, the exchange rate used for the conversion is synced too. Notification times and display settings stay on each device. To keep your devices in step, the time of each change and a random number the app creates for each device are stored too. Receipt photos aren't synced.
 - The records are kept in your own private iCloud storage, which we can't see. Apple encrypts them in transit and on its servers. They aren't end-to-end encrypted, so Apple manages the keys.
 - While sync is on, deleting a record also deletes it from iCloud and from your other devices with sync on. If you choose "This device only" in "Reset records", or use "Reset app", only the records on that device are deleted and sync is turned off.
 - If you turn off sync or your subscription ends, syncing stops and the records on your device and in iCloud stay as they are.
 - To delete everything from iCloud, first turn off sync on all your devices. Then delete Supervivo's data on your iPhone in Settings > your name > iCloud > Storage. If sync is still on for a device, that device uploads its records again.
 
-Backup files (.supervivo) and CSV exports contain your records and aren't encrypted. Where you keep them and who you share them with is up to you.
+Backup files (.supervivo) and CSV exports contain your records and aren't encrypted. Where you keep them and who you share them with is up to you. Receipt photos aren't included in these files.
 
-If iCloud Backup is turned on for your iPhone, your records may be included in it. That backup belongs to your Apple Account and is covered by Apple's privacy policy. We can't access it.
+If iCloud Backup is turned on for your iPhone, your records may be included in it. It may also include receipt photos you've attached. That backup belongs to your Apple Account and is covered by Apple's privacy policy. We can't access it.
 
 ## 9. Your rights
 
