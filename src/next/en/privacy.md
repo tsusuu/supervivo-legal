@@ -85,7 +85,7 @@ We are based in the Republic of Korea. The European Commission has decided that 
 
 iCloud sync is a Supervivo+ feature. It's off until you turn it on in the app's settings.
 
-- It syncs your spending and income (with notes), fixed expenses, installments, cards (with the last four digits) and card bills, loans, goals, wallets and saved entries, along with your monthly income, savings goal, budget, categories and account balance. If you change the app's currency, the exchange rate used for the conversion is synced too. Notification times and display settings stay on each device.
+- It syncs your spending and income (with notes), fixed expenses, installments, cards (with the last four digits) and card bills, loans, goals, wallets and saved entries, along with your monthly income, savings goal, budget, categories and account balance. If you change the app's currency, the exchange rate used for the conversion is synced too. Notification times and display settings stay on each device. To keep your devices in step, the time of each change and a random number the app creates for each device are stored too.
 - The records are kept in your own private iCloud storage, which we can't see. Apple encrypts them in transit and on its servers. They aren't end-to-end encrypted, so Apple manages the keys.
 - While sync is on, deleting a record also deletes it from iCloud and from your other devices with sync on. If you choose "This device only" in "Reset records", or use "Reset app", only the records on that device are deleted and sync is turned off.
 - If you turn off sync or your subscription ends, syncing stops and the records on your device and in iCloud stay as they are.
