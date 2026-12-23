@@ -52,7 +52,7 @@ El bloqueo con Face ID usa el ajuste «Requerir Face ID» de iOS. La app nunca v
 
 ## 5. Conexiones a internet
 
-La app descarga algunos archivos públicos, como tipos de cambio y listas de festivos, desde GitHub (GitHub, Inc., EE. UU.). Estas solicitudes no llevan ninguno de tus registros ni ningún identificador. Como cualquier web, GitHub puede ver datos técnicos como tu dirección IP. Nosotros no los recibimos. Cómo los trata GitHub se explica en su Declaración de privacidad.
+La app descarga algunos archivos públicos, como tipos de cambio, listas de festivos y avisos importantes nuestros, desde GitHub (GitHub, Inc., EE. UU.). Estas solicitudes no llevan ninguno de tus registros ni ningún identificador. Como cualquier web, GitHub puede ver datos técnicos como tu dirección IP, la versión de la app y de iOS y el idioma del dispositivo. Nosotros no los recibimos. Cómo los trata GitHub se explica en su Declaración de privacidad.
 
 La lista de tarjetas viene de un servidor que gestionamos en Cloudflare (Cloudflare, Inc., EE. UU.). La app comprueba más o menos una vez al día si hay una lista nueva. Para demostrar que es la app auténtica, envía una clave y una firma creadas por App Attest de Apple. La clave se renueva aproximadamente cada mes. No se envía tu nombre, ni tus gastos, ni las tarjetas que hayas añadido. El servidor usa estos valores solo para la comprobación, no los guarda y no conserva registros de acceso. Cloudflare puede tratar datos técnicos como tu dirección IP.
 
@@ -121,7 +121,7 @@ Tus registros están en el almacenamiento privado de la app, protegidos por tu c
 
 ## 13. Cambios en esta política
 
-Si esta política cambia, lo anunciaremos de inmediato en esta página y en las notas de actualización de la app, y se aplicará desde ese momento. Aquí también puedes ver qué ha cambiado y la versión anterior. Los cambios que requieren tu consentimiento solo se aplican si lo das.
+Si esta política cambia, lo anunciaremos de inmediato en esta página, en las notas de actualización y en un aviso dentro de la app, y se aplicará desde ese momento. Aquí también puedes ver qué ha cambiado y la versión anterior. Los cambios que requieren tu consentimiento solo se aplican si lo das.
 
 Versiones anteriores: [24 de diciembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 de noviembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

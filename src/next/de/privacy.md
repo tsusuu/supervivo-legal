@@ -52,7 +52,7 @@ Die Sperre mit Face ID nutzt die iOS-Einstellung „Face ID erforderlich“. Die
 
 ## 5. Internetverbindungen
 
-Die App lädt ein paar öffentliche Dateien, etwa Wechselkurse und Feiertagslisten, von GitHub (GitHub, Inc., USA). Diese Anfragen enthalten keine deiner Einträge und keine Kennung. Wie jede Website kann GitHub technische Daten wie deine IP-Adresse sehen. Wir erhalten sie nicht. Wie GitHub damit umgeht, steht in der GitHub-Datenschutzerklärung.
+Die App lädt ein paar öffentliche Dateien, etwa Wechselkurse, Feiertagslisten und wichtige Mitteilungen von uns, von GitHub (GitHub, Inc., USA). Diese Anfragen enthalten keine deiner Einträge und keine Kennung. Wie jede Website kann GitHub technische Daten wie deine IP-Adresse, die App- und iOS-Version und die Gerätesprache sehen. Wir erhalten sie nicht. Wie GitHub damit umgeht, steht in der GitHub-Datenschutzerklärung.
 
 Die Liste der Kartenprodukte kommt von einem Server, den wir bei Cloudflare (Cloudflare, Inc., USA) betreiben. Die App prüft etwa einmal am Tag, ob es eine neue Liste gibt. Damit klar ist, dass es die echte App ist, sendet sie einen Schlüssel und eine Signatur, die Apples App Attest erzeugt. Der Schlüssel wird etwa einmal im Monat erneuert. Dein Name, deine Ausgaben und deine eingetragenen Karten werden nicht gesendet. Der Server nutzt diese Werte nur für die Prüfung, speichert sie nicht und führt keine Zugriffsprotokolle. Cloudflare kann technische Daten wie deine IP-Adresse verarbeiten.
 
@@ -121,7 +121,7 @@ Deine Einträge liegen im privaten Speicher der App, geschützt durch deinen Cod
 
 ## 13. Änderungen
 
-Wenn sich diese Datenschutzerklärung ändert, geben wir das sofort auf dieser Seite und in den Update-Hinweisen der App bekannt. Ab dann gilt die Änderung. Hier siehst du auch, was sich geändert hat, und die frühere Fassung. Änderungen, die deine Einwilligung brauchen, gelten nur, wenn du sie gibst.
+Wenn sich diese Datenschutzerklärung ändert, geben wir das sofort auf dieser Seite, in den Update-Hinweisen und mit einer Mitteilung in der App bekannt. Ab dann gilt die Änderung. Hier siehst du auch, was sich geändert hat, und die frühere Fassung. Änderungen, die deine Einwilligung brauchen, gelten nur, wenn du sie gibst.
 
 Frühere Fassungen: [24. Dezember 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21. November 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

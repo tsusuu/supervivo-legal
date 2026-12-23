@@ -48,7 +48,7 @@ Il blocco con Face ID usa l'impostazione «Richiedi Face ID» di iOS. L'app non 
 
 ## 5. Connessioni a internet
 
-L'app scarica alcuni file pubblici, come tassi di cambio e calendari delle festività, da GitHub (GitHub, Inc., USA). Queste richieste non contengono nessuno dei tuoi dati né alcun identificativo. Come qualsiasi sito, GitHub può vedere dati tecnici come il tuo indirizzo IP. Noi non li riceviamo. Il modo in cui GitHub li tratta è descritto nella sua informativa sulla privacy.
+L'app scarica alcuni file pubblici, come tassi di cambio, calendari delle festività e i nostri avvisi importanti, da GitHub (GitHub, Inc., USA). Queste richieste non contengono nessuno dei tuoi dati né alcun identificativo. Come qualsiasi sito, GitHub può vedere dati tecnici come il tuo indirizzo IP, la versione dell'app e di iOS e la lingua del dispositivo. Noi non li riceviamo. Il modo in cui GitHub li tratta è descritto nella sua informativa sulla privacy.
 
 ## 6. Chi altro è coinvolto e trasferimenti fuori dal SEE/Regno Unito
 
@@ -100,9 +100,9 @@ I tuoi dati si trovano nello spazio privato dell'app, protetti dal codice del di
 
 ## 13. Modifiche a questa informativa
 
-Se questa informativa cambia, lo comunichiamo subito su questa pagina e nelle note di aggiornamento dell'app, e la modifica si applica da quel momento. Qui puoi vedere anche che cosa è cambiato e la versione precedente. Le modifiche che richiedono il tuo consenso si applicano solo se lo dai.
+Se questa informativa cambia, lo comunichiamo subito su questa pagina, nelle note di aggiornamento e con un avviso nell'app, e la modifica si applica da quel momento. Qui puoi vedere anche che cosa è cambiato e la versione precedente. Le modifiche che richiedono il tuo consenso si applicano solo se lo dai.
 
-Modifiche del 24 dicembre 2026: abbiamo aggiunto la lettura degli scontrini, che vengono inviati ad Apple se dai il consenso (sezioni 1, 3, 4, 6 e 11). Le versioni precedenti dicevano che le foto degli scontrini non vengono mai caricate. Inoltre, prima comunicavamo le modifiche con 7 giorni di anticipo, o 30 per quelle importanti. Ora si applicano appena le comunichiamo.
+Modifiche del 24 dicembre 2026: abbiamo aggiunto la lettura degli scontrini, che vengono inviati ad Apple se dai il consenso (sezioni 1, 3, 4, 6 e 11). Le versioni precedenti dicevano che le foto degli scontrini non vengono mai caricate. Inoltre, prima comunicavamo le modifiche con 7 giorni di anticipo, o 30 per quelle importanti. Ora si applicano appena le comunichiamo. L'app ora scarica da GitHub anche i nostri avvisi importanti, e abbiamo indicato che GitHub può vedere la versione dell'app e di iOS e la lingua del dispositivo (sezione 5).
 
 Versione precedente: [21 novembre 2026 (in inglese)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

@@ -48,7 +48,7 @@ Le verrouillage par Face ID utilise le réglage « Exiger Face ID » d'iOS. L'ap
 
 ## 5. Connexions à Internet
 
-L'app télécharge quelques fichiers publics, comme des taux de change et des listes de jours fériés, depuis GitHub (GitHub, Inc., États-Unis). Ces requêtes ne contiennent aucune de vos données ni aucun identifiant. Comme n'importe quel site, GitHub peut voir des données techniques comme votre adresse IP. Nous ne les recevons pas. Le traitement par GitHub est décrit dans sa déclaration de confidentialité.
+L'app télécharge quelques fichiers publics, comme des taux de change, des listes de jours fériés et nos annonces importantes, depuis GitHub (GitHub, Inc., États-Unis). Ces requêtes ne contiennent aucune de vos données ni aucun identifiant. Comme n'importe quel site, GitHub peut voir des données techniques comme votre adresse IP, la version de l'app et d'iOS et la langue de l'appareil. Nous ne les recevons pas. Le traitement par GitHub est décrit dans sa déclaration de confidentialité.
 
 ## 6. Autres intervenants et transferts hors de l'EEE/du Royaume-Uni
 
@@ -100,9 +100,9 @@ Vos données se trouvent dans l'espace de stockage privé de l'app, protégées 
 
 ## 13. Modifications de cette politique
 
-Si cette politique change, nous l'annonçons aussitôt sur cette page et dans les notes de mise à jour de l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
+Si cette politique change, nous l'annonçons aussitôt sur cette page, dans les notes de mise à jour et par une annonce dans l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
 
-Changements du 24 décembre 2026 : nous avons ajouté la lecture des reçus, qui sont envoyés à Apple si vous donnez votre accord (sections 1, 3, 4, 6 et 11). Les versions précédentes indiquaient que les photos de reçus n'étaient jamais envoyées. Par ailleurs, nous annoncions auparavant les changements 7 jours à l'avance, ou 30 jours pour les plus importants. Ils s'appliquent désormais dès leur annonce.
+Changements du 24 décembre 2026 : nous avons ajouté la lecture des reçus, qui sont envoyés à Apple si vous donnez votre accord (sections 1, 3, 4, 6 et 11). Les versions précédentes indiquaient que les photos de reçus n'étaient jamais envoyées. Par ailleurs, nous annoncions auparavant les changements 7 jours à l'avance, ou 30 jours pour les plus importants. Ils s'appliquent désormais dès leur annonce. L'app télécharge aussi nos annonces importantes depuis GitHub, et nous indiquons désormais que GitHub peut voir la version de l'app et d'iOS et la langue de l'appareil (section 5).
 
 Version précédente : [21 novembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

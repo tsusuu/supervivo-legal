@@ -52,7 +52,7 @@ Le verrouillage par Face ID utilise le réglage « Exiger Face ID » d'iOS. L'ap
 
 ## 5. Connexions à Internet
 
-L'app télécharge quelques fichiers publics, comme des taux de change et des listes de jours fériés, depuis GitHub (GitHub, Inc., États-Unis). Ces requêtes ne contiennent aucune de vos données ni aucun identifiant. Comme n'importe quel site, GitHub peut voir des données techniques comme votre adresse IP. Nous ne les recevons pas. Le traitement par GitHub est décrit dans sa déclaration de confidentialité.
+L'app télécharge quelques fichiers publics, comme des taux de change, des listes de jours fériés et nos annonces importantes, depuis GitHub (GitHub, Inc., États-Unis). Ces requêtes ne contiennent aucune de vos données ni aucun identifiant. Comme n'importe quel site, GitHub peut voir des données techniques comme votre adresse IP, la version de l'app et d'iOS et la langue de l'appareil. Nous ne les recevons pas. Le traitement par GitHub est décrit dans sa déclaration de confidentialité.
 
 La liste des cartes provient d'un serveur que nous exploitons chez Cloudflare (Cloudflare, Inc., États-Unis). L'app vérifie environ une fois par jour s'il existe une nouvelle liste. Pour prouver qu'il s'agit de l'app authentique, elle envoie une clé et une signature créées par App Attest d'Apple. La clé est renouvelée environ une fois par mois. Ni votre nom, ni vos dépenses, ni les cartes que vous avez ajoutées ne sont envoyés. Le serveur utilise ces valeurs uniquement pour la vérification, ne les conserve pas et ne tient aucun journal d'accès. Cloudflare peut traiter des données techniques comme votre adresse IP.
 
@@ -121,7 +121,7 @@ Vos données se trouvent dans l'espace de stockage privé de l'app, protégées 
 
 ## 13. Modifications de cette politique
 
-Si cette politique change, nous l'annonçons aussitôt sur cette page et dans les notes de mise à jour de l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
+Si cette politique change, nous l'annonçons aussitôt sur cette page, dans les notes de mise à jour et par une annonce dans l'app, et le changement s'applique à partir de ce moment. Vous pouvez aussi voir ici ce qui a changé et la version précédente. Un changement qui nécessite votre consentement ne s'applique que si vous le donnez.
 
 Versions précédentes : [24 décembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 novembre 2026 (en anglais)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

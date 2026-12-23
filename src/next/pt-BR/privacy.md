@@ -52,7 +52,7 @@ O bloqueio com Face ID usa o ajuste "Exigir Face ID" do iOS. O app nunca vê os 
 
 ## 5. Conexões com a internet
 
-O app baixa alguns arquivos públicos, como taxas de câmbio e listas de feriados, do GitHub (GitHub, Inc., EUA). Essas solicitações não levam nenhum dos seus registros nem identificadores. Como qualquer site, o GitHub pode ver dados técnicos como o seu endereço IP. Nós não recebemos esses dados. O tratamento pelo GitHub está descrito na Declaração de Privacidade do GitHub.
+O app baixa alguns arquivos públicos, como taxas de câmbio, listas de feriados e avisos importantes nossos, do GitHub (GitHub, Inc., EUA). Essas solicitações não levam nenhum dos seus registros nem identificadores. Como qualquer site, o GitHub pode ver dados técnicos como o seu endereço IP, a versão do app e do iOS e o idioma do aparelho. Nós não recebemos esses dados. O tratamento pelo GitHub está descrito na Declaração de Privacidade do GitHub.
 
 A lista de cartões vem de um servidor que mantemos na Cloudflare (Cloudflare, Inc., EUA). O app verifica mais ou menos uma vez por dia se há uma lista nova. Para provar que é o app autêntico, ele envia uma chave e uma assinatura criadas pelo App Attest da Apple. A chave é renovada mais ou menos uma vez por mês. Seu nome, seus gastos e os cartões que você adicionou não são enviados. O servidor usa esses valores só para a verificação, não os guarda e não mantém registros de acesso. A Cloudflare pode tratar dados técnicos como o seu endereço IP.
 
@@ -121,7 +121,7 @@ Seus registros ficam no armazenamento privado do app, protegidos pelo seu códig
 
 ## 13. Mudanças nesta política
 
-Se esta política mudar, vamos avisar na hora nesta página e nas notas de atualização do app, e a mudança vale a partir desse momento. Aqui você também pode ver o que mudou e a versão anterior. Mudanças que precisam do seu consentimento só valem se você concordar.
+Se esta política mudar, vamos avisar na hora nesta página, nas notas de atualização e em um aviso dentro do app, e a mudança vale a partir desse momento. Aqui você também pode ver o que mudou e a versão anterior. Mudanças que precisam do seu consentimento só valem se você concordar.
 
 Versões anteriores: [24 de dezembro de 2026 (em inglês)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 de novembro de 2026 (em inglês)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

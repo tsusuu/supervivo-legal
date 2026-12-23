@@ -54,7 +54,7 @@ Face ID lock uses the iOS "Require Face ID" setting. The app never sees your fac
 
 ## 5. Internet connections
 
-The app downloads a few public files, such as exchange rates and public holiday lists, from GitHub (GitHub, Inc., USA). These requests carry none of your records and no identifier. Like any website, GitHub may see technical data such as your IP address. We don't receive it. GitHub's handling of that data is described in the GitHub Privacy Statement.
+The app downloads a few public files, such as exchange rates, public holiday lists and important notices from us, from GitHub (GitHub, Inc., USA). These requests carry none of your records and no identifier. Like any website, GitHub may see technical data such as your IP address, app and iOS version, and device language. We don't receive it. GitHub's handling of that data is described in the GitHub Privacy Statement.
 
 The card product list comes from a server we run on Cloudflare (Cloudflare, Inc., USA). The app checks for a new list about once a day. To prove that it's the genuine app, it sends a key and signature created by Apple's App Attest. The key is renewed about once a month. No name, spending record or card you've added is sent. The server uses these values only for the check and doesn't store them or keep access logs. Cloudflare may process technical data such as your IP address.
 
@@ -123,7 +123,7 @@ Your records sit in the app's private storage, protected by your passcode and iO
 
 ## 13. Changes to this policy
 
-If this policy changes, we'll announce it right away on this page and in the app's update notes, and it applies from then on. You can also see what changed and the previous version here. A change that needs your consent applies only if you give it.
+If this policy changes, we'll announce it right away on this page, in the app's update notes and in a notice in the app, and it applies from then on. You can also see what changed and the previous version here. A change that needs your consent applies only if you give it.
 
 Previous versions: [24 December 2026](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 November 2026](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

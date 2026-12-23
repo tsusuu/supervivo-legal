@@ -48,7 +48,7 @@ El bloqueo con Face ID usa el ajuste «Requerir Face ID» de iOS. La app nunca v
 
 ## 5. Conexiones a internet
 
-La app descarga algunos archivos públicos, como tipos de cambio y listas de festivos, desde GitHub (GitHub, Inc., EE. UU.). Estas solicitudes no llevan ninguno de tus registros ni ningún identificador. Como cualquier web, GitHub puede ver datos técnicos como tu dirección IP. Nosotros no los recibimos. Cómo los trata GitHub se explica en su Declaración de privacidad.
+La app descarga algunos archivos públicos, como tipos de cambio, listas de festivos y avisos importantes nuestros, desde GitHub (GitHub, Inc., EE. UU.). Estas solicitudes no llevan ninguno de tus registros ni ningún identificador. Como cualquier web, GitHub puede ver datos técnicos como tu dirección IP, la versión de la app y de iOS y el idioma del dispositivo. Nosotros no los recibimos. Cómo los trata GitHub se explica en su Declaración de privacidad.
 
 ## 6. Quién más interviene y transferencias fuera del EEE/Reino Unido
 
@@ -100,9 +100,9 @@ Tus registros están en el almacenamiento privado de la app, protegidos por tu c
 
 ## 13. Cambios en esta política
 
-Si esta política cambia, lo anunciaremos de inmediato en esta página y en las notas de actualización de la app, y se aplicará desde ese momento. Aquí también puedes ver qué ha cambiado y la versión anterior. Los cambios que requieren tu consentimiento solo se aplican si lo das.
+Si esta política cambia, lo anunciaremos de inmediato en esta página, en las notas de actualización y en un aviso dentro de la app, y se aplicará desde ese momento. Aquí también puedes ver qué ha cambiado y la versión anterior. Los cambios que requieren tu consentimiento solo se aplican si lo das.
 
-Cambios del 24 de diciembre de 2026: hemos añadido la lectura de recibos, que los envía a Apple si das tu consentimiento (apartados 1, 3, 4, 6 y 11). Las versiones anteriores decían que las fotos de recibos nunca se suben. Además, antes avisábamos de los cambios con 7 días de antelación, o 30 si eran importantes. Ahora se aplican en cuanto los anunciamos.
+Cambios del 24 de diciembre de 2026: hemos añadido la lectura de recibos, que los envía a Apple si das tu consentimiento (apartados 1, 3, 4, 6 y 11). Las versiones anteriores decían que las fotos de recibos nunca se suben. Además, antes avisábamos de los cambios con 7 días de antelación, o 30 si eran importantes. Ahora se aplican en cuanto los anunciamos. La app también descarga de GitHub avisos importantes nuestros, y ahora indicamos que GitHub puede ver la versión de la app y de iOS y el idioma del dispositivo (apartado 5).
 
 Versión anterior: [21 de noviembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 

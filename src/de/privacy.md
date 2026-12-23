@@ -48,7 +48,7 @@ Die Sperre mit Face ID nutzt die iOS-Einstellung „Face ID erforderlich“. Die
 
 ## 5. Internetverbindungen
 
-Die App lädt ein paar öffentliche Dateien, etwa Wechselkurse und Feiertagslisten, von GitHub (GitHub, Inc., USA). Diese Anfragen enthalten keine deiner Einträge und keine Kennung. Wie jede Website kann GitHub technische Daten wie deine IP-Adresse sehen. Wir erhalten sie nicht. Wie GitHub damit umgeht, steht in der GitHub-Datenschutzerklärung.
+Die App lädt ein paar öffentliche Dateien, etwa Wechselkurse, Feiertagslisten und wichtige Mitteilungen von uns, von GitHub (GitHub, Inc., USA). Diese Anfragen enthalten keine deiner Einträge und keine Kennung. Wie jede Website kann GitHub technische Daten wie deine IP-Adresse, die App- und iOS-Version und die Gerätesprache sehen. Wir erhalten sie nicht. Wie GitHub damit umgeht, steht in der GitHub-Datenschutzerklärung.
 
 ## 6. Wer noch beteiligt ist und Übermittlungen außerhalb des EWR/UK
 
@@ -100,9 +100,9 @@ Deine Einträge liegen im privaten Speicher der App, geschützt durch deinen Cod
 
 ## 13. Änderungen
 
-Wenn sich diese Datenschutzerklärung ändert, geben wir das sofort auf dieser Seite und in den Update-Hinweisen der App bekannt. Ab dann gilt die Änderung. Hier siehst du auch, was sich geändert hat, und die frühere Fassung. Änderungen, die deine Einwilligung brauchen, gelten nur, wenn du sie gibst.
+Wenn sich diese Datenschutzerklärung ändert, geben wir das sofort auf dieser Seite, in den Update-Hinweisen und mit einer Mitteilung in der App bekannt. Ab dann gilt die Änderung. Hier siehst du auch, was sich geändert hat, und die frühere Fassung. Änderungen, die deine Einwilligung brauchen, gelten nur, wenn du sie gibst.
 
-Änderungen vom 24. Dezember 2026: Neu ist das Lesen von Belegen, die an Apple gesendet werden, wenn du zustimmst (Abschnitte 1, 3, 4, 6 und 11). In früheren Fassungen stand, dass Fotos von Belegen nie hochgeladen werden. Außerdem haben wir Änderungen bisher 7 Tage vorher angekündigt, wichtige 30 Tage vorher. Jetzt gelten sie, sobald wir sie bekannt geben.
+Änderungen vom 24. Dezember 2026: Neu ist das Lesen von Belegen, die an Apple gesendet werden, wenn du zustimmst (Abschnitte 1, 3, 4, 6 und 11). In früheren Fassungen stand, dass Fotos von Belegen nie hochgeladen werden. Außerdem haben wir Änderungen bisher 7 Tage vorher angekündigt, wichtige 30 Tage vorher. Jetzt gelten sie, sobald wir sie bekannt geben. Die App lädt jetzt auch wichtige Mitteilungen von uns von GitHub herunter, und wir nennen nun auch die App- und iOS-Version und die Gerätesprache als Daten, die GitHub sehen kann (Abschnitt 5).
 
 Frühere Fassung: [21. November 2026 (Englisch)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
