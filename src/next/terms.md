@@ -1,6 +1,6 @@
 # Supervivo 이용 안내
 
-시행일: 2027년 1월 31일
+시행일: Supervivo 2.0.0 출시일
 
 이 페이지는 Supervivo를 쓰면서 알아 두실 사항을 안내합니다. 새로운 계약 조건을 정하는 문서가 아니며, 개인정보 처리는 [개인정보 처리방침](https://tsusuu.github.io/supervivo-legal/privacy/)을 따릅니다.
 

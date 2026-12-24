@@ -1,6 +1,6 @@
 # Política de privacidad de Supervivo
 
-Fecha de entrada en vigor: 31 de enero de 2027
+Fecha de entrada en vigor: el día en que se publique Supervivo 2.0.0
 
 Supervivo es una app para iOS creada por Devsworker («nosotros»). Esta política explica qué datos personales entran en juego cuando usas la app o nos escribes, para qué se usan y qué derechos tienes. Se aplica en cualquier lugar donde uses la app, incluidos el Espacio Económico Europeo (EEE), el Reino Unido y Suiza.
 

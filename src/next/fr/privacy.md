@@ -1,6 +1,6 @@
 # Politique de confidentialité de Supervivo
 
-Date d'entrée en vigueur : 31 janvier 2027
+Date d'entrée en vigueur : le jour de la sortie de Supervivo 2.0.0
 
 Supervivo est une app iOS conçue par Devsworker (« nous »). Cette politique explique quelles données personnelles sont concernées quand vous utilisez l'app ou que vous nous écrivez, à quoi elles servent et quels sont vos droits. Elle s'applique partout où vous utilisez l'app, y compris dans l'Espace économique européen (EEE), au Royaume-Uni et en Suisse.
 

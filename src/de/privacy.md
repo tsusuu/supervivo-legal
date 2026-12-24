@@ -2,7 +2,7 @@
 
 Gültig ab: 25. Dezember 2026
 
-**Bevorstehende Änderung:** Ab dem 31. Januar 2027 gilt eine neue Datenschutzerklärung, die auch iCloud-Sync und Käufe von Supervivo+ beschreibt. [Neue Datenschutzerklärung lesen](https://tsusuu.github.io/supervivo-legal/de/privacy/2027-01-31/)
+**Bevorstehende Änderung:** Ab dem Tag, an dem Supervivo 2.0.0 erscheint, gilt eine neue Datenschutzerklärung, die auch iCloud-Sync und Käufe von Supervivo+ beschreibt. Das kann vor dem 31. Januar 2027 sein, dem zuerst angekündigten Datum. [Neue Datenschutzerklärung lesen](https://tsusuu.github.io/supervivo-legal/de/privacy/2027-01-31/)
 
 Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche personenbezogenen Daten anfallen, wenn du die App nutzt oder uns schreibst, wofür wir sie verwenden und welche Rechte du hast. Das gilt überall, wo du die App nutzt, auch im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Schweiz.
 

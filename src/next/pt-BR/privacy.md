@@ -1,6 +1,6 @@
 # Política de Privacidade do Supervivo
 
-Data de vigência: 31 de janeiro de 2027
+Data de vigência: o dia do lançamento do Supervivo 2.0.0
 
 O Supervivo é um app para iOS feito pela Devsworker ("nós"). Esta política explica quais dados pessoais estão envolvidos quando você usa o app ou fala com a gente, para que servem e quais são os seus direitos. Ela vale em qualquer lugar onde você use o app, inclusive no Espaço Econômico Europeu (EEE), no Reino Unido e na Suíça.
 

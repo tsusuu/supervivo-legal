@@ -2,7 +2,7 @@
 
 Effective date: 25 December 2026
 
-**Upcoming change:** from 31 January 2027, a new privacy policy also covers iCloud sync and Supervivo+ purchases. [Read the new policy](https://tsusuu.github.io/supervivo-legal/en/privacy/2027-01-31/)
+**Upcoming change:** from the day Supervivo 2.0.0 is released, a new privacy policy also covers iCloud sync and Supervivo+ purchases. This may be earlier than 31 January 2027, the date we first announced. [Read the new policy](https://tsusuu.github.io/supervivo-legal/en/privacy/2027-01-31/)
 
 Also available in: [日本語](https://tsusuu.github.io/supervivo-legal/ja/privacy/) · [繁體中文](https://tsusuu.github.io/supervivo-legal/zh-Hant/privacy/) · [简体中文](https://tsusuu.github.io/supervivo-legal/zh-Hans/privacy/) · [Español](https://tsusuu.github.io/supervivo-legal/es/privacy/) · [Italiano](https://tsusuu.github.io/supervivo-legal/it/privacy/) · [Français](https://tsusuu.github.io/supervivo-legal/fr/privacy/) · [Deutsch](https://tsusuu.github.io/supervivo-legal/de/privacy/) · [Português (Brasil)](https://tsusuu.github.io/supervivo-legal/pt-BR/privacy/)
 

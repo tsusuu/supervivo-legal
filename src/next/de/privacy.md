@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Supervivo
 
-Gültig ab: 31. Januar 2027
+Gültig ab: dem Tag, an dem Supervivo 2.0.0 erscheint
 
 Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche personenbezogenen Daten anfallen, wenn du die App nutzt oder uns schreibst, wofür wir sie verwenden und welche Rechte du hast. Das gilt überall, wo du die App nutzt, auch im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Schweiz.
 

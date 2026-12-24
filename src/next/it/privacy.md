@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Supervivo
 
-Data di entrata in vigore: 31 gennaio 2027
+Data di entrata in vigore: il giorno di uscita di Supervivo 2.0.0
 
 Supervivo è un'app per iOS realizzata da Devsworker («noi»). Questa informativa spiega quali dati personali entrano in gioco quando usi l'app o ci scrivi, a cosa servono e quali diritti hai. Vale ovunque tu usi l'app, compresi lo Spazio economico europeo (SEE), il Regno Unito e la Svizzera.
 

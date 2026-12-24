@@ -1,6 +1,6 @@
 # Supervivo Privacy Policy
 
-Effective date: 31 January 2027
+Effective date: the day Supervivo 2.0.0 is released
 
 Also available in: [日本語](https://tsusuu.github.io/supervivo-legal/ja/privacy/2027-01-31/) · [繁體中文](https://tsusuu.github.io/supervivo-legal/zh-Hant/privacy/2027-01-31/) · [简体中文](https://tsusuu.github.io/supervivo-legal/zh-Hans/privacy/2027-01-31/) · [Español](https://tsusuu.github.io/supervivo-legal/es/privacy/2027-01-31/) · [Italiano](https://tsusuu.github.io/supervivo-legal/it/privacy/2027-01-31/) · [Français](https://tsusuu.github.io/supervivo-legal/fr/privacy/2027-01-31/) · [Deutsch](https://tsusuu.github.io/supervivo-legal/de/privacy/2027-01-31/) · [Português (Brasil)](https://tsusuu.github.io/supervivo-legal/pt-BR/privacy/2027-01-31/)
 
