@@ -1,6 +1,6 @@
 # Política de privacidad de Supervivo
 
-Fecha de entrada en vigor: 24 de diciembre de 2026
+Fecha de entrada en vigor: 25 de diciembre de 2026
 
 **Próximo cambio:** a partir del 31 de enero de 2027 se aplica una nueva política de privacidad que incluye la sincronización con iCloud y las compras de Supervivo+. [Leer la nueva política](https://tsusuu.github.io/supervivo-legal/es/privacy/2027-01-31/)
 
@@ -9,7 +9,7 @@ Supervivo es una app para iOS creada por Devsworker («nosotros»). Esta políti
 ## 1. En pocas palabras
 
 - Lo que introduces en la app (gastos, ingresos, tarjetas, préstamos, objetivos, ajustes) se guarda **en tu iPhone**. Nunca nos llega y no podemos verlo.
-- Cuando haces o eliges la foto de un recibo, la app lee el importe, la fecha y el comercio. La foto y el texto leído se envían a Private Cloud Compute de Apple solo si das tu consentimiento. Si no, los recibos se leen únicamente en tu iPhone (apartado 6).
+- Cuando haces o eliges la foto de un recibo, la app lee el importe, la fecha y el comercio. La foto y el texto leído se envían a Private Cloud Compute de Apple solo si das tu consentimiento. Si no, los recibos se leen únicamente en tu iPhone (apartado 6). Las fotos de recibos que adjuntas a un gasto se guardan en tu iPhone.
 - La lectura de recibos está disponible desde la versión 1.2.5 y solo con la App Store de Corea del Sur.
 - No hace falta crear una cuenta, y la app no tiene anuncios, analítica ni seguimiento.
 - Solo recibimos datos personales tuyos si nos escribes, por correo («Enviar comentarios» en la app) o con el formulario de contacto de nuestra web.
@@ -25,11 +25,11 @@ Correo: help@devsworker.com
 | Datos | Para qué | Dónde se guardan | Base legal (RGPD) |
 |---|---|---|---|
 | Tus registros en la app: importes y fechas de gastos e ingresos, notas, categorías, nombres de tarjetas y días de pago, préstamos, objetivos, gastos fijos, ajustes | Calcular tu presupuesto diario y mostrarlo en la app y los widgets | Solo en tu dispositivo | No aplica: nunca recibimos estos datos |
-| Lectura de recibos (opcional): la foto que haces o eliges, el texto leído y los nombres de tus categorías | Rellenar el importe, la fecha, el comercio y la categoría | No se guarda. Se procesa en tu dispositivo y, si das tu consentimiento, también en Private Cloud Compute de Apple (apartado 6) | Art. 6.1.b), para ofrecerte la función que usas; art. 6.1.a), tu consentimiento, para el envío a Apple |
+| Lectura de recibos (opcional): la foto que haces o eliges, el texto leído y los nombres de tus categorías | Rellenar el importe, la fecha, el comercio y la categoría | Las fotos que adjuntas a un gasto se guardan en tu dispositivo; el texto leído no se guarda. Se procesa en tu dispositivo y, si das tu consentimiento, también en Private Cloud Compute de Apple (apartado 6) | Art. 6.1.b), para ofrecerte la función que usas; art. 6.1.a), tu consentimiento, para el envío a Apple |
 | Correos de comentarios (opcional): tu dirección de correo, tu mensaje y la versión de la app y de iOS que la app añade al correo | Responderte y corregir errores | Nuestro buzón (apartado 6) | Art. 6.1.b), para atender tu solicitud; art. 6.1.f), nuestro interés legítimo en corregir errores |
 | Formulario de contacto (opcional): tu dirección de correo, tu nombre si lo indicas, tu mensaje y el idioma de la página | Responderte | Nuestro buzón (apartado 6) | Art. 6.1.b), para atender tu solicitud |
 
-No pedimos ni guardamos por separado números de tarjeta completos, números de cuenta bancaria, números de documentos de identidad, categorías especiales de datos (art. 9 RGPD), tu ubicación ni tus contactos. Si un recibo o un aviso de pago muestra alguno de estos datos, la app solo conserva lo que necesita el registro, como el importe, la fecha y el comercio. No elaboramos perfiles ni tomamos decisiones automatizadas sobre ti.
+No pedimos ni guardamos por separado números de tarjeta completos, números de cuenta bancaria, números de documentos de identidad, categorías especiales de datos (art. 9 RGPD), tu ubicación ni tus contactos. Si un aviso de pago muestra alguno de estos datos, la app conserva solo lo que necesita el registro, como el importe, la fecha y el comercio. Las fotos de recibos que adjuntas se guardan tal cual en tu dispositivo, así que tapa lo que no quieras conservar o borra la foto. No elaboramos perfiles ni tomamos decisiones automatizadas sobre ti.
 
 Puedes usar todas las funciones de la app sin escribirnos nunca.
 
@@ -40,9 +40,9 @@ Todos los permisos son opcionales. Si dices que no, solo deja de funcionar la fu
 | Permiso | Para qué sirve | Cómo funciona |
 |---|---|---|
 | Notificaciones | Avisos del día de cobro, del final del día y de los objetivos de tarjeta | Se programan en tu iPhone; no interviene ningún servidor |
-| Cámara y Fotos | Leer un tique para que no tengas que escribirlo | La foto solo se usa para leer los datos y no se guarda. Las fotos de recibos se envían a Private Cloud Compute de Apple solo si das tu consentimiento (apartado 6) |
+| Cámara y Fotos | Leer un tique para que no tengas que escribirlo | La foto se adjunta al gasto y se guarda en tu dispositivo. Las fotos de recibos se envían a Private Cloud Compute de Apple solo si das tu consentimiento (apartado 6) |
 
-Cuando eliges una imagen de tu fototeca, la app solo recibe esa imagen. La app solo guarda los datos que tú revisas y confirmas. Los modelos de IA de Apple pueden leer mal algún dato, así que puedes corregirlo antes de guardar.
+Cuando eliges una imagen de tu fototeca, la app solo recibe esa imagen. La foto de un recibo se guarda con el gasto solo cuando compruebas los datos y pulsas Guardar. El texto leído no se guarda. Los modelos de IA de Apple pueden leer mal algún dato, así que puedes corregirlo antes de guardar.
 
 El bloqueo con Face ID usa el ajuste «Requerir Face ID» de iOS. La app nunca ve los datos de tu cara. Los widgets se crean con los registros de tu iPhone y no envían nada a ningún sitio. Puedes ocultar los importes en la pantalla de bloqueo desde los ajustes de la app.
 
@@ -56,7 +56,7 @@ No vendemos ni compartimos tus datos personales.
 
 - **Formulario de contacto:** tu mensaje pasa por Cloudflare (Cloudflare, Inc., EE. UU.), que hace funcionar el formulario, y por Resend (Resend, Inc., EE. UU.), que lo entrega en nuestro buzón como correo. Ninguno de los dos guarda el mensaje por nosotros. Tu dirección IP se comprueba un momento para frenar el spam y no se guarda.
 - **Nuestro buzón:** los correos se reciben y guardan en iCloud Mail de Apple (Apple Inc., EE. UU.; para usuarios del EEE, Apple Distribution International Ltd., Irlanda). Pueden guardarse en EE. UU. o en otros países donde Apple tenga centros de datos.
-- **Lectura de recibos (Private Cloud Compute de Apple):** no se envía nada sin tu consentimiento. La app te lo pide antes de enviar el primer recibo. Si aceptas, cuando lees un recibo, la foto, el texto leído y los nombres de tus categorías se envían cifrados a Apple Inc. (EE. UU.). Pueden tratarse en EE. UU. o en otros países donde Apple tenga estos servidores. Apple indica que no conserva el contenido después de devolver el resultado y que puede recopilar información limitada que no revela el contenido, como el tamaño aproximado de la solicitud, la función usada y el tiempo de proceso. Más información en [Apple Intelligence y la privacidad](https://www.apple.com/legal/privacy/data/es/intelligence-engine/). Si no aceptas, no se envía nada. Puedes retirar tu consentimiento cuando quieras: desactiva «Usar Apple PCC para recibos» en Ajustes > Comodidad de la app. Los recibos se leerán entonces solo en tu iPhone, quizá con menos precisión.
+- **Lectura de recibos (Private Cloud Compute de Apple):** no se envía nada sin tu consentimiento. La app te lo pide antes de enviar el primer recibo. Si aceptas, cuando lees un recibo, también si vuelves a leer una foto ya adjunta, la foto, el texto leído y los nombres de tus categorías se envían cifrados a Apple Inc. (EE. UU.). Pueden tratarse en EE. UU. o en otros países donde Apple tenga estos servidores. Apple indica que no conserva el contenido después de devolver el resultado y que puede recopilar información limitada que no revela el contenido, como el tamaño aproximado de la solicitud, la función usada y el tiempo de proceso. Más información en [Apple Intelligence y la privacidad](https://www.apple.com/legal/privacy/data/es/intelligence-engine/). Si no aceptas, no se envía nada. Puedes retirar tu consentimiento cuando quieras: desactiva «Usar Apple PCC para recibos» en Ajustes > Comodidad de la app. Los recibos se leerán entonces solo en tu iPhone, quizá con menos precisión.
 
 Para las transferencias a EE. UU. nos basamos en el Marco de Privacidad de Datos UE-EE. UU. (incluidas sus extensiones para el Reino Unido y Suiza) cuando el proveedor está certificado, y en las cláusulas contractuales tipo de la Comisión Europea en los demás casos.
 
@@ -65,13 +65,14 @@ Estamos en la República de Corea. La Comisión Europea ha decidido que Corea of
 ## 7. Cuánto tiempo los guardamos
 
 - **Tus registros en la app:** desaparecen cuando los borras en la app o eliminas la app. No tenemos ninguna copia.
+- **Fotos de recibos:** se conservan en tu dispositivo hasta que las borras. Si borras un gasto, su foto se mantiene para que puedas recuperar ambos, hasta que elimines el gasto del registro de cambios. Restablecer los registros o la app, o eliminar la app, borra todas las fotos de ese dispositivo. Si al restaurar una copia anterior desaparece un gasto, su foto se conserva por si quieres volver atrás. Pasados 30 días desde que la app lo detecta por primera vez, se borra al abrir la app.
 - **Correos y mensajes del formulario:** los guardamos un año después de responder a tu pregunta o corregir el problema, y luego los borramos, también de la papelera. Solo los guardamos más tiempo si la ley lo exige.
 
 ## 8. Copias de seguridad
 
-Los archivos de copia de seguridad (.supervivo) y las exportaciones en CSV contienen tus registros y no están cifrados. Tú decides dónde guardarlos y con quién compartirlos.
+Los archivos de copia de seguridad (.supervivo) y las exportaciones en CSV contienen tus registros y no están cifrados. Tú decides dónde guardarlos y con quién compartirlos. Las fotos de recibos no se incluyen en estos archivos.
 
-Si tienes activada la copia de seguridad de iCloud en tu iPhone, tus registros pueden estar incluidos en ella. Esa copia pertenece a tu cuenta de Apple y se rige por la política de privacidad de Apple. Nosotros no podemos acceder a ella.
+Si tienes activada la copia de seguridad de iCloud en tu iPhone, tus registros pueden estar incluidos en ella. También puede incluir las fotos de recibos que hayas adjuntado. Esa copia pertenece a tu cuenta de Apple y se rige por la política de privacidad de Apple. Nosotros no podemos acceder a ella.
 
 ## 9. Tus derechos
 
@@ -102,9 +103,11 @@ Tus registros están en el almacenamiento privado de la app, protegidos por tu c
 
 Si esta política cambia, lo anunciaremos de inmediato en esta página, en las notas de actualización y en un aviso dentro de la app, y se aplicará desde ese momento. Aquí también puedes ver qué ha cambiado y la versión anterior. Los cambios que requieren tu consentimiento solo se aplican si lo das.
 
+Cambios del 25 de diciembre de 2026: las fotos de recibos que adjuntas a un gasto ahora se guardan en tu dispositivo (apartados 1, 3, 4, 6, 7 y 8). La versión del 24 de diciembre de 2026 decía que no se guardaban.
+
 Cambios del 24 de diciembre de 2026: hemos añadido la lectura de recibos, que los envía a Apple si das tu consentimiento (apartados 1, 3, 4, 6 y 11). Las versiones anteriores decían que las fotos de recibos nunca se suben. Además, antes avisábamos de los cambios con 7 días de antelación, o 30 si eran importantes. Ahora se aplican en cuanto los anunciamos. La app también descarga de GitHub avisos importantes nuestros, y ahora indicamos que GitHub puede ver la versión de la app y de iOS y el idioma del dispositivo (apartado 5).
 
-Versión anterior: [21 de noviembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+Versiones anteriores: [24 de diciembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/), [21 de noviembre de 2026 (en inglés)](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. Contacto
 

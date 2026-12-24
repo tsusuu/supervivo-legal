@@ -115,11 +115,13 @@ EFFECTIVE = "2027-01-31"
 build("next/privacy.md", f"privacy/{EFFECTIVE}", "Supervivo 개인정보 처리방침")
 for code, title in [("en", "Supervivo Privacy Policy")] + TRANSLATIONS:
     build(f"next/{code}/privacy.md", f"{code}/privacy/{EFFECTIVE}", title, code)
-# 지금 판(2026-12-24)의 고정 주소. 1월 31일판이 이 주소를 이전 판으로 연결한다.
+# 지금 판(2026-12-25)의 고정 주소. 1월 31일판이 이 주소를 이전 판으로 연결한다.
 # 시행일에 src/privacy.md와 src/en/privacy.md를 src/archive/로 옮기고 아래 두 줄이 그 파일을 읽게 바꾼다
-build("privacy.md", "privacy/2026-12-24", "Supervivo 개인정보 처리방침(2026년 12월 24일 시행)")
-build("en/privacy.md", "en/privacy/2026-12-24", "Supervivo Privacy Policy (24 December 2026)", "en")
+build("privacy.md", "privacy/2026-12-25", "Supervivo 개인정보 처리방침(2026년 12월 25일 시행)")
+build("en/privacy.md", "en/privacy/2026-12-25", "Supervivo Privacy Policy (25 December 2026)", "en")
 # 이전 처리방침 보관
+build("archive/privacy-2026-12-24.md", "privacy/2026-12-24", "Supervivo 개인정보 처리방침(2026년 12월 24일 시행)")
+build("archive/en/privacy-2026-12-24.md", "en/privacy/2026-12-24", "Supervivo Privacy Policy (24 December 2026)", "en")
 build("archive/privacy-2026-10-30.md", "privacy/2026-10-30", "Supervivo 개인정보 처리방침(2026년 10월 30일 시행)")
 build("archive/en/privacy-2026-11-21.md", "en/privacy/2026-11-21", "Supervivo Privacy Policy (21 November 2026)", "en")
 (ROOT / "index.html").write_text(PAGE.format(lang="ko", title="Supervivo", nav="",

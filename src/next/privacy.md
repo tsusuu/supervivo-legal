@@ -87,7 +87,7 @@ Supervivo+ 결제는 App Store에서 Apple이 처리합니다. 개발자는 이�
 | 이전받는 자(수탁자) | Apple Inc.(Private Cloud Compute) · 연락처: Apple 개인정보 보호 문의 https://www.apple.com/kr/legal/privacy/contact/ |
 | 이전되는 국가 | 미국 등 Apple이 Private Cloud Compute 서버를 운영하는 국가 |
 | 이전 항목 | 영수증 사진, 사진에서 읽은 글자, 앱의 카테고리 이름 목록 |
-| 이전 시기와 방법 | 동의한 이용자가 iOS 27 이상이고 Apple Intelligence를 쓸 수 있는 iPhone에서 영수증 사진을 읽을 때 암호화된 인터넷망으로 전송 |
+| 이전 시기와 방법 | 동의한 이용자가 iOS 27 이상이고 Apple Intelligence를 쓸 수 있는 iPhone에서 영수증 사진을 읽을 때(붙여 둔 사진을 다시 읽을 때 포함) 암호화된 인터넷망으로 전송 |
 | 이용 목적과 보유 기간 | 금액·날짜·가게·카테고리 읽기. Apple은 결과를 돌려준 뒤 사진과 글자를 남기지 않는다고 밝히고 있습니다 |
 | 거부 방법과 결과 | 처음 물을 때 "동의 안 함"을 고르면 이전되지 않습니다. 동의한 뒤에도 앱 설정 > 편의성 > 영수증 인식에서 "영수증처리에 Apple PCC 사용하기"를 끄면 동의가 철회되고 그때부터 보내지 않습니다. 이 경우 영수증을 기기 안에서만 읽어 정확도가 낮아질 수 있고, 다른 기능에는 영향이 없습니다 |
 
@@ -160,4 +160,4 @@ iCloud 동기화는 Supervivo+ 이용자가 앱 설정의 데이터 화면에서
 
 이 처리방침이 변경되면 바로 이 페이지와 앱 업데이트 기록, 앱 안 공지에서 알리고, 알린 때부터 적용합니다. 변경된 내용과 이전 처리방침도 이 페이지에서 볼 수 있습니다. 동의가 필요한 변경은 동의한 이용자에게만 적용합니다.
 
-- 이전 처리방침: [2026년 12월 24일 시행](https://tsusuu.github.io/supervivo-legal/privacy/2026-12-24/), [2026년 10월 30일 시행](https://tsusuu.github.io/supervivo-legal/privacy/2026-10-30/)
+- 이전 처리방침: [2026년 12월 25일 시행](https://tsusuu.github.io/supervivo-legal/privacy/2026-12-25/), [2026년 12월 24일 시행](https://tsusuu.github.io/supervivo-legal/privacy/2026-12-24/), [2026년 10월 30일 시행](https://tsusuu.github.io/supervivo-legal/privacy/2026-10-30/)

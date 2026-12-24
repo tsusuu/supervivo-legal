@@ -64,7 +64,7 @@ Supervivo+ 的购买由 Apple 通过 App Store 处理。我们不会收到你的
 
 - **联系表单：** 你的消息会经过运行表单的 Cloudflare（Cloudflare, Inc.，美国），再由 Resend（Resend, Inc.，美国）以电子邮件寄到我们的邮箱。两者都不会替我们保存消息。你的 IP 地址只会短暂用来防止垃圾消息，不会保存。
 - **我们的邮箱：** 信件通过 Apple 的 iCloud 邮件（Apple Inc.，美国；EEA 用户为 Apple Distribution International Ltd.，爱尔兰）接收和保存，可能存放在美国或 Apple 设有数据中心的其他国家。
-- **收据识别（Apple Private Cloud Compute）：** 除非你同意，否则不会发送任何内容到 Private Cloud Compute。首次发送前 App 会先询问你。你同意后，读取收据时，收据照片、读出的文字和你的类别名称会加密发送给 Apple Inc.（美国），可能在美国或 Apple 设有这类服务器的其他国家处理。Apple 表示返回结果后不会保留内容，但可能会收集无法得知内容的有限信息，例如请求的大致大小、使用的功能和处理时间。详情请见 [Apple Intelligence 与隐私](https://www.apple.com/legal/privacy/data/zh-cn/intelligence-engine/)。不同意就不会发送。同意后也可以随时撤回，只要在 App 的“设置”>“便利功能”中关闭“使用 Apple PCC 处理收据”。之后收据只在你的 iPhone 上读取，准确度可能较低。
+- **收据识别（Apple Private Cloud Compute）：** 除非你同意，否则不会发送任何内容到 Private Cloud Compute。首次发送前 App 会先询问你。你同意后，读取收据时（包括重新读取已附加的照片），收据照片、读出的文字和你的类别名称会加密发送给 Apple Inc.（美国），可能在美国或 Apple 设有这类服务器的其他国家处理。Apple 表示返回结果后不会保留内容，但可能会收集无法得知内容的有限信息，例如请求的大致大小、使用的功能和处理时间。详情请见 [Apple Intelligence 与隐私](https://www.apple.com/legal/privacy/data/zh-cn/intelligence-engine/)。不同意就不会发送。同意后也可以随时撤回，只要在 App 的“设置”>“便利功能”中关闭“使用 Apple PCC 处理收据”。之后收据只在你的 iPhone 上读取，准确度可能较低。
 - **iCloud 同步（可选，Supervivo+）：** 打开同步时，以及第 8 节列出的记录和照片有变更时，会加密发送到 Apple 的 iCloud，并保留到你删除为止，可能存储在美国或 Apple 设有数据中心的其他国家。如果你不打开同步，就不会发送任何内容。
 
 传输到美国时，若业者已取得认证，我们依据欧盟－美国数据隐私框架（包括其英国和瑞士延伸）；其他情况则依据欧盟委员会的标准契约条款。
@@ -124,7 +124,7 @@ App 不需要注册账号，也不会询问你的年龄。如果你未满 16 岁
 
 如果这份政策有所变更，我们会立即在这个页面、App 的更新说明和 App 内公告中告知，并自公告时起适用。你也可以在这个页面查看变更内容和先前版本。需要你同意的变更，只在你同意后适用。
 
-先前版本：[2026 年 12 月 24 日生效（英文）](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/)、[2026 年 11 月 21 日生效（英文）](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
+先前版本：[2026 年 12 月 25 日生效（英文）](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-25/)、[2026 年 12 月 24 日生效（英文）](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-12-24/)、[2026 年 11 月 21 日生效（英文）](https://tsusuu.github.io/supervivo-legal/en/privacy/2026-11-21/)
 
 ## 14. 联系我们
 
