@@ -9,7 +9,7 @@ Supervivo ist eine iOS-App von Devsworker („wir“). Hier steht, welche person
 - Was du in der App einträgst (Ausgaben, Einnahmen, Karten, Kredite, Ziele, Einstellungen), liegt **auf deinem iPhone**. Es kommt nie bei uns an, und wir können es nicht sehen.
 - Wenn du einen Beleg fotografierst oder ein Foto davon auswählst, liest die App Betrag, Datum und Geschäft. Das Foto und der gelesene Text werden nur an Apples Private Cloud Compute gesendet, wenn du zustimmst. Sonst werden Belege nur auf deinem iPhone gelesen (Abschnitt 6). Belegfotos, die du an eine Ausgabe anhängst, werden auf deinem iPhone gespeichert.
 - Wenn du iCloud-Sync einschaltest, liegen deine Einträge und die angehängten Belegfotos auch in deiner eigenen iCloud. Der Sync ist aus, bis du ihn einschaltest (Abschnitt 8).
-- Das Lesen von Fotos und Screenshots, iCloud-Sync und Supervivo+ gibt es derzeit nur mit dem südkoreanischen App Store.
+- Das Lesen von Fotos und Screenshots sowie Supervivo+ gibt es derzeit nur mit dem südkoreanischen App Store.
 - Du brauchst kein Konto, und die App hat keine Werbung, keine Analyse und kein Tracking.
 - Personenbezogene Daten bekommen wir nur, wenn du uns schreibst: per E-Mail („Feedback senden“ in der App) oder über das Kontaktformular auf unserer Website.
 

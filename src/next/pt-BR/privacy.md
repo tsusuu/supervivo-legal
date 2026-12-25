@@ -9,7 +9,7 @@ O Supervivo é um app para iOS feito pela Devsworker ("nós"). Esta política ex
 - O que você registra no app (gastos, receitas, cartões, empréstimos, metas, ajustes) fica guardado **no seu iPhone**. Nunca chega até nós e não temos como ver.
 - Quando você tira ou escolhe a foto de um recibo, o app lê o valor, a data e a loja. A foto e o texto lido só são enviados ao Private Cloud Compute da Apple se você concordar. Se não, os recibos são lidos apenas no seu iPhone (seção 6). As fotos de recibos que você anexa a um gasto ficam guardadas no seu iPhone.
 - Se você ativar a sincronização com iCloud, seus registros e as fotos de recibos que você anexa também ficam no seu próprio iCloud. Ela fica desativada até você ativar (seção 8).
-- A leitura de fotos e capturas de tela, a sincronização com iCloud e o Supervivo+ são oferecidos, por enquanto, só com a App Store da Coreia do Sul.
+- A leitura de fotos e capturas de tela e o Supervivo+ são oferecidos, por enquanto, só com a App Store da Coreia do Sul.
 - Não é preciso criar conta, e o app não tem anúncios, análises nem rastreamento.
 - Só recebemos dados pessoais seus se você nos escrever, por e-mail ("Enviar feedback" no app) ou pelo formulário de contato do nosso site.
 

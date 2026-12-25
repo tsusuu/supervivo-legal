@@ -11,7 +11,7 @@ Supervivo is an iOS app made by Devsworker ("we", "us"). This policy covers what
 - What you enter in the app (spending, income, cards, loans, goals, settings) is stored **on your iPhone**. We never receive it and can't see it.
 - When you take or choose a receipt photo, the app reads the amount, date and shop. The photo and the text read from it are sent to Apple's Private Cloud Compute only if you agree. If you don't, receipts are read only on your iPhone (section 6). Receipt photos you attach to an expense are stored on your iPhone.
 - If you turn on iCloud sync, your records and the receipt photos you attach are also stored in your own iCloud. It's off until you turn it on (section 8).
-- Photo and screenshot reading, iCloud sync and Supervivo+ are currently offered only with the South Korean App Store.
+- Photo and screenshot reading and Supervivo+ are currently offered only with the South Korean App Store.
 - There's no account to create, and the app has no ads, analytics or tracking.
 - We only get personal data from you if you write to us, either by email ("Send feedback" in the app) or through the contact form on our website.
 

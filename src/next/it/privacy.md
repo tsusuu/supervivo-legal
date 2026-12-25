@@ -9,7 +9,7 @@ Supervivo è un'app per iOS realizzata da Devsworker («noi»). Questa informati
 - Quello che inserisci nell'app (spese, entrate, carte, prestiti, obiettivi, impostazioni) è conservato **sul tuo iPhone**. Non arriva mai a noi e non possiamo vederlo.
 - Quando scatti o scegli la foto di uno scontrino, l'app legge importo, data e negozio. La foto e il testo letto vengono inviati a Private Cloud Compute di Apple solo se dai il consenso. Altrimenti gli scontrini vengono letti solo sul tuo iPhone (sezione 6). Le foto degli scontrini che alleghi a una spesa vengono conservate sul tuo iPhone.
 - Se attivi la sincronizzazione iCloud, i tuoi dati e le foto degli scontrini che alleghi sono conservati anche nel tuo iCloud. È disattivata finché non la attivi tu (sezione 8).
-- La lettura di foto e screenshot, la sincronizzazione iCloud e Supervivo+ sono per ora disponibili solo con l'App Store della Corea del Sud.
+- La lettura di foto e screenshot e Supervivo+ sono per ora disponibili solo con l'App Store della Corea del Sud.
 - Non serve creare un account e l'app non ha pubblicità, statistiche né tracciamento.
 - Riceviamo dati personali solo se ci scrivi, via email («Invia feedback» nell'app) o con il modulo di contatto sul nostro sito.
 
