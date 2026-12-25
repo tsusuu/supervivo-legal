@@ -100,6 +100,9 @@ def build(doc, folder, title, lang="ko"):
 
 build("privacy.md", "privacy", "Supervivo 개인정보 처리방침")
 build("terms.md", "terms", "Supervivo 이용 안내")
+# 이용약관(2.0.0부터, 한국 App Store). App Store Connect 사용권 계약 칸의 글과 같은 내용
+build("eula.md", "eula", "Supervivo 이용약관")
+build("en/eula.md", "en/eula", "Supervivo Terms of Use", "en")
 # 해외(1.2.0): 영어 처리방침, 독일 Impressum. 문의 양식은 contact/index.html(손으로 쓴 페이지, 받는 서버는 supervivo-contact Worker)
 build("en/privacy.md", "en/privacy", "Supervivo Privacy Policy", "en")
 build("de/impressum.md", "de/impressum", "Supervivo Impressum", "de")

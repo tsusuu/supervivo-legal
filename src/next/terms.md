@@ -6,8 +6,7 @@
 
 ## 1. 사용권 계약
 
-Supervivo의 사용에는 Apple의 표준 사용권 계약(Licensed Application End User License Agreement)이 적용됩니다.
-https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+한국 App Store에서 받은 Supervivo에는 [Supervivo 이용약관](https://tsusuu.github.io/supervivo-legal/eula/)이 적용됩니다. 다른 국가나 지역의 App Store에서 받은 앱에는 [Apple 표준 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
 
 관련 법령이 이용자에게 더 유리한 권리를 보장하는 경우에는 그 법령이 우선합니다.
 
