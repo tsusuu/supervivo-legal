@@ -6,7 +6,7 @@
 
 ## 1. 사용권 계약
 
-한국 App Store에서 받은 Supervivo에는 [Supervivo 이용약관](https://tsusuu.github.io/supervivo-legal/eula/)이 적용됩니다. 다른 국가나 지역의 App Store에서 받은 앱에는 [Apple 표준 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
+한국, 미국, 일본, 대만, 홍콩, 캐나다, 호주의 App Store에서 받은 Supervivo에는 [Supervivo 이용약관](https://tsusuu.github.io/supervivo-legal/eula/)이 적용됩니다. 다른 국가나 지역의 App Store에서 받은 앱에는 [Apple 표준 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
 
 관련 법령이 이용자에게 더 유리한 권리를 보장하는 경우에는 그 법령이 우선합니다.
 
@@ -25,7 +25,7 @@
 
 ## 4. 앱의 변경
 
-앱의 기능은 업데이트로 바뀌거나 추가될 수 있습니다. 중요한 변경은 App Store의 업데이트 기록에서 알립니다.
+앱의 기능은 업데이트로 변경되거나 추가될 수 있습니다. 중요한 변경은 App Store의 업데이트 기록과 앱 안 공지에서 알립니다.
 
 ## 5. 문의와 개발자 정보
 

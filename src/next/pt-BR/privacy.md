@@ -9,9 +9,9 @@ O Supervivo é um app para iOS feito pela Devsworker ("nós"). Esta política ex
 - O que você registra no app (gastos, receitas, cartões, empréstimos, metas, ajustes) fica guardado **no seu iPhone**. Nunca chega até nós e não temos como ver.
 - Quando você tira ou escolhe a foto de um recibo, o app lê o valor, a data e a loja. A foto e o texto lido só são enviados ao Private Cloud Compute da Apple se você concordar. Se não, os recibos são lidos apenas no seu iPhone (seção 6). As fotos de recibos que você anexa a um gasto ficam guardadas no seu iPhone.
 - Se você ativar a sincronização com iCloud, seus registros e as fotos de recibos que você anexa também ficam no seu próprio iCloud. Ela fica desativada até você ativar (seção 8).
-- A leitura de fotos e capturas de tela e o Supervivo+ são oferecidos, por enquanto, só com a App Store da Coreia do Sul.
+- O registro automático de alertas de cartão e banco é oferecido, por enquanto, só com a App Store da Coreia do Sul.
 - Não é preciso criar conta, e o app não tem anúncios, análises nem rastreamento.
-- Só recebemos dados pessoais seus se você nos escrever, por e-mail ("Enviar feedback" no app) ou pelo formulário de contato do nosso site.
+- Só recebemos dados pessoais seus se você nos escrever, por e-mail ("Enviar sugestão" no app) ou pelo formulário de contato do nosso site.
 
 ## 2. Responsável
 
@@ -24,8 +24,8 @@ E-mail: help@devsworker.com
 | Dados | Por quê | Onde ficam | Base legal (GDPR) |
 |---|---|---|---|
 | Seus registros no app: valores e datas de gastos e receitas, notas, categorias, nomes dos cartões, os quatro últimos dígitos de um cartão (opcional), dias de vencimento, saldo da conta (opcional), empréstimos, metas, despesas fixas, ajustes | Calcular seu orçamento diário e mostrá-lo no app e nos widgets | No seu aparelho; também no seu próprio iCloud se você ativar a sincronização (seção 8) | Não se aplica: nunca recebemos esses dados |
-| Leitura de recibos (opcional): a foto que você tira ou escolhe, o texto lido e os nomes das suas categorias | Preencher valor, data, loja e categoria | As fotos anexadas a um gasto ficam guardadas no seu aparelho e também no seu próprio iCloud se você ativar a sincronização (seção 8); o texto lido não é guardado. Processados no seu aparelho e, se você concordar, também pelo Private Cloud Compute da Apple (seção 6) | Art. 6(1)(b), para oferecer a função que você usa; Art. 6(1)(a), seu consentimento, para o envio à Apple |
-| Compras do Supervivo+: o produto, o período e se houve reembolso, conforme a Apple informa ao seu aparelho | Liberar as funções pagas e avisar antes do fim do teste grátis | Só no seu aparelho | Não se aplica: nunca recebemos esses dados |
+| Leitura de recibos (opcional): a foto que você tira ou escolhe, o texto lido e os nomes das suas categorias | Preencher valor, data, loja e categoria e guardar o recibo junto com o gasto | As fotos anexadas a um gasto ficam guardadas no seu aparelho e também no seu próprio iCloud se você ativar a sincronização (seção 8); o texto lido não é guardado. Processados no seu aparelho e, se você concordar, também pelo Private Cloud Compute da Apple (seção 6) | Art. 6(1)(b), para oferecer a função que você usa; Art. 6(1)(a), seu consentimento, para o envio à Apple |
+| Compras do Supervivo+: o produto, o período e se houve reembolso, conforme a Apple informa ao seu aparelho | Liberar as funções pagas e avisar antes do fim do teste grátis ou da renovação da assinatura anual | Só no seu aparelho | Não se aplica: nunca recebemos esses dados |
 | E-mails de feedback (opcional): seu endereço de e-mail, sua mensagem, a versão do app e do iOS que o app adiciona ao e-mail e, se você decidir incluir, os relatórios de erro | Responder você e corrigir erros | Nossa caixa de e-mail (seção 6) | Art. 6(1)(b), para atender ao seu pedido; art. 6(1)(f), nosso interesse legítimo em corrigir erros |
 | Formulário de contato (opcional): seu endereço de e-mail, seu nome se você informar, sua mensagem e o idioma da página | Responder você | Nossa caixa de e-mail (seção 6) | Art. 6(1)(b), para atender ao seu pedido |
 
@@ -41,8 +41,8 @@ Todas as permissões são opcionais. Se você recusar, só a função que precis
 
 | Permissão | Para que serve | Como funciona |
 |---|---|---|
-| Notificações | Lembretes do dia do pagamento, do fim do dia e das metas do cartão | Agendadas no seu iPhone, sem nenhum servidor |
-| Câmera e Fotos | Ler um recibo ou um depósito para você não precisar digitar | A foto do recibo é anexada ao gasto e guardada no seu aparelho. Fotos de depósitos são usadas só para ler os valores e não são guardadas. Fotos de recibos só são enviadas ao Private Cloud Compute da Apple se você concordar (seção 6) |
+| Notificações | Lembretes do dia do pagamento, do fim do dia, das metas do cartão, dos registros automáticos, do fim do teste grátis e da renovação da assinatura anual | Agendadas no seu iPhone, sem nenhum servidor |
+| Câmera e Fotos | Ler um recibo ou um depósito para você não precisar digitar e anexar a foto de um recibo a um gasto | A foto do recibo é anexada ao gasto e guardada no seu aparelho. Fotos de depósitos são usadas só para ler os valores e não são guardadas. Fotos de recibos só são enviadas ao Private Cloud Compute da Apple se você concordar (seção 6) |
 
 Quando você escolhe uma imagem da fototeca, o app recebe só aquela imagem. As fotos de receitas e as capturas de tela de pagamentos que você compartilha com o app são lidas só no seu iPhone. A foto de um recibo só é guardada com o gasto quando você confere os valores e toca em Salvar. Fotos de receitas, capturas de tela e o texto lido não são guardados. Os modelos de IA da Apple podem ler algum valor errado, então você pode corrigir antes de salvar.
 
@@ -64,7 +64,7 @@ Não vendemos nem compartilhamos seus dados pessoais.
 
 - **Formulário de contato:** sua mensagem passa pela Cloudflare (Cloudflare, Inc., EUA), que roda o formulário, e pela Resend (Resend, Inc., EUA), que a entrega como e-mail na nossa caixa. Nenhuma das duas guarda a mensagem para nós. Seu endereço IP é verificado por um instante para barrar spam e não é guardado.
 - **Nossa caixa de e-mail:** os e-mails são recebidos e guardados no iCloud Mail da Apple (Apple Inc., EUA; para usuários do EEE, Apple Distribution International Ltd., Irlanda). Eles podem ficar armazenados nos EUA ou em outros países onde a Apple tem data centers.
-- **Leitura de recibos (Private Cloud Compute da Apple):** nada é enviado ao Private Cloud Compute sem a sua permissão. O app pergunta antes de enviar o primeiro recibo. Se você concordar, quando você lê um recibo, inclusive ao reler uma foto já anexada, a foto, o texto lido e os nomes das suas categorias são enviados criptografados à Apple Inc. (EUA). Eles podem ser tratados nos EUA ou em outros países onde a Apple mantém esses servidores. A Apple informa que não guarda o conteúdo depois de devolver o resultado e que pode coletar informações limitadas que não revelam o conteúdo, como o tamanho aproximado da solicitação, a função usada e o tempo de processamento. Veja [Apple Intelligence e privacidade](https://www.apple.com/legal/privacy/data/pt-br/intelligence-engine/). Se você não concordar, nada é enviado. Você pode retirar o consentimento quando quiser: desative "Usar Apple PCC para recibos" em Ajustes > Conveniência no app. Os recibos passam a ser lidos só no seu iPhone, talvez com menos precisão.
+- **Leitura de recibos (Private Cloud Compute da Apple):** nada é enviado ao Private Cloud Compute sem a sua permissão. O app pergunta antes de enviar o primeiro recibo. Se você concordar, quando você lê um recibo, inclusive ao reler uma foto já anexada, a foto, o texto lido e os nomes das suas categorias são enviados criptografados à Apple Inc. (EUA). Eles podem ser tratados nos EUA ou em outros países onde a Apple mantém esses servidores. A Apple informa que não guarda o conteúdo depois de devolver o resultado e que pode coletar informações limitadas que não revelam o conteúdo, como o tamanho aproximado da solicitação, a função usada e o tempo de processamento. Veja [Apple Intelligence e privacidade](https://www.apple.com/legal/privacy/data/pt-br/intelligence-engine/). Se você não concordar, nada é enviado. Você pode retirar o consentimento quando quiser: desative "Usar Apple PCC para recibos" em Ajustes > Registro automático no app. Os recibos passam a ser lidos só no seu iPhone, talvez com menos precisão. O Private Cloud Compute é usado só em iPhones com iOS 27 ou posterior em que a Apple Intelligence esteja disponível. Nos outros iPhones, os recibos são lidos só no aparelho. A sua escolha fica guardada só no seu aparelho.
 - **Sincronização com iCloud (opcional):** os registros e as fotos de recibos listados na seção 8 são enviados criptografados ao iCloud da Apple quando você ativa a sincronização e sempre que mudam, e ficam lá até você apagar. Eles podem ficar armazenados nos EUA ou em outros países onde a Apple tem data centers. Se você não ativar a sincronização, nada é enviado.
 
 Para transferências aos EUA, nos baseamos no EU-U.S. Data Privacy Framework (incluindo as extensões para o Reino Unido e a Suíça) quando o fornecedor é certificado e, nos demais casos, nas cláusulas contratuais padrão da Comissão Europeia.
@@ -108,13 +108,19 @@ Sobre o que você nos enviou por e-mail ou pelo formulário, você pode nos pedi
 
 Você também pode reclamar a uma autoridade de proteção de dados, especialmente a do país da UE onde você mora ou trabalha. No Brasil, a autoridade é a ANPD (gov.br/anpd), e você também tem os direitos previstos na LGPD.
 
+Você pode retirar a qualquer momento o consentimento para enviar recibos à Apple (art. 7(3)); a seção 6 explica como. Isso não afeta o que já foi tratado antes.
+
+- **Brasil:** os recibos são enviados para fora do Brasil com base no consentimento específico que você dá para essa transferência (LGPD, art. 33, VIII). Pelo art. 18 da LGPD, você pode nos pedir a confirmação de que tratamos os seus dados, o acesso, a correção, a eliminação e a portabilidade, além de informações sobre com quem eles foram compartilhados. Você também pode revogar o consentimento e apresentar petição à Autoridade Nacional de Proteção de Dados (ANPD).
+- **Canadá:** as informações descritas na seção 6 podem ser tratadas ou armazenadas fora do Canadá, inclusive fora do Quebec. A pessoa responsável pela proteção das informações pessoais é o titular da Devsworker indicado na seção 2. Você pode reclamar ao Escritório do Comissário de Privacidade do Canadá ou, no Quebec, à Commission d'accès à l'information.
+- **Japão:** os recibos são enviados à Apple Inc., que fica fora do Japão, só se você concordar (Lei de Proteção de Informações Pessoais, art. 28). A Apple não nos informa em que país ficam os servidores que processam um recibo, por isso não podemos citar outros países além dos EUA. Os EUA não têm uma lei federal geral de privacidade e participam do sistema de Regras de Privacidade Transfronteiriça (CBPR) da APEC. A Apple declara ter certificação no sistema Global CBPR.
+
 ## 10. Cookies e rastreamento
 
 O app não usa cookies, identificador de publicidade (IDFA) nem ferramentas de análise ou rastreamento. Ele não acompanha você por outros apps ou sites.
 
 ## 11. Crianças e adolescentes
 
-O app não tem contas nem pergunta a sua idade. Se você tiver menos de 16 anos (ou a idade menor que valer no seu país), peça a um responsável antes de nos escrever. Se descobrirmos que uma criança nos escreveu sem essa permissão, apagamos a mensagem. Se você tiver menos de 14 anos, um responsável precisa concordar antes que os seus recibos sejam enviados à Apple. Sem isso, você ainda pode ler os recibos no seu iPhone.
+O app não tem contas nem pergunta a sua idade. Se você tiver menos de 16 anos (ou a idade menor que valer no seu país), peça a um responsável antes de nos escrever. Se descobrirmos que uma criança nos escreveu sem essa permissão, apagamos a mensagem. Se você tiver menos de 16 anos, um responsável precisa concordar antes que os seus recibos sejam enviados à Apple. Se o país ou a região onde você mora definir outra idade, vale essa idade (por exemplo, 13 anos no Reino Unido e 14 na Coreia do Sul e no Quebec, Canadá). Sem isso, você ainda pode ler os recibos no seu iPhone.
 
 ## 12. Segurança
 

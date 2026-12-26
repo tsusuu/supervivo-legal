@@ -11,7 +11,7 @@ Supervivo is an iOS app made by Devsworker ("we", "us"). This policy covers what
 - What you enter in the app (spending, income, cards, loans, goals, settings) is stored **on your iPhone**. We never receive it and can't see it.
 - When you take or choose a receipt photo, the app reads the amount, date and shop. The photo and the text read from it are sent to Apple's Private Cloud Compute only if you agree. If you don't, receipts are read only on your iPhone (section 6). Receipt photos you attach to an expense are stored on your iPhone.
 - If you turn on iCloud sync, your records and the receipt photos you attach are also stored in your own iCloud. It's off until you turn it on (section 8).
-- Photo and screenshot reading and Supervivo+ are currently offered only with the South Korean App Store.
+- Automatic recording of card and bank alerts is currently offered only with the South Korean App Store.
 - There's no account to create, and the app has no ads, analytics or tracking.
 - We only get personal data from you if you write to us, either by email ("Send feedback" in the app) or through the contact form on our website.
 
@@ -26,8 +26,8 @@ Email: help@devsworker.com
 | Data | Why | Where it's kept | Legal basis (GDPR) |
 |---|---|---|---|
 | Your records in the app: amounts and dates of spending and income, notes, categories, card names, the last four digits of a card (optional), payment days, account balance (optional), loans, goals, fixed expenses, settings | To work out your daily budget and show it in the app and widgets | On your device; also in your own iCloud if you turn on sync (section 8) | None needed: we never receive this data |
-| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category | Photos you attach to an expense are stored on your device, and also in your own iCloud if you turn on sync (section 8); the text isn't stored. Read on your device and, if you agree, by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use; Art. 6(1)(a), your consent, for sending it to Apple |
-| Supervivo+ purchases: the product, period and refund status that Apple provides to your device | To unlock paid features and remind you before a free trial ends | On your device only | None needed: we never receive this data |
+| Receipt reading (optional): the photo you take or choose, the text read from it, and the names of your categories | To fill in the amount, date, shop and category, and to keep the receipt with the expense | Photos you attach to an expense are stored on your device, and also in your own iCloud if you turn on sync (section 8); the text isn't stored. Read on your device and, if you agree, by Apple's Private Cloud Compute (section 6) | Art. 6(1)(b), to provide the feature you use; Art. 6(1)(a), your consent, for sending it to Apple |
+| Supervivo+ purchases: the product, period and refund status that Apple provides to your device | To unlock paid features and remind you before a free trial ends or a yearly subscription renews | On your device only | None needed: we never receive this data |
 | Feedback emails (optional): your email address, your message, the app and iOS version that the app adds to the email, and error reports if you choose to include them | To answer you and fix bugs | Our mailbox (section 6) | Art. 6(1)(b), to handle your request; Art. 6(1)(f), our legitimate interest in fixing bugs |
 | Contact form (optional): your email address, your name if you give it, your message and the page language | To answer you | Our mailbox (section 6) | Art. 6(1)(b), to handle your request |
 
@@ -43,8 +43,8 @@ Every permission is optional. If you say no, only the feature that needs it stop
 
 | Permission | What it's for | How it works |
 |---|---|---|
-| Notifications | Reminders for payday, the end of the day and card goals | Scheduled on your iPhone; no server is involved |
-| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in | A receipt photo is attached to the expense and stored on your device. Deposit photos are used only to read the values and aren't stored. Receipt photos are sent to Apple's Private Cloud Compute only if you agree (section 6) |
+| Notifications | Reminders for payday, the end of the day, card goals, automatic records, the end of a free trial and the renewal of a yearly subscription | Scheduled on your iPhone; no server is involved |
+| Camera and Photos | Reading a receipt or a deposit so you don't have to type it in, and attaching a receipt photo to an expense | A receipt photo is attached to the expense and stored on your device. Deposit photos are used only to read the values and aren't stored. Receipt photos are sent to Apple's Private Cloud Compute only if you agree (section 6) |
 
 When you choose a picture from your library, the app gets only that picture. Income photos and payment screenshots you share with the app are read only on your iPhone. A receipt photo is stored with the expense only when you check the values and tap Save. Income photos, screenshots and the text read from any picture aren't stored. Apple's AI models may misread a value, so you can correct it before saving.
 
@@ -66,7 +66,7 @@ We don't sell or share your personal data.
 
 - **Contact form:** your message goes through Cloudflare (Cloudflare, Inc., USA), which runs the form, and Resend (Resend, Inc., USA), which delivers it to our mailbox as an email. Neither keeps the message for us. Your IP address is checked briefly to stop spam and isn't stored.
 - **Our mailbox:** emails are received and stored with Apple's iCloud Mail (Apple Inc., USA; for EEA users, Apple Distribution International Ltd., Ireland). They may be stored in the USA or other countries where Apple runs data centers.
-- **Receipt reading (Apple Private Cloud Compute):** nothing is sent to Private Cloud Compute unless you agree. The app asks you before the first receipt is sent. If you agree, the receipt photo, the text read from it and your category names are sent encrypted to Apple Inc. (USA) when you read a receipt, including when you read an attached photo again. They may be processed in the USA or other countries where Apple runs these servers. Apple says it doesn't keep the content after returning the result, and that it may collect limited information that doesn't reveal the content, such as the approximate size of a request, the feature used and the processing time. See [Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/). If you say no, nothing is sent. You can withdraw your consent at any time by turning off "Use Apple PCC for receipts" in Settings > Convenience. Receipts are then read only on your iPhone, which may be less accurate.
+- **Receipt reading (Apple Private Cloud Compute):** nothing is sent to Private Cloud Compute unless you agree. The app asks you before the first receipt is sent. If you agree, the receipt photo, the text read from it and your category names are sent encrypted to Apple Inc. (USA) when you read a receipt, including when you read an attached photo again. They may be processed in the USA or other countries where Apple runs these servers. Apple says it doesn't keep the content after returning the result, and that it may collect limited information that doesn't reveal the content, such as the approximate size of a request, the feature used and the processing time. See [Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/). If you say no, nothing is sent. You can withdraw your consent at any time by turning off "Use Apple PCC for receipts" in Settings > Auto entry. Receipts are then read only on your iPhone, which may be less accurate. Private Cloud Compute is used only on iPhones with iOS 27 or later where Apple Intelligence is available. On other iPhones, receipts are read only on the device. Your choice is stored only on your device.
 - **iCloud sync (optional):** the records and receipt photos listed in section 8 are sent encrypted to Apple's iCloud when you turn on sync and whenever they change, and stay there until you delete them. They may be stored in the USA or other countries where Apple runs data centers. If you don't turn on sync, nothing is sent.
 
 For transfers to the USA, we rely on the EU-U.S. Data Privacy Framework (including its UK and Swiss extensions) where the provider is certified, and on the European Commission's Standard Contractual Clauses otherwise.
@@ -110,13 +110,19 @@ Just email help@devsworker.com. We'll reply within one month. Your records in th
 
 You can also complain to a data protection authority, in particular the one in the EU country where you live or work. In the UK, that's the Information Commissioner's Office (ico.org.uk).
 
+You can withdraw your consent to sending receipts to Apple at any time (Art. 7(3)); section 6 explains how. This doesn't affect what was processed before you withdrew it.
+
+- **Brazil:** Receipts are sent outside Brazil on the basis of the specific consent you give for this transfer (LGPD, Art. 33, VIII). Under Art. 18 of the LGPD, you can ask us to confirm whether we process your data, for access, correction, deletion and portability, and for information about who it was shared with. You can also withdraw your consent and petition the Brazilian data protection authority (ANPD).
+- **Canada:** The information described in section 6 may be processed or stored outside Canada, including outside Quebec. The person in charge of protecting personal information is the owner of Devsworker named in section 2. You can complain to the Office of the Privacy Commissioner of Canada or, in Quebec, to the Commission d'accès à l'information.
+- **Japan:** Receipts are sent to Apple Inc., which is outside Japan, only if you agree (Act on the Protection of Personal Information, Art. 28). Apple doesn't tell us which country's servers process a receipt, so we can't name the countries other than the USA. The USA has no comprehensive federal privacy law, and it takes part in the APEC Cross-Border Privacy Rules (CBPR) System. Apple states that it is certified under the Global CBPR System.
+
 ## 10. Cookies and tracking
 
 The app uses no cookies, no advertising identifier (IDFA) and no analytics or tracking tools. It doesn't track you across other apps or websites.
 
 ## 11. Children
 
-The app has no accounts and doesn't ask for your age. If you're under 16 (or a lower age that applies in your country), please ask a parent or guardian before writing to us. If we find out a child has written to us without that permission, we'll delete the message. If you're under 14, a parent or guardian must agree before your receipts are sent to Apple. You can still have them read on your iPhone without agreeing.
+The app has no accounts and doesn't ask for your age. If you're under 16 (or a lower age that applies in your country), please ask a parent or guardian before writing to us. If we find out a child has written to us without that permission, we'll delete the message. If you're under 16, a parent or guardian must agree before your receipts are sent to Apple. If the country or region where you live sets a different age, that age applies instead (for example, 13 in the UK, and 14 in South Korea and in Quebec, Canada). You can still have them read on your iPhone without agreeing.
 
 ## 12. Security
 
