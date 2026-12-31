@@ -1,13 +1,12 @@
 # Supervivo 이용 안내
 
-시행일: 2026년 10월 30일
+시행일: 2027년 1월 1일
 
 이 페이지는 Supervivo를 쓰면서 알아 두실 사항을 안내합니다. 새로운 계약 조건을 정하는 문서가 아니며, 개인정보 처리는 [개인정보 처리방침](https://tsusuu.github.io/supervivo-legal/privacy/)을 따릅니다.
 
 ## 1. 사용권 계약
 
-Supervivo의 사용에는 Apple의 표준 사용권 계약(Licensed Application End User License Agreement)이 적용됩니다.
-https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+한국, 미국, 일본, 대만, 홍콩, 캐나다, 호주의 App Store에서 받은 Supervivo에는 [Supervivo 이용약관](https://tsusuu.github.io/supervivo-legal/eula/)이 적용됩니다. 다른 국가나 지역의 App Store에서 받은 앱에는 [Apple 표준 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
 
 관련 법령이 이용자에게 더 유리한 권리를 보장하는 경우에는 그 법령이 우선합니다.
 
@@ -20,13 +19,13 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ## 3. 기록 보관
 
-모든 기록은 이용자의 기기 안에만 있습니다. 기기를 잃어버리거나 앱을 삭제하면 기록도 사라지므로, 설정의 "백업·내보내기"로 백업 파일을 만들어 두세요. 개발자는 이용자의 기록을 볼 수 없어 대신 복구해 드릴 수 없습니다.
+기록은 이용자의 기기 안에 저장되며, iCloud 동기화를 켜면 이용자의 iCloud에도 저장됩니다. 동기화를 쓰지 않으면 기기를 잃어버리거나 앱을 삭제할 때 기록도 사라지므로, 설정의 "백업·내보내기"로 백업 파일을 만들어 두세요. 개발자는 이용자의 기록을 볼 수 없어 대신 복구해 드릴 수 없습니다.
 
 홈 화면·잠금 화면 위젯에는 금액이 보일 수 있습니다. 다른 사람이 볼 수 있는 곳에서는 앱 설정에서 금액 가리기를 켜 두세요.
 
 ## 4. 앱의 변경
 
-앱의 기능은 업데이트로 바뀌거나 추가될 수 있습니다. 중요한 변경은 App Store의 업데이트 기록에서 알립니다.
+앱의 기능은 업데이트로 변경되거나 추가될 수 있습니다. 중요한 변경은 App Store의 업데이트 기록과 앱 안 공지에서 알립니다.
 
 ## 5. 문의와 개발자 정보
 

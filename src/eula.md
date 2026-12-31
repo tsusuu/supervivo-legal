@@ -1,6 +1,6 @@
 # Supervivo 이용약관(최종 사용자 사용권 계약)
 
-시행일: Supervivo 2.0.0 출시일
+시행일: 2027년 1월 1일
 
 [English translation](https://tsusuu.github.io/supervivo-legal/en/eula/) · [日本語](https://tsusuu.github.io/supervivo-legal/ja/eula/) · [繁體中文](https://tsusuu.github.io/supervivo-legal/zh-Hant/eula/) · [Français](https://tsusuu.github.io/supervivo-legal/fr/eula/)
 

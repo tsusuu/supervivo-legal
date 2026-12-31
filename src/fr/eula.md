@@ -2,7 +2,7 @@
 
 Ceci est la version française. En cas de différence, la version coréenne prévaut, sauf si la loi de votre lieu de résidence en dispose autrement.
 
-Date d'entrée en vigueur : le jour de la sortie de Supervivo 2.0.0
+Date d'entrée en vigueur : 1er janvier 2027
 
 [Version originale en coréen](https://tsusuu.github.io/supervivo-legal/eula/)
 

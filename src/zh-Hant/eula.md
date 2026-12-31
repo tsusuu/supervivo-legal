@@ -2,7 +2,7 @@
 
 這是中文譯本。內容如有出入，以韓文版為準，但你居住地的法律另有規定時除外。
 
-生效日期：Supervivo 2.0.0 推出當日
+生效日期：2027 年 1 月 1 日
 
 [韓文原文](https://tsusuu.github.io/supervivo-legal/eula/)
 

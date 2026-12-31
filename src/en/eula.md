@@ -2,7 +2,7 @@
 
 This is an English translation. If the two versions differ, the Korean version applies, unless the law of the place where you live provides otherwise.
 
-Effective date: the day Supervivo 2.0.0 is released
+Effective date: 1 January 2027
 
 [한국어 원문](https://tsusuu.github.io/supervivo-legal/eula/) · [日本語](https://tsusuu.github.io/supervivo-legal/ja/eula/) · [繁體中文](https://tsusuu.github.io/supervivo-legal/zh-Hant/eula/) · [Français](https://tsusuu.github.io/supervivo-legal/fr/eula/)
 

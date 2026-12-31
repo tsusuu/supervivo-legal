@@ -117,15 +117,16 @@ TRANSLATIONS = [("ja", "Supervivo プライバシーポリシー"), ("zh-Hant", 
                 ("pt-BR", "Política de Privacidade do Supervivo")]
 for code, title in TRANSLATIONS:
     build(f"{code}/privacy.md", f"{code}/privacy", title, code)
-# 2.0.0 처리방침 예고(시행 2027-01-31). 시행일에 src/next/의 파일을 src/로 옮기고 이 줄들을 지운다
-EFFECTIVE = "2027-01-31"
-build("next/privacy.md", f"privacy/{EFFECTIVE}", "Supervivo 개인정보 처리방침")
+# 지금 판(2027-01-01)의 고정 주소. 다음 판을 시행할 때 src/archive/의 파일을 읽게 바꾼다
+build("privacy.md", "privacy/2027-01-01", "Supervivo 개인정보 처리방침(2027년 1월 1일 시행)")
+build("en/privacy.md", "en/privacy/2027-01-01", "Supervivo Privacy Policy (1 January 2027)", "en")
+# 2.0.0 처리방침을 예고했던 주소. 이미 알린 링크라서 지금 판을 보여 준다
+OLD = "2027-01-31"
+build("privacy.md", f"privacy/{OLD}", "Supervivo 개인정보 처리방침")
 for code, title in [("en", "Supervivo Privacy Policy")] + TRANSLATIONS:
-    build(f"next/{code}/privacy.md", f"{code}/privacy/{EFFECTIVE}", title, code)
-# 지금 판(2026-12-25)의 고정 주소. 1월 31일판이 이 주소를 이전 판으로 연결한다.
-# 시행일에 src/privacy.md와 src/en/privacy.md를 src/archive/로 옮기고 아래 두 줄이 그 파일을 읽게 바꾼다
-build("privacy.md", "privacy/2026-12-25", "Supervivo 개인정보 처리방침(2026년 12월 25일 시행)")
-build("en/privacy.md", "en/privacy/2026-12-25", "Supervivo Privacy Policy (25 December 2026)", "en")
+    build(f"{code}/privacy.md", f"{code}/privacy/{OLD}", title, code)
+build("archive/privacy-2026-12-25.md", "privacy/2026-12-25", "Supervivo 개인정보 처리방침(2026년 12월 25일 시행)")
+build("archive/en/privacy-2026-12-25.md", "en/privacy/2026-12-25", "Supervivo Privacy Policy (25 December 2026)", "en")
 # 이전 처리방침 보관
 build("archive/privacy-2026-12-24.md", "privacy/2026-12-24", "Supervivo 개인정보 처리방침(2026년 12월 24일 시행)")
 build("archive/en/privacy-2026-12-24.md", "en/privacy/2026-12-24", "Supervivo Privacy Policy (24 December 2026)", "en")
@@ -133,5 +134,5 @@ build("archive/privacy-2026-10-30.md", "privacy/2026-10-30", "Supervivo 개인�
 build("archive/en/privacy-2026-11-21.md", "en/privacy/2026-11-21", "Supervivo Privacy Policy (21 November 2026)", "en")
 (ROOT / "index.html").write_text(PAGE.format(lang="ko", title="Supervivo", nav="",
     body='<h1>Supervivo</h1><ul><li><a href="privacy/">개인정보 처리방침</a></li><li><a href="terms/">이용 안내</a></li>'
-         '<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관(Apple 표준 사용권 계약)</a></li>'
+         '<li><a href="eula/">이용약관</a></li>'
          '<li>문의: <a href="mailto:help@devsworker.com">help@devsworker.com</a> · <a href="https://sites.google.com/view/devsworker/%ED%99%88">Devsworker</a></li></ul>'))
